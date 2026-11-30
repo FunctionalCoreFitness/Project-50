@@ -857,11 +857,11 @@
           "name": "Med Ball Rotational Throw L",
           "unit": "ft",
           "value": 33,
-          "pacer": 33.83,
-          "goal": 34.65,
+          "pacer": 36,
+          "goal": 37.8,
           "direction": "up",
           "date": "2026-11-13",
-          "note": "Logged as 11 yd, converted to ft. Pacer is +2.5%, goal is +5% off the 33 ft baseline."
+          "note": "Logged as 11 yd, converted to ft. L is the weaker side (R baseline is 36 ft, 9% ahead) -- pacer/goal match R's numbers so L closes the gap instead of improving on its own curve and keeping the imbalance."
         },
         {
           "name": "Med Ball Rotational Throw R",
@@ -871,7 +871,7 @@
           "goal": 37.8,
           "direction": "up",
           "date": "2026-11-13",
-          "note": "Logged as 12 yd, converted to ft. Pacer is +2.5%, goal is +5% off the 36 ft baseline."
+          "note": "Logged as 12 yd, converted to ft. Pacer is +2.5%, goal is +5% off the 36 ft baseline -- R is the stronger side, so it keeps its own curve. L's pacer/goal were reset to match R's numbers so both sides converge on the same 37.8 ft goal."
         }
       ]
     },
