@@ -61,5 +61,17 @@
   }
   // check a key against the published file before saving it
   async function tryKey(k, file){ const f=file||await fetch('labs.enc.json?v='+Date.now()).then(r=>r.json()); await unlock(k,f); return true; }
-  window.LabsLock={lock,unlock,summary,fill,store,norm,tryKey};
+  // Journal: entries live encrypted under journal.locked; journal.index keeps only
+  // id/date/type public so the dashboard can count and date them.
+  async function openJournal(j){
+    if(!j||!j.locked) return j;                                   // old, unlocked format
+    const k=store.get();
+    if(k){ try{ const p=await unlock(k,j.locked); return {...j, entries:p.entries||[], unlocked:true}; }catch(e){} }
+    return {...j, entries:(j.index||[]).map(e=>({...e})), unlocked:false};
+  }
+  async function sealJournal(labKey, entries, prevLocked){
+    const locked=await lock(labKey,{entries},prevLocked);
+    return {v:2, index:entries.map(e=>({id:e.id,date:e.date,type:e.type})), locked};
+  }
+  window.LabsLock={lock,unlock,summary,fill,store,norm,tryKey,openJournal,sealJournal};
 })();

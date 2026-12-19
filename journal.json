@@ -1,12 +1,20 @@
 {
-  "entries": [
+  "v": 2,
+  "index": [
     {
       "id": "1797643036513",
       "date": "2026-12-18",
-      "time": "17:17",
-      "type": "Strength",
-      "text": "Today’s workout was a somber one post Phoebe‘s death wasn’t 100% but still needed to get work done getting my mind right for tomorrow’s long run"
+      "type": "Strength"
     }
   ],
+  "locked": {
+    "v": 1,
+    "cipher": "AES-GCM-256",
+    "kdf": "PBKDF2-SHA256",
+    "iter": 310000,
+    "salt": "NO8wW0xwzP2WZkSsh/o7WQ==",
+    "iv": "fJIRmKckmOb+b942",
+    "ct": "NXZuHxaTgRWlkdlivNXGDm3GXFH/7N5uhVHIZmyYzW140PCE/Hto+lhMs/Z7LNu2JU9pbLadQt2FkTuQbbGDqFpcKhNG0/rspJBbNodL13jahacD/o/LLlUhDvtS7lq+d+8kPBZv1JGtYq+3PUecG/s+65Jqn6WiaovWCC+ldNoSmwQ88slYwQWFe3Kq9SZMUQ7OgxiuhP0r+6rDLavU9vWs7kyGPJchoGF9IEC2zL8KlR5aahbBCT3RhpDsdNy5XJJWdTnElkHtzfM6XR2BPLXrWOl3oAkqDd90LvQnYTmmyNkI7qvjM+6ncW5cACFnLxOh2h4UUkH1WyCbU2R7Z4IMlC+ZuwFFxk+I"
+  },
   "updated": "2026-12-19T01:17:16.513Z"
 }

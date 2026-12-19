@@ -1164,7 +1164,7 @@ Promise.all([
   fetchHealthKitHistory(30),
   fetch('journal.json?v='+Date.now()).then(r=> r.ok ? r.json() : null).catch(()=>null)
 ])
-  .then(async ([d, log, live, hist, journal])=>{ try{ if(window.LabsLock) await LabsLock.fill(d); }catch(e){} applyHealthKitOverlay(d, live); fillLongestRun(d, log); window.__LOG__=log; window.__JOURNAL__=journal; window.__LIVE__=live; window.__HIST__=hist; render(d); })
+  .then(async ([d, log, live, hist, journal])=>{ try{ if(window.LabsLock){ await LabsLock.fill(d); journal = await LabsLock.openJournal(journal); } }catch(e){} applyHealthKitOverlay(d, live); fillLongestRun(d, log); window.__LOG__=log; window.__JOURNAL__=journal; window.__LIVE__=live; window.__HIST__=hist; render(d); })
   .catch(err=>{
     document.getElementById('main').innerHTML =
       `<p style="padding:40px 0;color:var(--red)">Couldn't load data.json (${err.message}). Make sure it's in the same folder and you're serving over http, not opening the file directly.</p>`;
@@ -3003,7 +3003,7 @@ function buildTodayCard(d, log, project50, scoreClass){
   const journalBlock=`
     <div class="today-block today-journal">
       <a class="today-journal-btn" href="journal.html"><span class="tj-mic">🎙</span> Quick update</a>
-      ${jLast?`<div class="tj-last"><span class="tj-meta">Last · ${jEsc(jWhen)} · ${jEsc(jLast.type||'')}${jLast.miles?` · ${jLast.miles} mi`:''}</span><span class="tj-text">${jEsc(jLast.text.length>140?jLast.text.slice(0,140).trim()+'…':jLast.text)}</span></div>`
+      ${jLast?`<div class="tj-last"><span class="tj-meta">Last · ${jEsc(jWhen)} · ${jEsc(jLast.type||'')}${jLast.miles?` · ${jLast.miles} mi`:''}</span><span class="tj-text">${jLast.text?jEsc(jLast.text.length>140?jLast.text.slice(0,140).trim()+'…':jLast.text):'🔒 Private. Unlock with your lab key under Health &amp; Labs.'}</span></div>`
              :`<div class="tj-last"><span class="tj-text">No journal entries yet. Talk after your next run.</span></div>`}
     </div>`;
 
