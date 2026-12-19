@@ -2,6 +2,11 @@
   "v": 2,
   "index": [
     {
+      "id": "1797719108837",
+      "date": "2026-12-19",
+      "type": "BJJ"
+    },
+    {
       "id": "1797643036513",
       "date": "2026-12-18",
       "type": "Strength"
@@ -13,8 +18,8 @@
     "kdf": "PBKDF2-SHA256",
     "iter": 310000,
     "salt": "NO8wW0xwzP2WZkSsh/o7WQ==",
-    "iv": "fJIRmKckmOb+b942",
-    "ct": "NXZuHxaTgRWlkdlivNXGDm3GXFH/7N5uhVHIZmyYzW140PCE/Hto+lhMs/Z7LNu2JU9pbLadQt2FkTuQbbGDqFpcKhNG0/rspJBbNodL13jahacD/o/LLlUhDvtS7lq+d+8kPBZv1JGtYq+3PUecG/s+65Jqn6WiaovWCC+ldNoSmwQ88slYwQWFe3Kq9SZMUQ7OgxiuhP0r+6rDLavU9vWs7kyGPJchoGF9IEC2zL8KlR5aahbBCT3RhpDsdNy5XJJWdTnElkHtzfM6XR2BPLXrWOl3oAkqDd90LvQnYTmmyNkI7qvjM+6ncW5cACFnLxOh2h4UUkH1WyCbU2R7Z4IMlC+ZuwFFxk+I"
+    "iv": "F8P338mr93BHvQHn",
+    "ct": "B0tzXTd4YLc5I+LOG0CJGASNk9WLESwuDDNv0TjpteHJ178zrGqOiPPo6wr6hQpwWUXBiR5i+pe8LHdaSoBjs1VNQjAV+TZIq5Q/JwrkD7KT2jy3xyBDokRo4YjBy+Tqw+w6SRLcXx25We4/CJaJeS2AQttD8k4U+q55TAM0OOwxGVYWs8sD3hZlDlJhAqQ9+CLrzuAR9FtHkyulITgjGKzkl8e5Sf+XlVKZb1EwYU3rGGxzJQpDsxzImItfgxV5nc5g5gYuDygqa/lF6bX+a8KQRp87+emRs6063K+tmAv8yVoCKff4F5eNpM0pItI9jJ3ZBXukPpT+stzp2pwzpb6Ui1xJnsRsi514Dz4yr/ugJCpa1ItXriS/zpPYyLPyk4s7HY3ZfiW9ndXC9U3+FEyeAjVIR4wrfyseUrdcMC8SGmSmvT8ThS2Xd6SCDpykD9hOhvui2GGqHFU9RMrrchmG198ydsGp0+eTWA8Sn9Qfv6eIePsSwWXhch/RXs/JVdxnjEzjSfCLgGwOiKnNlX5w2ubjwS0FT18="
   },
-  "updated": "2026-12-19T01:17:16.513Z"
+  "updated": "2026-12-19T22:25:08.837Z"
 }
