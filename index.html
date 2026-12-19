@@ -2791,104 +2791,136 @@ const fiftyDaysSince=dt=>{ if(!dt) return null; const n=new Date(); const t0=new
 const fClamp=(x,a,b)=>Math.max(a,Math.min(b,x));
 
 function fiftySvg(shape, mood){
-  // A grounded, realistic take: real proportions (~6.5 heads tall), shading
-  // instead of outlines, a gray-flecked beard, and almost no motion. The only
-  // movement is breathing: slow when he's fine, quick when he's grinding.
+  // Realistic build: sloped trapezius into rounded shoulders, tapered torso,
+  // muscled arms and legs (a BJJ guy who runs trails), fitted shirt with folds.
+  // Motion is breathing only.
   const cx=100, uid='f'+Math.random().toString(36).slice(2,7);
   const belly=Math.max(0,(shape.bw-24));                 // 0 (lean) … ~32 (heavy)
-  const sw=33+Math.max(0,shape.sw-30)*0.7;               // shoulders follow lean mass
-  const bw=24+belly*0.6, hw=25+belly*0.32;               // waist and hips follow weight/body fat
-  const sitting=mood==='couch';
-  const lean = mood==='huff' ? 3.5 : 0;                  // grinding: leaning into the hill
-  const skin=`url(#${uid}sk)`, skinD='#8a5a3b', navy='#1b2a42', shoe='#2f3b4a';
-  const breathe = `<animateTransform attributeName="transform" type="translate" values="0 0;0 -${mood==='huff'?1.6:0.9};0 0" dur="${mood==='huff'?'1.3s':'3.8s'}" repeatCount="indefinite"/>`;
-  const oy = sitting ? 34 : 0;                           // seated: upper body drops onto the couch
+  const sw=36+Math.max(0,shape.sw-30)*0.6;               // shoulder half-width, follows lean mass
+  const cw=sw-4;                                         // chest at the armpits
+  const bw=26+belly*0.42, hw=27+belly*0.22;              // waist and hips follow weight and body fat
+  const sitting=mood==='couch', oy=sitting?34:0, T=y=>y+oy;
+  const skinG=`url(#${uid}sk)`, skinD='#8a5a3b', shoe='#2b3644';
+  const breathe=`<animateTransform attributeName="transform" type="translate" values="0 0;0 -${mood==='huff'?1.5:0.8};0 0" dur="${mood==='huff'?'1.3s':'3.8s'}" repeatCount="indefinite"/>`;
+  const shrug = mood==='huff' ? -2 : 0;                  // shoulders ride up when he's gassed
 
-  // ---- arms: upper arm + forearm, shaded, with a short sleeve ----
+  // ---- arm (upper arm, elbow, forearm, hand), drawn from the shoulder joint ----
   const arm=(side)=>{
-    const x=cx+side*(sw-5), y=88+oy;
-    let a1=side*-7, a2=side*10;                          // relaxed, slight elbow bend
-    if(mood==='celebrate'){ a1=side*-158; a2=side*-14; }
-    if(sitting){ a1=side*-12; a2=side*62; }              // forearms resting across the thighs
-    if(mood==='huff'){ a1=side*-5; a2=side*14; }
+    const x=cx+side*(sw-5), y=T(93+shrug);
+    let a1=side*-5, a2=side*7;
+    if(mood==='celebrate'){ a1=side*-160; a2=side*-10; }
+    if(sitting){ a1=side*-8; a2=side*58; }
+    if(mood==='huff'){ a1=side*-7; a2=side*12; }
+    const s=side; // mirror detail so muscles sit on the outside
     return `<g transform="translate(${x},${y}) rotate(${a1})">
-      <path d="M-7 0 Q-8 22 -6 42 L6 42 Q8 22 7 0 Z" fill="${skin}"/>
-      <path d="M-8.5 -2 Q-9 8 -8 16 L8 16 Q9 8 8.5 -2 Q0 -6 -8.5 -2Z" fill="url(#${uid}sh)"/>
-      <g transform="translate(0,41) rotate(${a2})">
-        <path d="M-6 0 Q-6.5 18 -4.5 36 L4.5 36 Q6.5 18 6 0 Z" fill="${skin}"/>
-        <ellipse cx="0" cy="41" rx="5.6" ry="7" fill="${skin}"/>
-        <path d="M-4.5 37 Q0 40 4.5 37" stroke="${skinD}" stroke-width=".8" fill="none" opacity=".5"/>
+      <path d="M${-9*s} -4 C${-11*s} 8 ${-9.5*s} 22 ${-6.5*s} 40 L${6*s} 40 C${8*s} 24 ${9.5*s} 10 ${8.5*s} -4 Z" fill="${skinG}"/>
+      <path d="M${-3*s} 12 C${-1*s} 20 ${-1*s} 28 ${-3*s} 34" stroke="${skinD}" stroke-width="1" fill="none" opacity=".35"/>
+      <path d="M${-10*s} -6 C${-12*s} 4 ${-11*s} 12 ${-8.5*s} 18 Q0 21 ${8.5*s} 16 C${10*s} 8 ${10*s} 0 ${8.5*s} -6 Q0 -10 ${-10*s} -6Z" fill="${skinG}"/>
+      <path d="M${-8.5*s} 17 Q${-2*s} 21 ${6*s} 17" stroke="${skinD}" stroke-width="1" fill="none" opacity=".4"/>
+      <g transform="translate(0,39) rotate(${a2})">
+        <path d="M${-6.6*s} 0 C${-8*s} 10 ${-6.5*s} 24 ${-4.2*s} 34 L${4*s} 34 C${5.2*s} 22 ${6.4*s} 10 ${5.8*s} 0 Z" fill="${skinG}"/>
+        <path d="M-4.6 33 C-6 37 -6.2 43 -3.8 47 Q0 50 3.6 47 C5.6 43 5.2 37 4.2 33 Z" fill="${skinG}"/>
+        <path d="M${4.4*s} 35 q${2.6*s} 4 ${1*s} 8" stroke="${skinD}" stroke-width="1" fill="none" opacity=".5"/>
       </g></g>`;
   };
-  // ---- legs ----
+
+  // ---- legs: thigh, knee, calf, ankle, trainers ----
+  const leg=(side)=>{
+    const s=side, x=cx+side*11.5;
+    return `<g transform="translate(${x},160) rotate(${-side*1.5})">
+      <path d="M${-12.5*s} 0 C${-13.5*s} 20 ${-11*s} 40 ${-7.5*s} 58 C${-9.5*s} 68 ${-10*s} 80 ${-7*s} 96 C${-6*s} 104 ${-5*s} 108 ${-4.6*s} 112 L${4.4*s} 112 C${4.2*s} 104 ${5.4*s} 92 ${6.5*s} 80 C${7.5*s} 70 ${7*s} 64 ${6.8*s} 58 C${9.5*s} 42 ${11*s} 20 ${10.5*s} 0 Z" fill="${skinG}"/>
+      <path d="M${-4*s} 56 Q0 60 ${4*s} 56" stroke="${skinD}" stroke-width="1" fill="none" opacity=".45"/>
+      <path d="M${-8*s} 70 C${-9*s} 78 ${-8*s} 86 ${-6*s} 92" stroke="${skinD}" stroke-width="1" fill="none" opacity=".3"/>
+      <path d="M${-7*s} 110 C${-8*s} 116 ${-8*s} 120 ${-7*s} 122 L${14*s} 122 C${15*s} 118 ${11*s} 114 ${6*s} 111 Z" fill="${shoe}"/>
+      <path d="M${-7.5*s} 122.5 H${14.5*s}" stroke="#e9ecef" stroke-width="2.2" stroke-linecap="round"/>
+    </g>`;
+  };
   const legs = sitting ? `
-      <path d="M${cx-24} 200 h20 v12 h-20z M${cx+4} 200 h20 v12 h-20z" fill="#33507a"/>
-      <path d="M${cx-21} 212 q-1 25 1 48 h11 q2 -23 1 -48z M${cx+9} 212 q-1 25 1 48 h11 q2 -23 1 -48z" fill="${skin}"/>
-      <path d="M${cx-24} 258 h18 q4 0 5 5 v3 h-24 v-3 q0 -5 1 -5z M${cx+6} 258 h18 q4 0 5 5 v3 h-24 v-3 q0 -5 1 -5z" fill="${shoe}"/>
-      <path d="M${cx-24} 266 h24 M${cx+6} 266 h24" stroke="#e9ecef" stroke-width="2"/>`
-    : [-1,1].map(side=>{
-      const x=cx+side*12;
-      return `<g transform="translate(${x},166)">
-        <path d="M-9.5 0 Q-10.5 26 -7.5 52 Q-8 60 -6.5 66 Q-7.5 86 -4.5 104 L4.5 104 Q6.5 86 6 66 Q7.5 60 7.5 52 Q10.5 26 9.5 0 Z" fill="${skin}"/>
-        <path d="M-4 54 Q0 58 4 54" stroke="${skinD}" stroke-width=".9" fill="none" opacity=".45"/>
-        <path d="M-7 103 h12 q${side>0?9:3} 1 ${side>0?11:5} 7 v4 h-${side>0?24:18} v-4 q0 -6 1 -7z" fill="${shoe}" transform="${side<0?'scale(-1,1)':''}"/>
-        <path d="M-8 114 h${side>0?24:18}" stroke="#e9ecef" stroke-width="2" transform="${side<0?'scale(-1,1)':''}"/>
-      </g>`;}).join('');
-  // shorts
-  const shorts = sitting ? `<path d="M${cx-hw-1} ${164+oy} L${cx+hw+1} ${164+oy} L${cx+hw+3} ${200} L${cx-hw-3} ${200}Z" fill="#33507a"/>`
-    : `<path d="M${cx-hw-1} 160 L${cx+hw+1} 160 L${cx+hw+3} 196 L${cx+2} 196 L${cx} 178 L${cx-2} 196 L${cx-hw-3} 196Z" fill="#33507a"/>
-       <path d="M${cx} 166 v12" stroke="#22395c" stroke-width="1.2"/>`;
-  // torso (shirt)
-  const T=(y)=>y+oy;
-  const torso=`<path d="M${cx-sw} ${T(86)} C${cx-sw-3} ${T(104)} ${cx-bw-1} ${T(122)} ${cx-bw} ${T(140)} C${cx-bw} ${T(152)} ${cx-hw} ${T(158)} ${cx-hw-1} ${T(166)} L${cx+hw+1} ${T(166)} C${cx+hw} ${T(158)} ${cx+bw} ${T(152)} ${cx+bw} ${T(140)} C${cx+bw+1} ${T(122)} ${cx+sw+3} ${T(104)} ${cx+sw} ${T(86)} Q${cx} ${T(76)} ${cx-sw} ${T(86)}Z" fill="url(#${uid}sh)"/>
-    <path d="M${cx-9} ${T(78)} Q${cx} ${T(90)} ${cx+9} ${T(78)}" stroke="#101b2c" stroke-width="2.2" fill="none"/>
-    <path d="M${cx-bw+6} ${T(150)} q${bw-6} 6 ${2*bw-12} 0" stroke="#0f1a2b" stroke-width="1" fill="none" opacity=".5"/>
-    <text x="${cx+sw*0.42}" y="${T(108)}" text-anchor="middle" font-family="Bebas Neue, sans-serif" font-size="9" fill="#c9d3e2" opacity=".85">P50</text>`;
-  // head
+      <path d="M${cx-25} ${T(166)} h22 v14 h-22z M${cx+3} ${T(166)} h22 v14 h-22z" fill="${skinG}"/>
+      <path d="M${cx-22} 214 C${cx-24} 230 ${cx-22} 246 ${cx-19} 258 h11 C${cx-7} 246 ${cx-6} 230 ${cx-8} 214Z M${cx+8} 214 C${cx+6} 230 ${cx+7} 246 ${cx+8} 258 h11 C${cx+22} 246 ${cx+24} 230 ${cx+22} 214Z" fill="${skinG}"/>
+      <path d="M${cx-23} 256 h17 q4 2 4 6 v2 h-22z M${cx+6} 256 h17 q4 2 4 6 v2 h-22z" fill="${shoe}"/>`
+    : leg(-1)+leg(1);
+  const shorts = sitting
+    ? `<path d="M${cx-hw-2} ${T(160)} L${cx+hw+2} ${T(160)} C${cx+hw+5} ${T(170)} ${cx+hw+5} ${T(176)} ${cx+hw+4} ${T(180)} L${cx-hw-4} ${T(180)} C${cx-hw-5} ${T(176)} ${cx-hw-5} ${T(170)} ${cx-hw-2} ${T(160)}Z" fill="url(#${uid}st)"/>`
+    : `<path d="M${cx-hw-1} 156 C${cx-hw-3} 166 ${cx-hw-5} 178 ${cx-hw-6} 188 Q${cx-hw/2-2} 191 ${cx-2} 188 L${cx} 176 L${cx+2} 188 Q${cx+hw/2+2} 191 ${cx+hw+6} 188 C${cx+hw+5} 178 ${cx+hw+3} 166 ${cx+hw+1} 156 Z" fill="url(#${uid}st)" transform="translate(0,${0}) scale(1,1)"/>
+       <path d="M${cx-hw-5} 184 l9 4 M${cx+hw+5} 184 l-9 4" stroke="#22395c" stroke-width="1" opacity=".7"/>`;
+
+  // ---- torso: neck, traps, rounded delts, chest, waist, hem ----
+  const y0=T(76+shrug);
+  const torso=`
+    <path d="M${cx-11} ${y0-2} C${cx-16} ${y0+4} ${cx-sw+6} ${y0+6} ${cx-sw} ${y0+12}
+             C${cx-sw-5} ${y0+15} ${cx-sw-6} ${y0+26} ${cx-cw} ${y0+33}
+             C${cx-cw-1} ${y0+44} ${cx-bw-1} ${y0+52} ${cx-bw} ${y0+64}
+             C${cx-bw+1} ${y0+76} ${cx-hw-1} ${y0+82} ${cx-hw-2} ${y0+90}
+             Q${cx} ${y0+95} ${cx+hw+2} ${y0+90}
+             C${cx+hw+1} ${y0+82} ${cx+bw-1} ${y0+76} ${cx+bw} ${y0+64}
+             C${cx+bw+1} ${y0+52} ${cx+cw+1} ${y0+44} ${cx+cw} ${y0+33}
+             C${cx+sw+6} ${y0+26} ${cx+sw+5} ${y0+15} ${cx+sw} ${y0+12}
+             C${cx+sw-6} ${y0+6} ${cx+16} ${y0+4} ${cx+11} ${y0-2} Z" fill="${skinG}"/>
+    <path d="M${cx-sw+3} ${y0+14} Q${cx-sw/2} ${y0+20} ${cx-6} ${y0+16} M${cx+sw-3} ${y0+14} Q${cx+sw/2} ${y0+20} ${cx+6} ${y0+16}" stroke="${skinD}" stroke-width="1" fill="none" opacity=".35"/>
+    <path d="M${cx-15} ${y0+1}
+             C${cx-17} ${y0+14} ${cx-cw+4} ${y0+30} ${cx-cw+0.5} ${y0+37}
+             C${cx-cw-0.5} ${y0+46} ${cx-bw-1} ${y0+53} ${cx-bw} ${y0+64}
+             C${cx-bw+1} ${y0+76} ${cx-hw-1} ${y0+82} ${cx-hw-2} ${y0+90}
+             Q${cx} ${y0+95} ${cx+hw+2} ${y0+90}
+             C${cx+hw+1} ${y0+82} ${cx+bw-1} ${y0+76} ${cx+bw} ${y0+64}
+             C${cx+bw+1} ${y0+53} ${cx+cw+0.5} ${y0+46} ${cx+cw-0.5} ${y0+37}
+             C${cx+cw-4} ${y0+30} ${cx+17} ${y0+14} ${cx+15} ${y0+1}
+             L${cx+10} ${y0+1} Q${cx} ${y0+12} ${cx-10} ${y0+1} Z" fill="url(#${uid}sh)"/>
+    <ellipse cx="${cx-bw*0.15}" cy="${y0+62}" rx="${bw*0.8}" ry="${14+belly*0.4}" fill="url(#${uid}bl)" opacity="${0.5+belly*0.012}"/>
+    <path d="M${cx-cw+4} ${y0+30} Q${cx-6} ${y0+40} ${cx-3} ${y0+36} M${cx+cw-4} ${y0+30} Q${cx+6} ${y0+40} ${cx+3} ${y0+36}" stroke="#0e1828" stroke-width="1" fill="none" opacity=".45"/>
+    <path d="M${cx-bw+5} ${y0+66} Q${cx} ${y0+72+belly*0.15} ${cx+bw-5} ${y0+66}" stroke="#0e1828" stroke-width="1" fill="none" opacity=".4"/>
+    <path d="M${cx-bw+8} ${y0+78} q6 3 10 1 M${cx+bw-8} ${y0+78} q-6 3 -10 1" stroke="#0e1828" stroke-width=".9" fill="none" opacity=".35"/>
+    <path d="M${cx-10} ${y0+1} Q${cx} ${y0+12} ${cx+10} ${y0+1}" stroke="#0f1a2b" stroke-width="1.6" fill="none"/>
+    <text x="${cx+cw*0.5}" y="${y0+30}" text-anchor="middle" font-family="Bebas Neue, sans-serif" font-size="8" fill="#c9d3e2" opacity=".8">P50</text>`;
+
+  // ---- head ----
+  const hy=T(shrug*0.5);
+  const H=y=>y+hy;
   const eyes = mood==='sleepy'
-    ? `<path d="M90 ${T(43)} q3.5 2 7 0 M103 ${T(43)} q3.5 2 7 0" stroke="#2a1d16" stroke-width="1.6" fill="none" stroke-linecap="round"/>`
-    : `<ellipse cx="93.5" cy="${T(42.5)}" rx="3.4" ry="1.9" fill="#f4efe8"/><ellipse cx="106.5" cy="${T(42.5)}" rx="3.4" ry="1.9" fill="#f4efe8"/>
-       <circle cx="93.8" cy="${T(42.6)}" r="1.4" fill="#2a1d16"/><circle cx="106.2" cy="${T(42.6)}" r="1.4" fill="#2a1d16"/>`;
-  const browY = (mood==='couch'||mood==='huff') ? 38.6 : 38;
-  const brows = `<path d="M89 ${T(browY+ (mood==='huff'?0.6:0))} q4.5 -1.6 8.5 0 M102.5 ${T(browY)} q4.5 -1.6 8.5 ${mood==='huff'?0.6:0}" stroke="#3b3a3a" stroke-width="1.9" fill="none" stroke-linecap="round"/>`;
-  const mouth = mood==='huff' ? `<ellipse cx="100" cy="${T(56)}" rx="3.2" ry="2.6" fill="#4a2318"/>`
-    : mood==='celebrate' ? `<path d="M94.5 ${T(54.5)} q5.5 5 11 0 z" fill="#4a2318"/><path d="M95.5 ${T(54.7)} h9" stroke="#f1ece6" stroke-width="1.2"/>`
-    : mood==='couch' ? `<path d="M95.5 ${T(56)} h9" stroke="#5a3022" stroke-width="1.6" stroke-linecap="round"/>`
-    : `<path d="M95 ${T(55.4)} q5 2 10 0" stroke="#5a3022" stroke-width="1.6" fill="none" stroke-linecap="round"/>`;
+    ? `<path d="M90 ${H(43)} q3.5 2 7 0 M103 ${H(43)} q3.5 2 7 0" stroke="#2a1d16" stroke-width="1.6" fill="none" stroke-linecap="round"/>`
+    : `<ellipse cx="93.5" cy="${H(42.5)}" rx="3.4" ry="1.9" fill="#f1ebe3"/><ellipse cx="106.5" cy="${H(42.5)}" rx="3.4" ry="1.9" fill="#f1ebe3"/>
+       <circle cx="93.8" cy="${H(42.6)}" r="1.45" fill="#2a1d16"/><circle cx="106.2" cy="${H(42.6)}" r="1.45" fill="#2a1d16"/>
+       <path d="M90 ${H(41.3)} q3.5 -1.6 7 0 M103 ${H(41.3)} q3.5 -1.6 7 0" stroke="#6b4630" stroke-width=".8" fill="none" opacity=".7"/>`;
+  const brows = `<path d="M89 ${H(mood==='huff'?39:38)} q4.5 -1.6 8.5 ${mood==='couch'?0.8:0} M102.5 ${H(38)} q4.5 -1.6 8.5 ${mood==='huff'?1:0}" stroke="#3b3a3a" stroke-width="2" fill="none" stroke-linecap="round"/>`;
+  const mouth = mood==='huff' ? `<ellipse cx="100" cy="${H(56)}" rx="3" ry="2.5" fill="#4a2318"/>`
+    : mood==='celebrate' ? `<path d="M94.5 ${H(54.5)} q5.5 5 11 0 z" fill="#4a2318"/><path d="M95.5 ${H(54.7)} h9" stroke="#f1ece6" stroke-width="1.2"/>`
+    : mood==='couch' ? `<path d="M95.5 ${H(56)} h9" stroke="#5a3022" stroke-width="1.6" stroke-linecap="round"/>`
+    : `<path d="M95 ${H(55.4)} q5 2 10 0" stroke="#5a3022" stroke-width="1.6" fill="none" stroke-linecap="round"/>`;
   const head=`
-    <path d="M93 ${T(60)} h14 v18 q-7 4 -14 0z" fill="${skinD}"/>
-    <ellipse cx="82.5" cy="${T(46)}" rx="3.2" ry="5.6" fill="${skin}"/><ellipse cx="117.5" cy="${T(46)}" rx="3.2" ry="5.6" fill="${skin}"/>
-    <path d="M83 ${T(40)} Q83 ${T(22)} 100 ${T(21)} Q117 ${T(22)} 117 ${T(40)} Q117.5 ${T(56)} 111 ${T(63)} Q105 ${T(68)} 100 ${T(68)} Q95 ${T(68)} 89 ${T(63)} Q82.5 ${T(56)} 83 ${T(40)}Z" fill="${skin}"/>
-    <path d="M84.5 ${T(49)} Q86 ${T(62)} 92 ${T(66)} Q100 ${T(71)} 108 ${T(66)} Q114 ${T(62)} 115.5 ${T(49)} Q113 ${T(57)} 108 ${T(59.5)} Q100 ${T(61)} 92 ${T(59.5)} Q87 ${T(57)} 84.5 ${T(49)}Z" fill="url(#${uid}bd)"/>
-    <path d="M94 ${T(52.5)} q6 -2.4 12 0 q-6 1.4 -12 0z" fill="#6f6e6c" opacity=".7"/>
-    <path d="M100 ${T(42)} q-1.8 6.5 -3 8.6 q3 1.8 6 0" stroke="${skinD}" stroke-width="1.1" fill="none" opacity=".8"/>
+    <path d="M91.5 ${H(60)} C91 ${H(68)} 90 ${H(74)} 88 ${H(78)} L112 ${H(78)} C110 ${H(74)} 109 ${H(68)} 108.5 ${H(60)} Z" fill="#9b6a47"/>
+    <path d="M92 ${H(66)} Q100 ${H(71)} 108 ${H(66)}" stroke="${skinD}" stroke-width="1" fill="none" opacity=".4"/>
+    <ellipse cx="82.6" cy="${H(46)}" rx="3.1" ry="5.6" fill="${skinG}"/><ellipse cx="117.4" cy="${H(46)}" rx="3.1" ry="5.6" fill="${skinG}"/>
+    <path d="M83 ${H(40)} Q83 ${H(22)} 100 ${H(21)} Q117 ${H(22)} 117 ${H(40)} Q117.5 ${H(56)} 111 ${H(63)} Q105 ${H(68)} 100 ${H(68)} Q95 ${H(68)} 89 ${H(63)} Q82.5 ${H(56)} 83 ${H(40)}Z" fill="${skinG}"/>
+    <path d="M84.5 ${H(49)} Q86 ${H(62)} 92 ${H(66)} Q100 ${H(71)} 108 ${H(66)} Q114 ${H(62)} 115.5 ${H(49)} Q113 ${H(57)} 108 ${H(59.5)} Q100 ${H(61)} 92 ${H(59.5)} Q87 ${H(57)} 84.5 ${H(49)}Z" fill="url(#${uid}bd)"/>
+    <path d="M94 ${H(52.5)} q6 -2.4 12 0 q-6 1.4 -12 0z" fill="#6f6e6c" opacity=".7"/>
+    <path d="M100 ${H(42)} q-1.8 6.5 -3 8.6 q3 1.8 6 0" stroke="${skinD}" stroke-width="1.1" fill="none" opacity=".8"/>
     ${eyes}${brows}${mouth}
-    <path d="M82 ${T(38.5)} Q82 ${T(19)} 100 ${T(18)} Q118 ${T(19)} 118 ${T(38.5)} Q100 ${T(34)} 82 ${T(38.5)}Z" fill="${navy}"/>
-    <path d="M100 ${T(18)} v16" stroke="#0f1a2b" stroke-width=".8" opacity=".6"/>
-    <path d="M86 ${T(37.6)} Q100 ${T(33)} 116 ${T(37)} Q119 ${T(40.5)} 121 ${T(41)} Q101 ${T(39)} 84 ${T(41.5)}Z" fill="#14213a"/>
-    <text x="100" y="${T(31)}" text-anchor="middle" font-family="Bebas Neue, sans-serif" font-size="8.5" fill="#c9d3e2">50</text>`;
-  const sweat = mood==='huff' ? `<path d="M84 ${T(30)} q-2.4 4.4 0 5.6 q2.4 -1.2 0 -5.6z M116.5 ${T(48)} q-2.2 4 0 5 q2.2 -1 0 -5z" fill="#8cbbe8" opacity=".85"/>` : '';
-  const zzz = mood==='sleepy' ? `<text x="124" y="${T(22)}" font-family="Bebas Neue, sans-serif" font-size="13" fill="#4a7ec7" opacity=".8">z<animate attributeName="opacity" values=".2;.9;.2" dur="3s" repeatCount="indefinite"/></text>` : '';
-  const couchBack = sitting ? `<rect x="22" y="128" width="156" height="86" rx="12" fill="#9c8a6e"/><rect x="14" y="168" width="26" height="74" rx="9" fill="#8a7860"/><rect x="160" y="168" width="26" height="74" rx="9" fill="#8a7860"/>` : '';
-  const couchSeat = sitting ? `<rect x="36" y="196" width="128" height="20" rx="6" fill="#b3a083" opacity=".95"/><rect x="36" y="214" width="128" height="30" rx="4" fill="#8f7d62"/>` : '';
+    <path d="M82 ${H(38.5)} Q82 ${H(19)} 100 ${H(18)} Q118 ${H(19)} 118 ${H(38.5)} Q100 ${H(34)} 82 ${H(38.5)}Z" fill="#1b2a42"/>
+    <path d="M100 ${H(18)} v16" stroke="#0f1a2b" stroke-width=".8" opacity=".6"/>
+    <path d="M86 ${H(37.6)} Q100 ${H(33)} 116 ${H(37)} Q119 ${H(40.5)} 121 ${H(41)} Q101 ${H(39)} 84 ${H(41.5)}Z" fill="#14213a"/>
+    <text x="100" y="${H(31)}" text-anchor="middle" font-family="Bebas Neue, sans-serif" font-size="8.5" fill="#c9d3e2">50</text>`;
+  const sweat = mood==='huff' ? `<path d="M84 ${H(30)} q-2.4 4.4 0 5.6 q2.4 -1.2 0 -5.6z M116.5 ${H(48)} q-2.2 4 0 5 q2.2 -1 0 -5z" fill="#8cbbe8" opacity=".85"/>` : '';
+  const zzz = mood==='sleepy' ? `<text x="124" y="${H(22)}" font-family="Bebas Neue, sans-serif" font-size="13" fill="#4a7ec7" opacity=".8">z<animate attributeName="opacity" values=".2;.9;.2" dur="3s" repeatCount="indefinite"/></text>` : '';
+  const couchBack = sitting ? `<rect x="20" y="126" width="160" height="88" rx="12" fill="#9c8a6e"/><rect x="12" y="168" width="28" height="74" rx="9" fill="#8a7860"/><rect x="160" y="168" width="28" height="74" rx="9" fill="#8a7860"/>` : '';
+  const couchSeat = sitting ? `<rect x="36" y="200" width="128" height="16" rx="6" fill="#b3a083"/><rect x="36" y="214" width="128" height="30" rx="4" fill="#8f7d62"/>` : '';
   return `<svg viewBox="0 0 200 300" class="fifty-svg" role="img" aria-label="Fifty, ${mood}">
     <defs>
-      <linearGradient id="${uid}sk" x1="0" x2="1"><stop offset="0" stop-color="#c38d63"/><stop offset=".55" stop-color="#ad774f"/><stop offset="1" stop-color="#93613f"/></linearGradient>
-      <linearGradient id="${uid}sh" x1="0" x2="1"><stop offset="0" stop-color="#2c4264"/><stop offset=".5" stop-color="#1e3150"/><stop offset="1" stop-color="#14233b"/></linearGradient>
+      <linearGradient id="${uid}sk" x1="0" x2="1"><stop offset="0" stop-color="#c48e64"/><stop offset=".55" stop-color="#ad774f"/><stop offset="1" stop-color="#8f5e3d"/></linearGradient>
+      <linearGradient id="${uid}sh" x1="0" x2="1"><stop offset="0" stop-color="#2d4467"/><stop offset=".45" stop-color="#1f3253"/><stop offset="1" stop-color="#121f35"/></linearGradient>
+      <radialGradient id="${uid}bl"><stop offset="0" stop-color="#5677aa" stop-opacity=".45"/><stop offset="1" stop-color="#5677aa" stop-opacity="0"/></radialGradient>
+      <linearGradient id="${uid}st" x1="0" x2="1"><stop offset="0" stop-color="#3f5f8c"/><stop offset="1" stop-color="#2a4469"/></linearGradient>
       <linearGradient id="${uid}bd" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#5f5d5a" stop-opacity=".55"/><stop offset="1" stop-color="#8c8a86" stop-opacity=".85"/></linearGradient>
     </defs>
-    <ellipse cx="100" cy="${sitting?248:284}" rx="${46+belly*0.3}" ry="5" fill="#000" opacity=".1"/>
+    <ellipse cx="100" cy="${sitting?248:284}" rx="${44+belly*0.3}" ry="5" fill="#000" opacity=".1"/>
     ${couchBack}
-    <g transform="rotate(${lean} 100 284)">
-      ${legs}${sitting?couchSeat:''}${shorts}
-      <g>${breathe}
-        ${sitting?'':arm(1)}
-        ${torso}
-        ${sitting?'':arm(-1)}
-        ${head}${sweat}${zzz}
-      </g>
-      ${sitting?arm(1)+arm(-1):''}
+    ${legs}${sitting?couchSeat:''}${shorts}
+    <g>${breathe}
+      ${sitting?'':arm(1)}${sitting?'':arm(-1)}
+      ${torso}
+      ${head}${sweat}${zzz}
     </g>
+    ${sitting?arm(1)+arm(-1):''}
   </svg>`;
 }
 
