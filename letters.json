@@ -1,0 +1,11 @@
+{
+  "opens": "2028-10-22",
+  "kdf": "PBKDF2-SHA256-310000",
+  "cipher": "AES-GCM-256",
+  "salt": "XdjpdhiKMExQ3NxthdjIVA==",
+  "check": {
+    "iv": "8Qp7gNgWpJgOHO+q",
+    "ct": "SxhyLYvuhhv1U7r383FrWoxyz1tK"
+  },
+  "letters": []
+}
