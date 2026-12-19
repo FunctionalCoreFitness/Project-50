@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Letters to Fifty</title>
+<meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#16243a">
+<link rel="apple-touch-icon" sizes="180x180" href="./icons/icon-180.png">
+<link rel="icon" href="./icons/icon-512.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;500;600;700&family=Barlow:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#141a22;--paper:#fafaf7;--card:#fff;--line:#e3e1d8;--hair:#eeece4;--muted:#7a828c;--navy:#16243a;--steel:#4a7ec7;--green:#3f8f5b;--amber:#c89031;--red:#c0503f;--track:#edebe3;--mono:'JetBrains Mono',ui-monospace,monospace}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Barlow',system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:640px;margin:0 auto;padding:0 16px 60px}
+  header{background:var(--navy);color:#eef1f6;padding:max(22px,env(safe-area-inset-top)) 0 22px;border-bottom:3px solid var(--amber);margin-bottom:18px}
+  .eyebrow{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.26em;font-size:.7rem;font-weight:600;color:var(--amber)}
+  h1{font-family:'Bebas Neue',sans-serif;font-size:2.6rem;line-height:.95;margin:.1em 0}
+  .lead{font-family:'Barlow Condensed',sans-serif;color:#c4ccd9;font-size:1rem}
+  .count{display:flex;gap:18px;margin-top:14px}
+  .count div{font-family:'Bebas Neue',sans-serif;font-size:2rem;line-height:1}
+  .count small{display:block;font-family:'Barlow Condensed',sans-serif;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:#9fb0c6}
+  .back{display:inline-block;margin-top:12px;color:var(--steel);text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-size:.9rem}
+  section{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:18px;margin-bottom:16px}
+  h2{font-family:'Bebas Neue',sans-serif;font-size:1.45rem;margin-bottom:4px}
+  .hint{font-size:.88rem;color:var(--muted);line-height:1.45}
+  label{display:block;font-family:'Barlow Condensed',sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:.78rem;color:var(--muted);margin:14px 0 6px}
+  input,textarea{width:100%;font-family:'Barlow',sans-serif;font-size:1rem;padding:12px;border:1px solid var(--line);border-radius:3px;background:#fff;color:var(--ink)}
+  input[type=password]{font-family:var(--mono)}
+  textarea{min-height:140px;resize:vertical}
+  input:focus,textarea:focus{outline:none;border-color:var(--steel)}
+  button{font-family:'Barlow Condensed',sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:.95rem;padding:12px 18px;border:none;border-radius:3px;cursor:pointer;background:var(--navy);color:#fff}
+  button.ghost{background:transparent;color:var(--navy);border:1px solid var(--navy)}
+  button.link{background:none;color:var(--steel);padding:0;text-transform:none;letter-spacing:0;font-family:'Barlow',sans-serif;font-weight:500;font-size:.85rem}
+  button:disabled{opacity:.45;cursor:not-allowed}
+  .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+  .row button{flex:1}
+  .check{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:.88rem;text-transform:none;letter-spacing:0;font-family:'Barlow',sans-serif;font-weight:400;color:var(--ink)}
+  .check input{width:auto}
+  .warn{background:rgba(200,144,49,.1);border-left:3px solid var(--amber);padding:10px 12px;font-size:.85rem;color:#6e4f12;margin-top:12px;line-height:1.4}
+  .status{display:none;margin-top:12px;padding:9px 12px;border-radius:3px;font-size:.9rem}
+  .status.show{display:block}.status.ok{background:rgba(63,143,91,.1);color:var(--green)}.status.err{background:rgba(192,80,63,.1);color:var(--red)}
+  .tabs{display:flex;gap:6px;margin-bottom:14px}
+  .tab{flex:1;background:var(--track);color:var(--ink)}
+  .tab.on{background:var(--navy);color:#fff}
+  .cam{position:relative;background:#0d1520;border-radius:6px;overflow:hidden;aspect-ratio:3/4;max-height:62vh;margin:0 auto}
+  .cam video{width:100%;height:100%;object-fit:cover;display:block}
+  .cam video.mirror{transform:scaleX(-1)}
+  .cam .idle{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#9fb0c6;text-align:center;padding:20px;font-size:.95rem;gap:12px}
+  .rec-dot{position:absolute;top:12px;left:12px;display:none;align-items:center;gap:6px;background:rgba(0,0,0,.5);color:#fff;font-family:var(--mono);font-size:.85rem;padding:4px 10px;border-radius:14px}
+  .rec-dot.on{display:flex}
+  .rec-dot:before{content:'';width:9px;height:9px;border-radius:50%;background:#e04a3a;animation:bl 1s infinite}
+  @keyframes bl{50%{opacity:.25}}
+  .recbtn{width:76px;height:76px;border-radius:50%;background:#fff;border:5px solid #c0503f;padding:0;display:block;margin:14px auto 0;position:relative}
+  .recbtn:after{content:'';position:absolute;inset:8px;border-radius:50%;background:#c0503f;transition:all .15s}
+  .recbtn.on:after{inset:20px;border-radius:4px}
+  .sealed{display:flex;gap:12px;align-items:center;border-top:1px solid var(--hair);padding:12px 0}
+  .sealed:first-of-type{border-top:none}
+  .wax{flex:0 0 42px;height:42px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#d9574a,#9b2f24);display:flex;align-items:center;justify-content:center;color:#f7d9d3;font-family:'Bebas Neue',sans-serif;font-size:1rem;box-shadow:inset 0 -2px 4px rgba(0,0,0,.25)}
+  .sealed .t{font-family:'Bebas Neue',sans-serif;font-size:1.1rem;line-height:1.1}
+  .sealed .m{font-size:.8rem;color:var(--muted)}
+  .sealed button{margin-left:auto;padding:8px 12px;font-size:.82rem}
+  .opened{margin-top:10px}
+  .opened video{width:100%;border-radius:6px;background:#000}
+  .opened p{white-space:pre-wrap;font-size:1rem;background:#fbfaf6;border:1px solid var(--hair);padding:14px;border-radius:4px}
+  .empty{color:var(--muted);font-size:.9rem}
+  .hide{display:none!important}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="eyebrow">Sealed until October 22, 2028</div>
+  <h1>Letters to Fifty</h1>
+  <div class="lead">Talk to the man you're becoming. He opens these on his 50th birthday.</div>
+  <div class="count" id="count"></div>
+  <a class="back" href="index.html">← Dashboard</a>
+</div></header>
+
+<div class="wrap">
+
+  <!-- one-time setup -->
+  <section id="setup" class="hide">
+    <h2>Set your seal</h2>
+    <div class="hint">Pick a passphrase. Every letter gets locked with it on your phone before it leaves, so nobody, not GitHub, not anyone who finds the site, can see or hear them. Only you, with this passphrase, after your birthday in 2028.</div>
+    <label for="pp1">Passphrase</label><input id="pp1" type="password" autocomplete="new-password">
+    <label for="pp2">Type it again</label><input id="pp2" type="password" autocomplete="new-password">
+    <div class="warn"><b>Write it down and keep it somewhere safe.</b> There's no reset. Lose it, and the letters stay sealed forever.</div>
+    <label for="tok1">GitHub token</label><input id="tok1" type="password" autocomplete="off" placeholder="github_pat_…  (same one as the journal)">
+    <div class="row"><button id="setupBtn">Set my seal</button></div>
+    <div class="status" id="setupStatus"></div>
+  </section>
+
+  <!-- unlock for this visit -->
+  <section id="unlock" class="hide">
+    <h2>Break the seal for this visit</h2>
+    <div class="hint">Enter your passphrase to write a new letter.</div>
+    <label for="pp">Passphrase</label><input id="pp" type="password" autocomplete="current-password">
+    <label class="check"><input type="checkbox" id="rememberPP"> Remember on this phone</label>
+    <div id="tokRow" class="hide"><label for="tok2">GitHub token</label><input id="tok2" type="password" autocomplete="off" placeholder="github_pat_…"></div>
+    <div class="row"><button id="unlockBtn">Unlock</button></div>
+    <div class="status" id="unlockStatus"></div>
+  </section>
+
+  <!-- write -->
+  <section id="write" class="hide">
+    <div class="tabs"><button class="tab on" data-k="video">Video</button><button class="tab" data-k="text">Written</button></div>
+
+    <div id="videoPane">
+      <div class="cam" id="cam">
+        <video id="live" playsinline muted autoplay class="mirror"></video>
+        <video id="review" playsinline controls class="hide"></video>
+        <div class="idle" id="camIdle"><div>Prop the phone up, look at the lens.<br>Fifty's listening.</div><button class="ghost" id="camOn" style="color:#fff;border-color:#fff">Turn on camera</button></div>
+        <div class="rec-dot" id="recDot">0:00</div>
+      </div>
+      <button class="recbtn hide" id="recBtn" aria-label="Record"></button>
+      <div class="hint" id="recHint" style="text-align:center;margin-top:8px">Up to 3 minutes.</div>
+      <div class="row hide" id="reviewRow"><button class="ghost" id="retake">Retake</button><button id="sealVideo">Seal it</button></div>
+    </div>
+
+    <div id="textPane" class="hide">
+      <label for="letter">Dear Fifty,</label>
+      <textarea id="letter" placeholder="Tap the mic on your keyboard and talk, or type."></textarea>
+      <div class="row"><button id="sealText">Seal it</button></div>
+    </div>
+    <div class="status" id="sealStatus"></div>
+  </section>
+
+  <section>
+    <h2>Sealed</h2>
+    <div id="list"><div class="empty">Loading…</div></div>
+  </section>
+
+  <div class="hint" style="text-align:center;padding:4px 0 10px"><button class="link" id="forget">Forget passphrase and token on this phone</button></div>
+</div>
+
+<script>
+const OWNER="FunctionalCoreFitness", REPO="Project-50", BRANCH="main", INDEX="letters.json";
+const OPEN_DATE=new Date(2028,9,22);            // Oct 22 2028, local midnight
+const MAX_SECONDS=180;
+const TOK_KEY="p50_journal_token", PP_KEY="p50_letters_pp";
+const $=id=>document.getElementById(id);
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}},del(k){try{localStorage.removeItem(k)}catch(e){}}};
+const show=(id,on=true)=>$(id).classList.toggle('hide',!on);
+const status=(id,msg,cls)=>{const el=$(id); el.className='status show '+(cls||''); el.textContent=msg;};
+const isOpen=()=>new Date()>=OPEN_DATE;
+let INDEX_DATA=null, KEY=null, TOKEN=null, kind='video';
+
+// ---------- countdown ----------
+function renderCount(){
+  const now=new Date(); let ms=OPEN_DATE-now;
+  if(ms<=0){ $('count').innerHTML='<div>Open them<small>Happy 50th, Omar</small></div>'; return; }
+  const days=Math.floor(ms/864e5);
+  const y=Math.floor(days/365), d=days-y*365;
+  $('count').innerHTML=`<div>${days.toLocaleString()}<small>days to go</small></div>`+(INDEX_DATA?`<div>${(INDEX_DATA.letters||[]).length}<small>sealed</small></div>`:'');
+}
+
+// ---------- crypto: PBKDF2 -> AES-GCM, all on the phone ----------
+const enc=new TextEncoder(), dec=new TextDecoder();
+const b64=buf=>{ const b=new Uint8Array(buf); let s=''; for(let i=0;i<b.length;i+=0x8000) s+=String.fromCharCode.apply(null,b.subarray(i,i+0x8000)); return btoa(s); };
+const unb64=s=>Uint8Array.from(atob(s.replace(/\s/g,'')),c=>c.charCodeAt(0));
+async function deriveKey(pass, saltB64){
+  const base=await crypto.subtle.importKey('raw',enc.encode(pass),'PBKDF2',false,['deriveKey']);
+  return crypto.subtle.deriveKey({name:'PBKDF2',salt:unb64(saltB64),iterations:310000,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['encrypt','decrypt']);
+}
+async function seal(key, bytes){ const iv=crypto.getRandomValues(new Uint8Array(12)); const ct=await crypto.subtle.encrypt({name:'AES-GCM',iv},key,bytes); return {iv:b64(iv), ct}; }
+async function unseal(key, ivB64, ct){ return crypto.subtle.decrypt({name:'AES-GCM',iv:unb64(ivB64)},key,ct); }
+async function checkKey(key, idx){ try{ const pt=await unseal(key, idx.check.iv, unb64(idx.check.ct)); return dec.decode(pt)==='fifty'; }catch(e){ return false; } }
+
+// ---------- GitHub (Git Data API, so big videos fit) ----------
+const gh=async(path,opt={})=>{
+  const r=await fetch(`https://api.github.com/repos/${OWNER}/${REPO}${path}`,{...opt,cache:'no-store',headers:{Authorization:`Bearer ${TOKEN}`,Accept:'application/vnd.github+json',...(opt.headers||{})}});
+  if(r.status===401||r.status===403) throw new Error('GitHub said no to that token.');
+  return r;
+};
+async function freshIndex(){
+  const r=await gh(`/contents/${INDEX}?ref=${BRANCH}&t=${Date.now()}`);
+  if(r.status===404) return null;
+  if(!r.ok) throw new Error('GitHub '+r.status);
+  const j=await r.json(); return JSON.parse(dec.decode(unb64(j.content)));
+}
+// files: [{path, b64}] or [{path, text}]
+async function commitFiles(files, message, mutateIndex){
+  const blobs=[];
+  for(const f of files){
+    if(f.b64){
+      const r=await gh('/git/blobs',{method:'POST',body:JSON.stringify({content:f.b64,encoding:'base64'})});
+      if(!r.ok) throw new Error('upload '+r.status);
+      blobs.push({path:f.path,mode:'100644',type:'blob',sha:(await r.json()).sha});
+    }
+  }
+  for(let attempt=0;attempt<3;attempt++){
+    const idx=await freshIndex();
+    const nextIdx=mutateIndex(idx);
+    const ref=await (await gh(`/git/ref/heads/${BRANCH}`)).json();
+    const head=ref.object.sha;
+    const commit=await (await gh(`/git/commits/${head}`)).json();
+    const tree=[...blobs,{path:INDEX,mode:'100644',type:'blob',content:JSON.stringify(nextIdx,null,2)+'\n'}];
+    const t=await gh('/git/trees',{method:'POST',body:JSON.stringify({base_tree:commit.tree.sha,tree})});
+    if(!t.ok) throw new Error('tree '+t.status);
+    const c=await gh('/git/commits',{method:'POST',body:JSON.stringify({message,tree:(await t.json()).sha,parents:[head]})});
+    if(!c.ok) throw new Error('commit '+c.status);
+    const u=await gh(`/git/refs/heads/${BRANCH}`,{method:'PATCH',body:JSON.stringify({sha:(await c.json()).sha})});
+    if(u.ok){ INDEX_DATA=nextIdx; return; }
+    if(u.status!==422) throw new Error('update '+u.status);   // 422 = someone else pushed first; rebuild and retry
+  }
+  throw new Error('the site changed while saving. Try again.');
+}
+
+// ---------- screens ----------
+async function boot(){
+  try{ INDEX_DATA=await fetch(INDEX+'?v='+Date.now()).then(r=>r.ok?r.json():null); }catch(e){ INDEX_DATA=null; }
+  renderCount(); renderList();
+  TOKEN=store.get(TOK_KEY);
+  if(!INDEX_DATA||!INDEX_DATA.check){ show('setup'); return; }
+  const saved=store.get(PP_KEY);
+  if(saved){ const k=await deriveKey(saved, INDEX_DATA.salt); if(await checkKey(k,INDEX_DATA)){ KEY=k; } }
+  if(KEY && TOKEN){ show('write'); return; }
+  show('unlock'); show('tokRow',!TOKEN);
+}
+
+$('setupBtn').onclick=async()=>{
+  const a=$('pp1').value, b=$('pp2').value, tok=$('tok1').value.trim()||store.get(TOK_KEY);
+  if(a.length<8) return status('setupStatus','Make it at least 8 characters.','err');
+  if(a!==b) return status('setupStatus',"Those don't match.",'err');
+  if(!tok) return status('setupStatus','Paste your GitHub token.','err');
+  TOKEN=tok; $('setupBtn').disabled=true; status('setupStatus','Setting your seal…');
+  try{
+    const salt=b64(crypto.getRandomValues(new Uint8Array(16)));
+    const key=await deriveKey(a,salt);
+    const chk=await seal(key, enc.encode('fifty'));
+    const idx={opens:'2028-10-22',kdf:'PBKDF2-SHA256-310000',cipher:'AES-GCM-256',salt,check:{iv:chk.iv,ct:b64(chk.ct)},letters:[]};
+    await commitFiles([], 'Letters to Fifty: set the seal', old=>{ if(old&&old.check) throw new Error('A seal already exists. Reload the page.'); return idx; });
+    KEY=key; store.set(TOK_KEY,TOKEN);
+    show('setup',false); show('write'); renderCount(); renderList();
+  }catch(e){ status('setupStatus','Not set: '+e.message,'err'); }
+  finally{ $('setupBtn').disabled=false; }
+};
+
+$('unlockBtn').onclick=async()=>{
+  const pass=$('pp').value; if(!pass) return;
+  if(!TOKEN){ const t=$('tok2').value.trim(); if(!t) return status('unlockStatus','Paste your GitHub token too.','err'); TOKEN=t; store.set(TOK_KEY,t); }
+  $('unlockBtn').disabled=true; status('unlockStatus','Checking…');
+  const k=await deriveKey(pass, INDEX_DATA.salt);
+  $('unlockBtn').disabled=false;
+  if(!(await checkKey(k,INDEX_DATA))) return status('unlockStatus',"That's not the passphrase.",'err');
+  KEY=k; if($('rememberPP').checked) store.set(PP_KEY,pass);
+  show('unlock',false); show('write');
+};
+$('forget').onclick=()=>{ store.del(PP_KEY); store.del(TOK_KEY); location.reload(); };
+
+// tabs
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{
+  kind=t.dataset.k; document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x===t));
+  show('videoPane',kind==='video'); show('textPane',kind==='text');
+});
+
+// ---------- video recording ----------
+let stream=null, rec=null, chunks=[], recBlob=null, recMime='', t0=0, tick=null;
+function pickMime(){
+  const opts=['video/mp4;codecs=avc1,mp4a.40.2','video/mp4','video/webm;codecs=vp9,opus','video/webm;codecs=vp8,opus','video/webm'];
+  return (window.MediaRecorder&&opts.find(m=>MediaRecorder.isTypeSupported(m)))||'';
+}
+$('camOn').onclick=async()=>{
+  if(!navigator.mediaDevices||!window.MediaRecorder){ status('sealStatus',"This browser can't record video. Open this page in Safari, or write a letter instead.",'err'); return; }
+  try{
+    stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:'user',width:{ideal:960},height:{ideal:720}},audio:true});
+    $('live').srcObject=stream; show('camIdle',false); show('recBtn');
+  }catch(e){ status('sealStatus',"Couldn't open the camera ("+e.name+"). Check camera permission for this site, or open it in Safari.",'err'); }
+};
+const fmtT=s=>`${Math.floor(s/60)}:${String(Math.floor(s%60)).padStart(2,'0')}`;
+$('recBtn').onclick=()=>{
+  if(rec&&rec.state==='recording'){ rec.stop(); return; }
+  recMime=pickMime(); chunks=[];
+  rec=new MediaRecorder(stream, recMime?{mimeType:recMime,videoBitsPerSecond:1000000,audioBitsPerSecond:64000}:{});
+  rec.ondataavailable=e=>{ if(e.data&&e.data.size) chunks.push(e.data); };
+  rec.onstop=()=>{
+    clearInterval(tick); $('recDot').classList.remove('on'); $('recBtn').classList.remove('on');
+    recMime=(rec.mimeType||recMime||'video/mp4').split(';')[0];
+    recBlob=new Blob(chunks,{type:recMime});
+    $('review').src=URL.createObjectURL(recBlob);
+    show('live',false); show('review'); show('recBtn',false); show('reviewRow');
+    $('recHint').textContent=`${fmtT((Date.now()-t0)/1000)} · ${(recBlob.size/1048576).toFixed(1)} MB. Watch it back, then seal it.`;
+  };
+  rec.start(1000); t0=Date.now(); $('recBtn').classList.add('on'); $('recDot').classList.add('on');
+  tick=setInterval(()=>{ const s=(Date.now()-t0)/1000; $('recDot').textContent=fmtT(s); if(s>=MAX_SECONDS) rec.stop(); },250);
+};
+$('retake').onclick=()=>{ recBlob=null; show('review',false); show('live'); show('recBtn'); show('reviewRow',false); $('recHint').textContent='Up to 3 minutes.'; $('sealStatus').className='status'; };
+
+async function sealLetter(bytes, meta){
+  const id=new Date().toISOString().replace(/[-:T]/g,'').slice(0,14)+'-'+Math.random().toString(36).slice(2,6);
+  status('sealStatus','Locking it on your phone…');
+  const {iv,ct}=await seal(KEY, bytes);
+  status('sealStatus',`Sending ${(ct.byteLength/1048576).toFixed(1)} MB… keep this page open.`);
+  const path=`letters/${id}.bin`;
+  const entry={id,file:path,iv,written:new Date().toISOString(),kind:meta.kind,mime:meta.mime||null,seconds:meta.seconds||null};
+  await commitFiles([{path,b64:b64(ct)}], `Letter to Fifty sealed (${meta.kind})`, old=>{
+    const idx=old||INDEX_DATA; idx.letters=[entry,...(idx.letters||[])]; return idx;
+  });
+  renderCount(); renderList();
+}
+$('sealVideo').onclick=async()=>{
+  if(!recBlob) return; $('sealVideo').disabled=true; $('retake').disabled=true;
+  try{
+    await sealLetter(new Uint8Array(await recBlob.arrayBuffer()),{kind:'video',mime:recMime,seconds:Math.round((Date.now()-t0)/1000)});
+    status('sealStatus','Sealed ✓ See you in 2028.','ok'); $('retake').onclick(); $('sealStatus').className='status show ok';
+  }catch(e){ status('sealStatus','Not sealed: '+e.message+' Your video is still here, try again.','err'); }
+  finally{ $('sealVideo').disabled=false; $('retake').disabled=false; }
+};
+$('sealText').onclick=async()=>{
+  const txt=$('letter').value.trim(); if(!txt) return;
+  $('sealText').disabled=true;
+  try{ await sealLetter(enc.encode(txt),{kind:'text'}); $('letter').value=''; status('sealStatus','Sealed ✓ See you in 2028.','ok'); }
+  catch(e){ status('sealStatus','Not sealed: '+e.message+' Your words are still in the box.','err'); }
+  finally{ $('sealText').disabled=false; }
+};
+
+// ---------- the list ----------
+function renderList(){
+  const L=(INDEX_DATA&&INDEX_DATA.letters)||[];
+  if(!L.length){ $('list').innerHTML='<div class="empty">No letters yet. The first one is the hardest. Say hi to him.</div>'; return; }
+  const open=isOpen();
+  $('list').innerHTML=L.map(e=>{
+    const d=new Date(e.written);
+    const when=d.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
+    const what=e.kind==='video'?`Video${e.seconds?' · '+fmtT(e.seconds):''}`:'Written letter';
+    return `<div class="sealed-wrap"><div class="sealed"><div class="wax">50</div>
+      <div><div class="t">${when}</div><div class="m">${what}</div></div>
+      <button class="ghost" data-id="${e.id}" ${open?'':'disabled'}>${open?'Open':'Sealed'}</button></div>
+      <div class="opened" id="o-${e.id}"></div></div>`;
+  }).join('');
+}
+$('list').onclick=async ev=>{
+  const b=ev.target.closest('button[data-id]'); if(!b||!isOpen()) return;
+  if(!KEY){ show('unlock'); show('tokRow',false); $('pp').focus(); return; }
+  const e=INDEX_DATA.letters.find(x=>x.id===b.dataset.id); const box=$('o-'+e.id);
+  b.disabled=true; b.textContent='Opening…';
+  try{
+    const ct=await fetch(e.file+'?v='+Date.now()).then(r=>{ if(!r.ok) throw new Error(r.status); return r.arrayBuffer(); });
+    const pt=await unseal(KEY,e.iv,ct);
+    box.innerHTML = e.kind==='video' ? `<video controls playsinline src="${URL.createObjectURL(new Blob([pt],{type:e.mime||'video/mp4'}))}"></video>` : `<p></p>`;
+    if(e.kind!=='video') box.querySelector('p').textContent=dec.decode(pt);
+    b.textContent='Opened';
+  }catch(err){ b.disabled=false; b.textContent='Open'; box.innerHTML=`<div class="status show err">Couldn't open it: ${err.message}</div>`; }
+};
+
+setInterval(renderCount,60000);
+boot();
+</script>
+</body>
+</html>

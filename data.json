@@ -1,0 +1,4062 @@
+{
+  "athlete": {
+    "name": "Omar Lima",
+    "birthday": "1978-10-22",
+    "project_start": "2026-06-26",
+    "program_start": "2026-06-29",
+    "current_phase": "Baseline",
+    "current_race_target": "Build a runnable base — first trail 10K"
+  },
+  "_comment": "EDIT THIS FILE TO LOG PROGRESS. For each metric, update 'value' and 'date'. Numbers have NO quotes (32); dates HAVE quotes (\"2026-06-26\"); keep the comma at the end of each line. To record history, add to the 'history' array: {\"value\": 212.3, \"date\": \"2026-02-01\"}. Status auto-computes: green = at/above pacer, yellow = within 10%, red = >10% below. Lab and protocol-only fields are tracked for trend, not scored.",
+  "categories": [
+    {
+      "id": "body",
+      "name": "Body Composition",
+      "source": "BodySpec / DEXA",
+      "cadence": "Every 90 days",
+      "metrics": [
+        {
+          "name": "Weight",
+          "unit": "lb",
+          "value": 222.2,
+          "pacer": 213,
+          "goal": 207,
+          "direction": "down",
+          "date": "2026-11-04",
+          "history": [
+            {
+              "value": 212.3,
+              "date": "2026-02-01"
+            },
+            {
+              "value": 217.5,
+              "date": "2026-06-26"
+            },
+            {
+              "value": 218.9,
+              "date": "2026-08-05"
+            }
+          ]
+        },
+        {
+          "name": "DEXA Body Fat",
+          "unit": "%",
+          "value": 26.6,
+          "pacer": 22,
+          "goal": 19,
+          "direction": "down",
+          "date": "2026-11-04",
+          "history": [
+            {
+              "value": 25.4,
+              "date": "2026-02-01"
+            },
+            {
+              "value": 24.7,
+              "date": "2026-06-26"
+            },
+            {
+              "value": 25.4,
+              "date": "2026-08-05"
+            }
+          ]
+        },
+        {
+          "name": "Fat Mass",
+          "unit": "lb",
+          "value": 59.2,
+          "pacer": 47,
+          "goal": 40,
+          "direction": "down",
+          "date": "2026-11-04",
+          "history": [
+            {
+              "value": 54,
+              "date": "2026-02-01"
+            },
+            {
+              "value": 53.8,
+              "date": "2026-06-26"
+            },
+            {
+              "value": 55.6,
+              "date": "2026-08-05"
+            }
+          ]
+        },
+        {
+          "name": "Lean Mass",
+          "unit": "lb",
+          "value": 154.9,
+          "pacer": 158,
+          "goal": 162,
+          "direction": "up",
+          "date": "2026-11-04",
+          "history": [
+            {
+              "value": 150.1,
+              "date": "2026-02-01"
+            },
+            {
+              "value": 155.6,
+              "date": "2026-06-26"
+            },
+            {
+              "value": 155.2,
+              "date": "2026-08-05"
+            }
+          ]
+        },
+        {
+          "name": "Visceral Fat",
+          "unit": "lb",
+          "value": 1.81,
+          "pacer": 1.5,
+          "goal": 1,
+          "direction": "down",
+          "date": "2026-11-04",
+          "history": [
+            {
+              "value": 1.58,
+              "date": "2026-03-09"
+            },
+            {
+              "value": 1.79,
+              "date": "2026-06-24"
+            },
+            {
+              "value": 1.95,
+              "date": "2026-08-05"
+            }
+          ],
+          "note": "DEXA visceral fat. Lower is better for metabolic health."
+        },
+        {
+          "name": "Bone Density (Z-score)",
+          "unit": "",
+          "value": 2.3,
+          "pacer": 0,
+          "goal": 2,
+          "direction": "up",
+          "date": "2026-08-05",
+          "note": "Total BMD 1.431 g/cm². Z 2.3 = 97–99th percentile — elite. The 'aging strong' headline."
+        },
+        {
+          "name": "A/G Ratio",
+          "unit": "",
+          "value": 1.17,
+          "pacer": 1,
+          "goal": 1,
+          "direction": "down",
+          "date": "2026-08-25",
+          "note": "Android/Gynoid fat. Target < 1.0. Tracks central/visceral fat — the nutrition lever.",
+          "history": [
+            {
+              "value": 1.17,
+              "date": "2026-08-05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "engine",
+      "name": "Cardiovascular Engine",
+      "source": "Apple Health / Apple Watch",
+      "cadence": "Weekly + 90-day review",
+      "metrics": [
+        {
+          "name": "VO2 Max",
+          "unit": "mL/kg/min",
+          "value": 41.71,
+          "pacer": 38,
+          "goal": 50,
+          "direction": "up",
+          "date": "2026-11-13",
+          "note": "Lab-tested (Revolutions in Fitness, 4179 mL/min absolute) -- not an Apple Watch estimate.",
+          "history": [
+            {
+              "value": 34.6,
+              "date": "2026-06-26"
+            },
+            {
+              "value": 33.7,
+              "date": "2026-07-20"
+            },
+            {
+              "value": 33.7,
+              "date": "2026-08-11"
+            },
+            {
+              "value": 37.5,
+              "date": "2026-08-25"
+            }
+          ]
+        },
+        {
+          "name": "Resting HR",
+          "unit": "bpm",
+          "value": 56,
+          "pacer": 53,
+          "goal": 49,
+          "direction": "down",
+          "date": "2026-08-11",
+          "history": [
+            {
+              "value": 54.7,
+              "date": "2026-06-26"
+            },
+            {
+              "value": 57,
+              "date": "2026-07-20"
+            },
+            {
+              "value": 59,
+              "date": "2026-08-01"
+            }
+          ]
+        },
+        {
+          "name": "HRV (SDNN)",
+          "unit": "ms",
+          "value": 45,
+          "pacer": 45,
+          "goal": 60,
+          "direction": "up",
+          "date": "2026-08-25",
+          "note": "90-day avg. Recent daily readings ~52 ms.",
+          "history": [
+            {
+              "value": 42.3,
+              "date": "2026-06-26"
+            },
+            {
+              "value": 51,
+              "date": "2026-07-20"
+            },
+            {
+              "value": 41,
+              "date": "2026-08-01"
+            },
+            {
+              "value": 42,
+              "date": "2026-08-11"
+            }
+          ]
+        },
+        {
+          "name": "Walking HR",
+          "unit": "bpm",
+          "value": 88,
+          "pacer": 80,
+          "goal": 75,
+          "direction": "down",
+          "date": "2026-08-11",
+          "history": [
+            {
+              "value": 82,
+              "date": "2026-06-26"
+            },
+            {
+              "value": 84,
+              "date": "2026-07-20"
+            },
+            {
+              "value": 93,
+              "date": "2026-08-01"
+            }
+          ]
+        },
+        {
+          "name": "Respiratory Rate",
+          "unit": "/min",
+          "value": 12,
+          "pacer": 14,
+          "goal": 14,
+          "direction": "down",
+          "date": "2026-08-11",
+          "history": [
+            {
+              "value": 13.6,
+              "date": "2026-06-26"
+            },
+            {
+              "value": 11.5,
+              "date": "2026-07-20"
+            },
+            {
+              "value": 14.5,
+              "date": "2026-08-01"
+            }
+          ]
+        },
+        {
+          "name": "Blood Oxygen",
+          "unit": "%",
+          "value": 98,
+          "pacer": 95,
+          "goal": 96,
+          "direction": "up",
+          "date": "2026-08-25",
+          "history": [
+            {
+              "value": 95,
+              "date": "2026-06-26"
+            },
+            {
+              "value": 97,
+              "date": "2026-07-20"
+            },
+            {
+              "value": 94,
+              "date": "2026-08-01"
+            },
+            {
+              "value": 98,
+              "date": "2026-08-11"
+            }
+          ]
+        },
+        {
+          "name": "Steps",
+          "unit": "/day",
+          "value": 13897,
+          "pacer": 10000,
+          "goal": 11000,
+          "direction": "up",
+          "date": "2026-08-25",
+          "history": [
+            {
+              "value": 9400,
+              "date": "2026-06-26"
+            },
+            {
+              "value": 9897,
+              "date": "2026-07-20"
+            },
+            {
+              "value": 7304,
+              "date": "2026-08-01"
+            },
+            {
+              "value": 9095,
+              "date": "2026-08-11"
+            }
+          ]
+        },
+        {
+          "name": "Exercise",
+          "unit": "min/day",
+          "value": 71,
+          "pacer": 60,
+          "goal": 60,
+          "direction": "up",
+          "date": "2026-08-25",
+          "history": [
+            {
+              "value": 473,
+              "date": "2026-06-26"
+            },
+            {
+              "value": 49,
+              "date": "2026-07-20"
+            },
+            {
+              "value": 69,
+              "date": "2026-08-01"
+            },
+            {
+              "value": 87,
+              "date": "2026-08-11"
+            }
+          ]
+        },
+        {
+          "name": "Active Calories",
+          "unit": "kcal/wk",
+          "value": 760,
+          "pacer": null,
+          "goal": null,
+          "direction": "up",
+          "date": "2026-08-01",
+          "history": [
+            {
+              "value": 6433,
+              "date": "2026-06-26"
+            },
+            {
+              "value": 828,
+              "date": "2026-07-20"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gait",
+      "name": "Gait & Mobility",
+      "source": "Apple Health (iPhone walking metrics)",
+      "cadence": "Passive daily — watch for asymmetry",
+      "metrics": [
+        {
+          "name": "Walking Asymmetry",
+          "unit": "%",
+          "value": 10.1,
+          "pacer": 3,
+          "goal": 1,
+          "direction": "down",
+          "date": "2026-08-01",
+          "note": "LIMP DETECTOR. Latest spike to 19% (6-mo avg is 10%). One high reading isn't a diagnosis - watch whether it stays elevated. Apple flags >3%.",
+          "warnOver": 3,
+          "warnLabel": "Walking asymmetry elevated",
+          "history": [
+            {
+              "value": 10,
+              "date": "2026-03-26"
+            },
+            {
+              "value": 19,
+              "date": "2026-06-25"
+            },
+            {
+              "value": 6,
+              "date": "2026-07-20"
+            },
+            {
+              "value": 4.7,
+              "date": "2026-08-01"
+            }
+          ]
+        },
+        {
+          "name": "Double Support Time",
+          "unit": "%",
+          "value": 33.6,
+          "pacer": 30,
+          "goal": 25,
+          "direction": "down",
+          "date": "2026-08-01",
+          "note": "% of stride both feet down. Healthy 20-40%; you're at 33.4%, upper-normal. Watch for upward drift.",
+          "history": [
+            {
+              "value": 33.4,
+              "date": "2026-06-26"
+            },
+            {
+              "value": 31.8,
+              "date": "2026-07-20"
+            }
+          ]
+        },
+        {
+          "name": "Walking Speed",
+          "unit": "mph",
+          "value": 2.1,
+          "pacer": 3,
+          "goal": 3.3,
+          "direction": "up",
+          "date": "2026-08-01",
+          "note": "iPhone walking pace (not running). 6-mo range 1-4.3 mph.",
+          "history": [
+            {
+              "value": 2,
+              "date": "2026-06-26"
+            },
+            {
+              "value": 2.2,
+              "date": "2026-07-20"
+            }
+          ]
+        },
+        {
+          "name": "Step Length",
+          "unit": "in",
+          "value": 22.8,
+          "pacer": 28,
+          "goal": 30,
+          "direction": "up",
+          "date": "2026-08-01",
+          "note": "Walking step length. 6-mo range 11-47 in.",
+          "history": [
+            {
+              "value": 22,
+              "date": "2026-06-26"
+            },
+            {
+              "value": 24.8,
+              "date": "2026-07-20"
+            }
+          ]
+        },
+        {
+          "name": "Walking Steadiness",
+          "unit": "score",
+          "value": 100,
+          "pacer": null,
+          "goal": null,
+          "direction": "up",
+          "date": "2026-08-01",
+          "note": "Apple rating: OK (logged as 100). Stable all 6 months.",
+          "history": [
+            {
+              "value": 100,
+              "date": "2026-07-20"
+            }
+          ]
+        },
+        {
+          "name": "Walking Asymmetry (6mo avg)",
+          "unit": "%",
+          "value": 10,
+          "pacer": 5,
+          "goal": 3,
+          "direction": "down",
+          "date": "2026-06-26",
+          "note": "6-month average - the stable baseline. Smooths out single-day spikes."
+        },
+        {
+          "name": "Six-Minute Walk",
+          "unit": "m",
+          "value": 497,
+          "pacer": 450,
+          "goal": 500,
+          "direction": "up",
+          "date": "2026-08-01",
+          "note": "Predicted walk distance / exercise capacity. 500m is Apple's estimate ceiling.",
+          "history": [
+            {
+              "value": 488,
+              "date": "2026-06-26"
+            },
+            {
+              "value": 492,
+              "date": "2026-07-20"
+            }
+          ]
+        },
+        {
+          "name": "Ground Contact Time",
+          "unit": "ms",
+          "value": 290,
+          "pacer": 280,
+          "goal": 250,
+          "direction": "down",
+          "date": "2026-08-01",
+          "note": "Running: time each foot is on the ground. Lower = more efficient. Elite ~200ms.",
+          "history": [
+            {
+              "value": 275,
+              "date": "2026-05-16"
+            },
+            {
+              "value": 290,
+              "date": "2026-07-20"
+            }
+          ]
+        },
+        {
+          "name": "Running Stride Length",
+          "unit": "m",
+          "value": 0.81,
+          "pacer": null,
+          "goal": null,
+          "direction": "up",
+          "date": "2026-08-01",
+          "note": "Running stride. Will lengthen as run fitness builds.",
+          "history": [
+            {
+              "value": 0.9,
+              "date": "2026-06-26"
+            },
+            {
+              "value": 0.81,
+              "date": "2026-07-20"
+            }
+          ]
+        },
+        {
+          "name": "Vertical Oscillation",
+          "unit": "cm",
+          "value": 8.8,
+          "pacer": 10,
+          "goal": 8,
+          "direction": "down",
+          "date": "2026-08-01",
+          "note": "Running: vertical bounce. Lower = less wasted energy. Good runners 6-9 cm.",
+          "history": [
+            {
+              "value": 8.7,
+              "date": "2026-06-26"
+            },
+            {
+              "value": 8.8,
+              "date": "2026-07-20"
+            }
+          ]
+        },
+        {
+          "name": "Stair Speed Down",
+          "unit": "ft/s",
+          "value": 0.69,
+          "pacer": null,
+          "goal": null,
+          "direction": "up",
+          "date": "2026-08-01",
+          "note": "Descending stair speed - mobility/control marker. Watch for drops.",
+          "history": [
+            {
+              "value": 0.67,
+              "date": "2026-06-21"
+            },
+            {
+              "value": 1.5,
+              "date": "2026-07-20"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aerobic",
+      "name": "Aerobic Capacity",
+      "source": "Field test",
+      "cadence": "Every 90 days",
+      "metrics": [
+        {
+          "name": "PACER Test",
+          "unit": "shuttles",
+          "value": null,
+          "pacer": null,
+          "goal": null,
+          "direction": "up",
+          "date": null,
+          "note": "Stop after two misses. Retarget each retest."
+        },
+        {
+          "name": "Cooper 12-min Run",
+          "unit": "mi",
+          "value": 1.36,
+          "pacer": 1.5,
+          "goal": 1.75,
+          "direction": "up",
+          "date": "2026-09-19",
+          "note": "Max distance covered in 12 min."
+        }
+      ]
+    },
+    {
+      "id": "strength-endurance",
+      "name": "Strength Endurance",
+      "source": "Max reps to technical failure",
+      "cadence": "Every 3–6 months",
+      "metrics": [
+        {
+          "name": "Push-ups",
+          "unit": "reps",
+          "value": 40,
+          "pacer": 40,
+          "goal": 50,
+          "direction": "up",
+          "date": "2026-07-04"
+        },
+        {
+          "name": "Pull-ups",
+          "unit": "reps",
+          "value": 9,
+          "pacer": 9,
+          "goal": 15,
+          "direction": "up",
+          "date": "2026-07-04"
+        },
+        {
+          "name": "Chin-ups",
+          "unit": "reps",
+          "value": 10,
+          "pacer": 10,
+          "goal": 16,
+          "direction": "up",
+          "date": "2026-07-04"
+        },
+        {
+          "name": "Dips",
+          "unit": "reps",
+          "value": 17,
+          "pacer": 17,
+          "goal": 30,
+          "direction": "up",
+          "date": "2026-07-04"
+        },
+        {
+          "name": "Hanging Knee Raises",
+          "unit": "reps",
+          "value": 8,
+          "pacer": 12,
+          "goal": 20,
+          "direction": "up",
+          "date": "2026-07-04",
+          "note": "Or toes-to-bar."
+        }
+      ]
+    },
+    {
+      "id": "timed",
+      "name": "Timed Tests",
+      "source": "Max hold / time",
+      "cadence": "Every 3–6 months",
+      "metrics": [
+        {
+          "name": "Plank",
+          "unit": "sec",
+          "value": 90,
+          "pacer": 90,
+          "goal": 150,
+          "direction": "up",
+          "date": "2026-07-18"
+        },
+        {
+          "name": "Side Plank L",
+          "unit": "sec",
+          "value": 61.54,
+          "pacer": 60,
+          "goal": 90,
+          "direction": "up",
+          "date": "2026-07-18"
+        },
+        {
+          "name": "Side Plank R",
+          "unit": "sec",
+          "value": 61.13,
+          "pacer": 60,
+          "goal": 90,
+          "direction": "up",
+          "date": "2026-07-18"
+        },
+        {
+          "name": "Wall Sit",
+          "unit": "sec",
+          "value": 61.64,
+          "pacer": 90,
+          "goal": 150,
+          "direction": "up",
+          "date": "2026-07-18"
+        },
+        {
+          "name": "Dead Hang",
+          "unit": "sec",
+          "value": 75,
+          "pacer": 75,
+          "goal": 120,
+          "direction": "up",
+          "date": "2026-07-18"
+        },
+        {
+          "name": "Farmer Carry 70s",
+          "unit": "sec",
+          "value": 85,
+          "pacer": 45,
+          "goal": 75,
+          "direction": "up",
+          "date": "2026-07-18",
+          "note": "Fixed weight, max time (or log distance)."
+        }
+      ]
+    },
+    {
+      "id": "max-strength",
+      "name": "Max Strength",
+      "source": "Tested 1-rep max",
+      "cadence": "Every 6 months",
+      "metrics": [
+        {
+          "name": "Barbell Deadlift",
+          "unit": "lb 1RM",
+          "value": 305,
+          "pacer": 305,
+          "goal": 380,
+          "direction": "up",
+          "date": "2026-10-31",
+          "note": "Goal: bodyweight+ pull."
+        },
+        {
+          "name": "Bench Press",
+          "unit": "lb 1RM",
+          "value": 225,
+          "pacer": 195,
+          "goal": 218,
+          "direction": "up",
+          "date": "2026-10-31",
+          "note": "Goal: bodyweight bench (~217 lb)."
+        },
+        {
+          "name": "Back Squat",
+          "unit": "lb 1RM",
+          "value": 225,
+          "pacer": 185,
+          "goal": 218,
+          "direction": "up",
+          "date": "2026-10-31",
+          "note": "Goal: bodyweight."
+        },
+        {
+          "name": "Romanian Deadlift",
+          "unit": "lb 1RM",
+          "value": 225,
+          "pacer": 195,
+          "goal": 218,
+          "direction": "up",
+          "date": "2026-10-31",
+          "note": "Goal: bodyweight RDL."
+        },
+        {
+          "name": "Overhead Press",
+          "unit": "lb 1RM",
+          "value": 155,
+          "pacer": 135,
+          "goal": 160,
+          "direction": "up",
+          "date": "2026-10-31"
+        }
+      ]
+    },
+    {
+      "id": "power",
+      "name": "Power",
+      "source": "Best of 3 attempts",
+      "cadence": "Every 6 months",
+      "metrics": [
+        {
+          "name": "Vertical Jump",
+          "unit": "in",
+          "value": 19,
+          "pacer": 20,
+          "goal": 22,
+          "direction": "up",
+          "date": "2026-11-13"
+        },
+        {
+          "name": "Broad Jump",
+          "unit": "ft",
+          "value": 5.75,
+          "pacer": 6.5,
+          "goal": 7,
+          "direction": "up",
+          "date": "2026-11-13",
+          "note": "Logged as 69 in, converted to ft to match this metric's units."
+        },
+        {
+          "name": "Med Ball Chest Throw",
+          "unit": "ft",
+          "value": 27,
+          "pacer": 27.68,
+          "goal": 28.35,
+          "direction": "up",
+          "date": "2026-11-13",
+          "note": "Set baseline, then beat by 5%. Logged as 9 yd, converted to ft. Pacer is +2.5%, goal is +5% off the 27 ft baseline."
+        },
+        {
+          "name": "Med Ball Rotational Throw L",
+          "unit": "ft",
+          "value": 33,
+          "pacer": 36,
+          "goal": 37.8,
+          "direction": "up",
+          "date": "2026-11-13",
+          "note": "Logged as 11 yd, converted to ft. L is the weaker side (R baseline is 36 ft, 9% ahead) -- pacer/goal match R's numbers so L closes the gap instead of improving on its own curve and keeping the imbalance."
+        },
+        {
+          "name": "Med Ball Rotational Throw R",
+          "unit": "ft",
+          "value": 36,
+          "pacer": 36.9,
+          "goal": 37.8,
+          "direction": "up",
+          "date": "2026-11-13",
+          "note": "Logged as 12 yd, converted to ft. Pacer is +2.5%, goal is +5% off the 36 ft baseline -- R is the stronger side, so it keeps its own curve. L's pacer/goal were reset to match R's numbers so both sides converge on the same 37.8 ft goal."
+        }
+      ]
+    },
+    {
+      "id": "speed",
+      "name": "Speed & Agility",
+      "source": "Fastest time wins",
+      "cadence": "Every 6 months",
+      "metrics": [
+        {
+          "name": "10-yard Sprint",
+          "unit": "sec",
+          "value": null,
+          "pacer": null,
+          "goal": null,
+          "direction": "down",
+          "date": null
+        },
+        {
+          "name": "40-yard Sprint",
+          "unit": "sec",
+          "value": 5.97,
+          "pacer": 5.82,
+          "goal": 5.67,
+          "direction": "down",
+          "date": "2026-11-13",
+          "note": "Pacer is -2.5%, goal is -5% off the 5.97s baseline -- not a combine standard, which wouldn't fit this program."
+        },
+        {
+          "name": "5-10-5 Shuttle",
+          "unit": "sec",
+          "value": 6.20,
+          "pacer": 6.05,
+          "goal": 5.89,
+          "direction": "down",
+          "date": "2026-11-13",
+          "note": "Pacer is -2.5%, goal is -5% off the 6.20s baseline -- not a combine standard, which wouldn't fit this program."
+        },
+        {
+          "name": "T-Test",
+          "unit": "sec",
+          "value": 11.71,
+          "pacer": 11.42,
+          "goal": 11.12,
+          "direction": "down",
+          "date": "2026-11-13",
+          "note": "Pacer is -2.5%, goal is -5% off the 11.71s baseline -- not a combine standard, which wouldn't fit this program."
+        }
+      ]
+    },
+    {
+      "id": "longevity",
+      "name": "Longevity Tests",
+      "source": "Manual assessment",
+      "cadence": "Every 6 months, monthly quick checks",
+      "metrics": [
+        {
+          "name": "Sit-to-Stand (30s)",
+          "unit": "reps",
+          "value": 25,
+          "pacer": 20,
+          "goal": 25,
+          "direction": "up",
+          "date": "2026-08-09"
+        },
+        {
+          "name": "Single-Leg Balance, Eyes Open (L)",
+          "unit": "sec",
+          "value": 100,
+          "pacer": 52,
+          "goal": 90,
+          "direction": "up",
+          "date": "2026-08-09",
+          "history": [
+            {
+              "value": 100,
+              "date": "2026-08-11"
+            },
+            {
+              "value": 100,
+              "date": "2026-08-11"
+            }
+          ]
+        },
+        {
+          "name": "Single-Leg Balance, Eyes Open (R)",
+          "unit": "sec",
+          "value": 100,
+          "pacer": 52,
+          "goal": 90,
+          "direction": "up",
+          "date": "2026-08-09"
+        },
+        {
+          "name": "Single-Leg Balance, Eyes Closed (L)",
+          "unit": "sec",
+          "value": 18,
+          "pacer": 15,
+          "goal": 30,
+          "direction": "up",
+          "date": "2026-08-09",
+          "history": [
+            {
+              "value": 18,
+              "date": "2026-08-11"
+            },
+            {
+              "value": 21,
+              "date": "2026-08-11"
+            }
+          ]
+        },
+        {
+          "name": "Single-Leg Balance, Eyes Closed (R)",
+          "unit": "sec",
+          "value": 21,
+          "pacer": 15,
+          "goal": 30,
+          "direction": "up",
+          "date": "2026-08-09"
+        },
+        {
+          "name": "Grip Strength L *",
+          "unit": "kg",
+          "value": 53.2,
+          "pacer": 53,
+          "goal": 58,
+          "direction": "up",
+          "date": "2026-08-05",
+          "note": "* Post-surgical arm — goal is symmetry with R. Gap now 2.7 kg; watch it close over 2 yrs."
+        },
+        {
+          "name": "Grip Strength R",
+          "unit": "kg",
+          "value": 55.9,
+          "pacer": 55,
+          "goal": 60,
+          "direction": "up",
+          "date": "2026-08-05"
+        },
+        {
+          "name": "HR Recovery (1 min)",
+          "unit": "bpm drop",
+          "value": 51,
+          "pacer": 25,
+          "goal": 60,
+          "direction": "up",
+          "date": "2026-08-11",
+          "note": "51 bpm drop in 60s (SweetBeat HRV). Excellent band. Goal 60 = Superb tier. Peak HR ~157."
+        }
+      ]
+    },
+    {
+      "id": "movement",
+      "name": "Movement & Independence",
+      "source": "Manual assessment",
+      "cadence": "Every 6 months, monthly quick checks",
+      "metrics": [
+        {
+          "name": "Deep Squat Hold",
+          "unit": "min",
+          "value": 5.17,
+          "pacer": 2.5,
+          "goal": 5,
+          "direction": "up",
+          "date": "2026-08-05"
+        },
+        {
+          "name": "Floor Rise (no hands)",
+          "unit": "sec",
+          "value": 2,
+          "pacer": 8,
+          "goal": 5,
+          "direction": "down",
+          "date": "2026-08-05"
+        },
+        {
+          "name": "Sit Cross-legged",
+          "unit": "min",
+          "value": 10.17,
+          "pacer": 3.5,
+          "goal": 10,
+          "direction": "up",
+          "date": "2026-08-05"
+        }
+      ]
+    },
+    {
+      "id": "endurance",
+      "name": "Endurance & Race Readiness",
+      "source": "Apple Health / race results",
+      "cadence": "Weekly + race day",
+      "metrics": [
+        {
+          "name": "Weekly Run Volume",
+          "unit": "mi",
+          "value": null,
+          "pacer": null,
+          "goal": null,
+          "direction": "up",
+          "date": null
+        },
+        {
+          "name": "Longest Run",
+          "unit": "mi",
+          "value": null,
+          "pacer": null,
+          "goal": null,
+          "direction": "up",
+          "date": null
+        },
+        {
+          "name": "Longest Hike",
+          "unit": "mi",
+          "value": null,
+          "pacer": null,
+          "goal": null,
+          "direction": "up",
+          "date": null
+        },
+        {
+          "name": "5K Time",
+          "unit": "min",
+          "value": null,
+          "pacer": 32,
+          "goal": 27,
+          "direction": "down",
+          "date": null
+        },
+        {
+          "name": "Trail 10K",
+          "unit": "min",
+          "value": null,
+          "pacer": null,
+          "goal": null,
+          "direction": "down",
+          "date": null
+        },
+        {
+          "name": "45-lb Ruck 5mi",
+          "unit": "min",
+          "value": null,
+          "pacer": 82,
+          "goal": 75,
+          "direction": "down",
+          "date": null
+        },
+        {
+          "name": "BJJ Rounds",
+          "unit": "x5min",
+          "value": null,
+          "pacer": 6,
+          "goal": 6,
+          "direction": "up",
+          "date": null
+        }
+      ]
+    },
+    {
+      "id": "recovery",
+      "name": "Recovery",
+      "source": "Apple Health + science-based protocols",
+      "cadence": "Daily / weekly",
+      "metrics": [
+        {
+          "name": "Sleep Duration",
+          "unit": "hr",
+          "value": 6.75,
+          "pacer": 7.5,
+          "goal": 7.75,
+          "direction": "up",
+          "date": "2026-06-26"
+        },
+        {
+          "name": "Deep Sleep",
+          "unit": "%",
+          "value": 15,
+          "pacer": 18,
+          "goal": 20,
+          "direction": "up",
+          "date": "2026-06-26",
+          "history": []
+        },
+        {
+          "name": "Mindful Minutes",
+          "unit": "min",
+          "value": null,
+          "pacer": 10,
+          "goal": 15,
+          "direction": "up",
+          "date": null,
+          "note": "Synced from Apple Health. Watch Breathe/Mindfulness sessions land here — this is the signal that auto-ticks the morning recovery stack."
+        },
+        {
+          "name": "HRV Weekly Avg",
+          "unit": "ms",
+          "value": 42.3,
+          "pacer": 45,
+          "goal": 60,
+          "direction": "up",
+          "date": "2026-06-26"
+        },
+        {
+          "name": "Subjective Recovery",
+          "unit": "/10",
+          "value": null,
+          "pacer": 7,
+          "goal": 8,
+          "direction": "up",
+          "date": null
+        },
+        {
+          "name": "Sauna",
+          "unit": "min/wk",
+          "value": null,
+          "pacer": 57,
+          "goal": 57,
+          "direction": "up",
+          "date": null,
+          "note": "~4 sessions x 15 min. Cardiovascular benefit peaks 4-7x/wk (Finnish cohort)."
+        },
+        {
+          "name": "Cold Plunge",
+          "unit": "min/wk",
+          "value": null,
+          "pacer": 11,
+          "goal": 11,
+          "direction": "up",
+          "date": null,
+          "note": "Soberg Principle: 11 min/wk over 2-3 sessions, ~1-3 min each. More isn't better."
+        },
+        {
+          "name": "Steam Sauna",
+          "unit": "min/wk",
+          "value": null,
+          "pacer": 45,
+          "goal": 45,
+          "direction": "up",
+          "date": null,
+          "note": "Heat exposure dosing similar to dry sauna; combine total heat time."
+        },
+        {
+          "name": "Red Light Therapy",
+          "unit": "sessions/wk",
+          "value": null,
+          "pacer": 4,
+          "goal": 4,
+          "direction": "up",
+          "date": null,
+          "note": "3-5 sessions/wk, 10-20 min each. Rest days between (biphasic dose response)."
+        },
+        {
+          "name": "Wim Hof Breathing",
+          "unit": "sessions/wk",
+          "value": null,
+          "pacer": 7,
+          "goal": 7,
+          "direction": "up",
+          "date": null,
+          "note": "Official method: ~20 min daily, 3-4 rounds. Always seated/lying, never near water."
+        }
+      ]
+    },
+    {
+      "id": "labs",
+      "name": "Health & Labs",
+      "source": "Function Health / labs",
+      "cadence": "Lab cycle",
+      "locked": {
+        "file": "labs.enc.json",
+        "summary": {"green":65,"amber":0,"red":14,"untested":6,"tested":79,"flagged":15},
+        "note": "Blood work is encrypted. Only the in-range counts are public, so the score still works."
+      },
+      "metrics": []
+    },
+    {
+      "id": "nutrition",
+      "name": "Nutrition",
+      "source": "Apple Health (nutrition app)",
+      "cadence": "Daily",
+      "metrics": [
+        {
+          "name": "Fiber",
+          "unit": "g",
+          "value": null,
+          "pacer": 40,
+          "goal": 40,
+          "direction": "up",
+          "date": null,
+          "note": "🔒 Lab-linked note"
+        },
+        {
+          "name": "Sugar",
+          "unit": "g",
+          "value": null,
+          "pacer": 40,
+          "goal": 40,
+          "direction": "down",
+          "date": null,
+          "note": "🔒 Lab-linked note"
+        },
+        {
+          "name": "Saturated Fat",
+          "unit": "g",
+          "value": null,
+          "pacer": 20,
+          "goal": 20,
+          "direction": "down",
+          "date": null,
+          "note": "🔒 Lab-linked note"
+        },
+        {
+          "name": "Protein",
+          "unit": "g",
+          "value": null,
+          "pacer": 165,
+          "goal": 165,
+          "direction": "up",
+          "date": null,
+          "note": "🔒 Lab-linked note"
+        },
+        {
+          "name": "Water",
+          "unit": "fl oz",
+          "value": null,
+          "pacer": 120,
+          "goal": 120,
+          "direction": "up",
+          "date": null,
+          "note": "🔒 Lab-linked note"
+        },
+        {
+          "name": "Vitamin D (diet)",
+          "unit": "mcg",
+          "value": null,
+          "pacer": 100,
+          "goal": 100,
+          "direction": "up",
+          "date": null,
+          "note": "🔒 Lab-linked note",
+          "watch": true
+        },
+        {
+          "name": "Folate (diet)",
+          "unit": "mcg",
+          "value": null,
+          "pacer": 400,
+          "goal": 400,
+          "direction": "up",
+          "date": null,
+          "note": "🔒 Lab-linked note"
+        },
+        {
+          "name": "B12 (diet)",
+          "unit": "mcg",
+          "value": null,
+          "pacer": 2.4,
+          "goal": 2.4,
+          "direction": "up",
+          "date": null,
+          "note": "🔒 Lab-linked note",
+          "watch": true
+        },
+        {
+          "name": "Zinc (diet)",
+          "unit": "mg",
+          "value": null,
+          "pacer": 11,
+          "goal": 11,
+          "direction": "up",
+          "date": null,
+          "note": "🔒 Lab-linked note",
+          "watch": true
+        },
+        {
+          "name": "Magnesium (diet)",
+          "unit": "mg",
+          "value": null,
+          "pacer": 420,
+          "goal": 420,
+          "direction": "up",
+          "date": null,
+          "note": "🔒 Lab-linked note",
+          "watch": true
+        },
+        {
+          "name": "Potassium (diet)",
+          "unit": "mg",
+          "value": null,
+          "pacer": 3400,
+          "goal": 3400,
+          "direction": "up",
+          "date": null,
+          "note": "🔒 Lab-linked note",
+          "watch": true
+        },
+        {
+          "name": "Sodium (diet)",
+          "unit": "mg",
+          "value": null,
+          "pacer": null,
+          "goal": null,
+          "direction": "neutral",
+          "date": null,
+          "note": "🔒 Lab-linked note"
+        }
+      ]
+    }
+  ],
+  "protocol": {
+    "groups": [
+      {
+        "title": "Supplement Stack",
+        "items": [
+          {
+            "name": "A-2 Thyroid Peptide Bioregulator",
+            "purpose": "Thyroid support tied to the Dec diagnosis — peptide bioregulator aimed at helping normal thyroid function as part of ongoing management."
+          },
+          {
+            "name": "Vitamin D",
+            "purpose": "Flagged still-low on the latest panel. Supports immune function, bone density, and hormone production — keep supplementing until levels come up."
+          },
+          {
+            "name": "Curcumin",
+            "purpose": "Anti-inflammatory. Helps manage training-load inflammation and supports joint recovery across BJJ, strength, and long aerobic days."
+          },
+          {
+            "name": "Berberine",
+            "purpose": "Metabolic / glucose support — helps blood-sugar regulation and works alongside the nutrition changes since December."
+          },
+          {
+            "name": "Omega-3",
+            "purpose": "Directly counters the high omega 6:3 ratio on the panel. Anti-inflammatory and cardiovascular support — the lever to raise omega-3 while lowering omega-6."
+          },
+          {
+            "name": "Zinc Picolinate",
+            "purpose": "Immune, hormonal, and recovery support. Well-absorbed form; supports testosterone and tissue repair under heavy training."
+          },
+          {
+            "name": "Magnesium",
+            "purpose": "Flagged on the RBC panel. Supports sleep quality, muscle function, and recovery — foundational for a high-volume training block."
+          },
+          {
+            "name": "Methyl Guard",
+            "purpose": "Methylation / B-vitamin support. Panel showed high-normal methylation markers — supports healthy homocysteine and B-vitamin metabolism."
+          }
+        ],
+        "note": "Selenium and NAD+ removed per latest review."
+      },
+      {
+        "title": "Training Schedule (weekly)",
+        "items": [
+          "BJJ: 4 sessions",
+          "Strength: 2 sessions",
+          "Zone 2: building",
+          "Mobility: daily",
+          "Recovery: daily"
+        ]
+      },
+      {
+        "title": "Recovery Equipment",
+        "items": [
+          "Cold Plunge",
+          "Infrared Sauna",
+          "Steam Sauna",
+          "4 Red Light Panels",
+          "Chilipad",
+          "25 lb Weighted Blanket",
+          "Power Plate Pro",
+          "Normatec Boots",
+          "Normatec Hips",
+          "Normatec Shoulders",
+          "Foam Rollers",
+          "Battle Star Roller",
+          "Mobility Balls",
+          "Massage Gun"
+        ]
+      },
+      {
+        "title": "Performance Goals",
+        "items": [
+          "Strength: bodyweight bench, squat, deadlift, RDL",
+          "Endurance: 100-mile trail ultra (2028)",
+          "Body comp: cut fat, hold/build lean mass",
+          "Cardio: VO2 max 34.6 to 50+",
+          "Recovery: raise HRV, improve sleep continuity, fewer awakenings"
+        ]
+      }
+    ]
+  },
+  "phases": [
+    {
+      "n": 1,
+      "name": "Origin Story",
+      "note": "Thyroid discovery and Function Health",
+      "from": "2026-06-26",
+      "anchor": "Project start — Function Health panel, thyroid discovery"
+    },
+    {
+      "n": 2,
+      "name": "Baseline",
+      "note": "BodySpec, Apple Health, strength/movement testing",
+      "from": "2026-06-29",
+      "anchor": "Week 1, baseline testing panel"
+    },
+    {
+      "n": 3,
+      "name": "Build Foundation",
+      "note": "Strength, mobility, recovery, health markers",
+      "from": "2026-07-06",
+      "anchor": "Week 2 — Block 1 training begins"
+    },
+    {
+      "n": 4,
+      "name": "Become a Runner Again",
+      "note": "Run durability and trail exposure",
+      "from": "2026-09-21",
+      "anchor": "Week 13 — Block 2, run durability and first trail race build"
+    },
+    {
+      "n": 5,
+      "name": "Trail Athlete",
+      "note": "Elevation, nutrition, gear, long efforts",
+      "from": "2026-12-14",
+      "anchor": "After the Dec 5 trail half — build to the 2027 marathon"
+    },
+    {
+      "n": 6,
+      "name": "Ultra Foundation",
+      "note": "50K, 50-mile or 100K prep",
+      "from": "2027-03-21",
+      "anchor": "After the bridge marathon — 50K, 50-mile, 100K progression"
+    },
+    {
+      "n": 7,
+      "name": "100-Mile Goal",
+      "note": "Final race build and execution",
+      "from": "2028-07-01",
+      "anchor": "Final build to Canyonlands 100"
+    }
+  ],
+  "current_focus": {
+    "month": "July 2026",
+    "focus": "Improve sleep continuity",
+    "why": "Foundation pillar. Better sleep raises HRV and recovery before the aerobic build.",
+    "pillar": "Foundation"
+  },
+  "wins": [
+    {
+      "label": "Biological age under 40",
+      "achieved": true,
+      "date": "2026-05-15",
+      "note": "37.6 years on Function Health."
+    },
+    {
+      "label": "Glucose back in range",
+      "achieved": true,
+      "date": "2026-05-15",
+      "note": "114 to 83 mg/dL."
+    },
+    {
+      "label": "Lean mass gain +5 lb",
+      "achieved": true,
+      "date": "2026-06-26",
+      "note": "150.1 to 155.6 lb."
+    },
+    {
+      "label": "First 10 strict pull-ups",
+      "achieved": false,
+      "check": { "metric": "Pull-ups", "op": ">=", "value": 10 }
+    },
+    {
+      "label": "VO2 max above 40",
+      "achieved": false,
+      "check": { "metric": "VO2 Max", "op": ">", "value": 40 }
+    },
+    {
+      "label": "Body fat under 22%",
+      "achieved": false,
+      "check": { "metric": "DEXA Body Fat", "op": "<", "value": 22 }
+    },
+    {
+      "label": "ApoB in range",
+      "achieved": false,
+      "check": { "metric": "ApoB", "op": "in_range" }
+    },
+    {
+      "label": "First trail 10K",
+      "achieved": true,
+      "date": "Dec 5 2026 · went past it with the 13.6 mi Peacock Gap trail half",
+      "check": { "metric": "Trail 10K", "op": "logged" }
+    },
+    {
+      "label": "First 20-mile run",
+      "achieved": false,
+      "check": { "metric": "Longest Run", "op": ">=", "value": 20 }
+    },
+    {
+      "label": "50K finish",
+      "achieved": false
+    },
+    {
+      "label": "100-mile finish",
+      "achieved": false
+    }
+  ],
+  "score_groups": [
+    {
+      "name": "Body Composition",
+      "categories": [
+        "body"
+      ]
+    },
+    {
+      "name": "Heart Health",
+      "categories": [
+        "engine"
+      ]
+    },
+    {
+      "name": "Strength",
+      "categories": [
+        "strength-endurance",
+        "timed",
+        "max-strength",
+        "power"
+      ]
+    },
+    {
+      "name": "Endurance",
+      "categories": [
+        "aerobic",
+        "endurance",
+        "speed"
+      ]
+    },
+    {
+      "name": "Mobility",
+      "categories": [
+        "gait",
+        "movement",
+        "longevity"
+      ]
+    },
+    {
+      "name": "Recovery",
+      "categories": [
+        "recovery"
+      ]
+    },
+    {
+      "name": "Nutrition",
+      "categories": [
+        "nutrition"
+      ],
+      "daily": true
+    },
+    {
+      "name": "Blood Work",
+      "categories": [
+        "labs"
+      ]
+    }
+  ],
+  "calendar": {
+    "season": "Stay Independent · Jul 2026 – Jun 2027",
+    "months": [
+      {
+        "month": "Jul 2026",
+        "pillar": "Foundation",
+        "episodes": [
+          "Encyclopedia — Know Your Body — baseline assessments on camera",
+          "Encyclopedia — Breathing & core activation",
+          "Encyclopedia — Posture reset",
+          "Project 50 Documentary — The Day Everything Changed (why this, why now)  (replaces one Friday)"
+        ],
+        "assessments": [
+          "DEXA scan (baseline)",
+          "Apple Health gait baseline",
+          "Strength-endurance test day (push/pull/dips/chin)",
+          "Timed holds (plank, wall-sit, dead-hang)"
+        ]
+      },
+      {
+        "month": "Aug 2026",
+        "pillar": "Foundation",
+        "episodes": [
+          "Encyclopedia — Finish Independence Through Movement series",
+          "Encyclopedia — Single-leg balance & control",
+          "Encyclopedia — Daily mobility flow",
+          "Project 50 Documentary — The Numbers (DEXA baseline reveal — report in hand)  (replaces one Friday)"
+        ],
+        "assessments": [
+          "Longevity tests (sit-to-stand, balance, grip, HR recovery)",
+          "Movement screen (deep squat, floor rise)"
+        ],
+        "broll": [
+          "BodySpec report flat-lay — slow pan across pages",
+          "Hands flipping through the report",
+          "Screen-record / close-up of body-comp charts + regional breakdown",
+          "You studying the report, reacting",
+          "Reused scan-day footage (walk-in, table, machine) to intercut",
+          "Tight shots: body-fat %, VAT, bone-density figures on screen",
+          "Whiteboard — writing/circling the key number you're tracking",
+          "Sit-to-stand test — wide + close on mechanics",
+          "Single-leg balance / grip test — effort, timer running",
+          "HR recovery — checking watch, breathing down",
+          "Deep squat hold — side profile showing depth",
+          "Floor rise (getting up off the ground) — the 'Stay Independent' shot",
+          "Logging numbers on clipboard / phone",
+          "Assessment gear: grip dynamometer, stopwatch, watch face",
+          "Studio wides — empty and mid-session",
+          "Recovery room: Normatec, sauna, cold plunge, red light",
+          "Trail / walking footage for the ultra thread",
+          "Detail cutaways: hands, forearms, sweat, breathing, shoe-lacing",
+          "Dashboard / log on screen — numbers going in"
+        ],
+        "pub_monthly": {
+          "coaches_corner": "Getting up off the floor — why it predicts independence",
+          "sunday": {
+            "show": "Journal / Floor Skills (alternating)",
+            "desc": "Alternates weekly: Project 50 Journal (story heartbeat between docs) and a Floor Skills short (shrimp, back-roll, technical stand-up) — the Independence Through Movement follow-on."
+          }
+        }
+      },
+      {
+        "month": "Sep 2026",
+        "pillar": "Foundation",
+        "episodes": [
+          "Encyclopedia — Aerobic base — Zone 2 explained",
+          "Encyclopedia — Building the engine",
+          "Encyclopedia — Recovery foundations",
+          "Project 50 Documentary — What Changed (Dec thyroid diagnosis → 3-mo → 6-mo check-up, Function Health, nutrition shift)  (replaces one Friday)"
+        ],
+        "assessments": [
+          "Function Health labs (Q3 — recheck lipids, ApoB, Vit D)",
+          "VO2 max check",
+          "Aerobic test (5K time trial)",
+          "Week 12 deload + retest (Sep 14–20) — 9-field panel vs the Week 1 baseline"
+        ]
+      },
+      {
+        "month": "Oct 2026",
+        "pillar": "Strength",
+        "episodes": [
+          "Encyclopedia — Functional strength — trap bar & bench",
+          "Encyclopedia — Bulgarian bag strength series",
+          "Encyclopedia — Loaded carries",
+          "Project 50 Documentary — First Real Strength Numbers  (replaces one Friday)"
+        ],
+        "assessments": [
+          "DEXA scan (8-wk recheck)",
+          "Max-strength test (est. 1RM: DL, bench, front squat)",
+          "Power test (vertical, broad jump, med ball)",
+          "Fuel product test — two carb sources + one savory, weeks 17–19"
+        ]
+      },
+      {
+        "month": "Nov 2026",
+        "pillar": "Strength",
+        "episodes": [
+          "Encyclopedia — Pull-up progression to 10",
+          "Encyclopedia — Posterior chain — RDL & hinge",
+          "Encyclopedia — Grip & forearm strength",
+          "Project 50 Documentary — The Pull-Up Project (chasing 10)  (replaces one Friday)"
+        ],
+        "assessments": [
+          "Strength-endurance retest (track pull-up progress)",
+          "Timed holds retest"
+        ],
+        "race": [
+          {
+            "race": "🗓 REGISTER: Feb/Mar marathon — window opens Nov 21",
+            "reg": "Books the bridge rung. Opens two weeks BEFORE your half — do it while still training.",
+            "links": [
+              {
+                "label": "Inside Trail Racing",
+                "url": "https://insidetrail.com/calendar/"
+              },
+              {
+                "label": "Coastal Trail Runs",
+                "url": "https://ultrasignup.com/groups.aspx?gid=69"
+              }
+            ]
+          },
+          {
+            "race": "⚡ Week 19 PEAK — 13 mi dress rehearsal, Sun Nov 8",
+            "reg": "Race kit, race breakfast, 65 g carb/hr. Whatever works becomes the Dec 5 plan."
+          }
+        ]
+      },
+      {
+        "month": "Dec 2026",
+        "pillar": "Strength",
+        "episodes": [
+          "Encyclopedia — Year-one review — what changed",
+          "Encyclopedia — Strength + BJJ carryover",
+          "Encyclopedia — Holiday training that holds",
+          "Project 50 Documentary — Year One: What the Data Says  (replaces one Friday)"
+        ],
+        "assessments": [
+                    "Apple Health gait re-check"
+        ],
+        "race": [
+          {
+            "race": "🏃 RACE: Peacock Gap Trail Run half — Sat Dec 5, San Rafael",
+            "reg": "Registered Sep 5 2026, order 4496890. Rung 1."
+          },
+          {
+            "race": "🗓 REGISTER: 50K — window opens Dec 17",
+            "reg": "Runs to Jan 16. Target a spring 50K; an August one collides with the Oct 50-miler.",
+            "links": [
+              {
+                "label": "Inside Trail Racing",
+                "url": "https://insidetrail.com/calendar/"
+              },
+              {
+                "label": "Coastal Trail Runs",
+                "url": "https://ultrasignup.com/groups.aspx?gid=69"
+              }
+            ]
+          },
+          {
+            "race": "✓ Week 24 retest — Dec 7–13",
+            "reg": "Same panel as weeks 1 and 12, plus race time, longest run, biggest vert week, carbs/hr tolerated."
+          }
+        ]
+      },
+      {
+        "month": "Jan 2027",
+        "pillar": "Mobility",
+        "episodes": [
+          "Encyclopedia — Stick Mobility series launch",
+          "Encyclopedia — Hip & ankle mobility for runners",
+          "Encyclopedia — Movement quality reset",
+          "Project 50 Documentary — Why Mobility Decides the Ultra  (replaces one Friday)"
+        ],
+        "assessments": [
+          "Function Health labs (Q4 full panel) — booked Wed Jan 27",
+          "DEXA scan (8-wk recheck)",
+          "Movement screen retest",
+          "Longevity tests retest"
+        ],
+        "race": [
+          {
+            "race": "⏰ 50K registration CLOSES Jan 16",
+            "reg": "Last call on the spring 50K. After this you are gambling on late entry.",
+            "links": [
+              {
+                "label": "Inside Trail Racing",
+                "url": "https://insidetrail.com/calendar/"
+              },
+              {
+                "label": "Coastal Trail Runs",
+                "url": "https://ultrasignup.com/groups.aspx?gid=69"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "month": "Feb 2027",
+        "pillar": "Mobility",
+        "episodes": [
+          "Encyclopedia — SMR for grapplers",
+          "Encyclopedia — Thoracic & shoulder mobility",
+          "Encyclopedia — Mobility + strength integration",
+          "Project 50 Documentary — The Asymmetry Problem (gait deep-dive)  (replaces one Friday)"
+        ],
+        "assessments": [
+          "Speed/agility test (shuttle, T-test)",
+          "Gait asymmetry deep-check"
+        ],
+        "race": [
+          {
+            "race": "🏃 RACE window: marathon / 30K — the bridge",
+            "reg": "Feb or Mar. Makes the half-to-50K jump legal (2.37x becomes 1.19x). If it lands late March, push the 50K to May/June — five weeks between them is not enough.",
+            "links": [
+              {
+                "label": "Inside Trail Racing",
+                "url": "https://insidetrail.com/calendar/"
+              },
+              {
+                "label": "Coastal Trail Runs",
+                "url": "https://ultrasignup.com/groups.aspx?gid=69"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "month": "Mar 2027",
+        "pillar": "Mobility",
+        "episodes": [
+          "Encyclopedia — Building trail volume — from half to 50K",
+          "Encyclopedia — Trail running form",
+          "Encyclopedia — Mobility for trail durability",
+          "Project 50 Documentary — The Road to My First 50K  (replaces one Friday)"
+        ],
+        "assessments": [
+          "Function Health labs (Q1)",
+          "VO2 max check",
+          "Long-run build check — 20 mi run logged (the 50K entry gate)"
+        ]
+      },
+      {
+        "month": "Apr 2027",
+        "pillar": "Longevity",
+        "episodes": [
+          "Encyclopedia — Recovery stack — sauna, cold, red light",
+          "Encyclopedia — Wim Hof breathwork deep-dive",
+          "Encyclopedia — HRV & sleep optimization",
+          "Project 50 Documentary — Inside My Recovery System  (replaces one Friday)"
+        ],
+        "assessments": [
+          "DEXA scan (8-wk recheck)",
+          "Recovery modality audit (weekly doses)",
+          "Power test retest"
+        ],
+        "race": [
+          {
+            "race": "🏃 RACE: 50K — first ultra",
+            "reg": "SPASM Lake Chabot (~Sat Apr 24) is the lead. Rung 3.",
+            "links": [
+              {
+                "label": "Inside Trail Racing",
+                "url": "https://insidetrail.com/calendar/"
+              },
+              {
+                "label": "Coastal Trail Runs",
+                "url": "https://ultrasignup.com/groups.aspx?gid=69"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "month": "May 2027",
+        "pillar": "Longevity",
+        "episodes": [
+          "Encyclopedia — First 20-mile run — the build",
+          "Encyclopedia — Fueling for distance",
+          "Encyclopedia — Mental game of endurance",
+          "Project 50 Documentary — 20 Miles: The Longest I've Run  (replaces one Friday)"
+        ],
+        "assessments": [
+          "Aerobic test (long-run pace)",
+          "Back-to-back check — 26 mi Sat / 14 mi Sun (the 50-mile entry gate)",
+          "Full physical retest battery"
+        ]
+      },
+      {
+        "month": "Jun 2027",
+        "pillar": "Longevity",
+        "episodes": [
+          "Encyclopedia — Two-year mark — full progress review",
+          "Encyclopedia — The 50K build begins",
+          "Encyclopedia — What the data taught me",
+          "Project 50 Documentary — Two Years In: The Halfway Mark  (replaces one Friday)"
+        ],
+        "assessments": [
+          "DEXA scan",
+          "Function Health labs (Q2)",
+          "Full Project 50 Score recalculation"
+        ]
+      }
+    ],
+    "note": "Each month: 3 Encyclopedia Fridays + 1 Project 50 Documentary Friday = 4 edited long-forms. Plus weekly Coach's Corner, Saturday clip, Sunday Journal. Race and registration entries are generated from the race ladder — if a date moves there, it moves here."
+  },
+  "publishing": {
+    "cadence": "1 edited long-form/week + 3 shorts/week · 4 edited videos/month (editor) · anchored to Friday",
+    "model": "Teach. Teach. Teach. Document.",
+    "weekly": [
+      {
+        "day": "Wednesday",
+        "show": "Coach's Corner",
+        "type": "short",
+        "desc": "One lesson I'm applying this week — tied to Current Focus. Practical, single-topic (your best-performing format)."
+      },
+      {
+        "day": "Friday",
+        "show": "Encyclopedia",
+        "type": "long",
+        "desc": "One new Exercise Encyclopedia page, edited. Your foundation: builds search, feeds the site + app, gives clients homework, lives forever. Posted Friday AM (your strongest day)."
+      },
+      {
+        "day": "Saturday",
+        "show": "Clip Short",
+        "type": "short",
+        "desc": "30-60 sec clip from Friday's Encyclopedia video. Drives weekend viewers to the full page."
+      },
+      {
+        "day": "Sunday",
+        "show": "Project 50 Journal",
+        "type": "short",
+        "desc": "Quick weekly update — keeps the audience connected to the story between documentaries. Filmed in Mission Control."
+      }
+    ],
+    "monthly_feature": {
+      "title": "Project 50 Documentary",
+      "cadence": "Once a month — replaces that week's Friday Encyclopedia upload (keeps editor at 4 long-forms/month, never 5)",
+      "length": "15-20 min premium edit",
+      "covers": [
+        "BodySpec / DEXA",
+        "Function Health labs",
+        "Dashboard review",
+        "Training",
+        "Recovery",
+        "Wins",
+        "Losses",
+        "The month's real story"
+      ],
+      "note": "Built from B-roll collected all month. Your life changes enough in 30 days to justify a documentary — not in 7. This is the 'Netflix episode.'"
+    },
+    "schedule_note": "Locked model. Encyclopedia owns Friday (the business foundation). Project 50 is documented weekly via the Sunday Journal short and released monthly as one premium documentary. Friday confirmed strongest by analytics; Sunday catches weekend-warrior audience.",
+    "broll": [
+      "Studio",
+      "Recovery room",
+      "Jeep",
+      "Trails",
+      "Coffee",
+      "Walking",
+      "Gear",
+      "Whiteboard planning",
+      "BodySpec",
+      "Function Health",
+      "DEXA",
+      "BJJ",
+      "Meal prep"
+    ]
+  },
+  "locations": {
+    "intro": "Nine zones — not rooms, but chapters. Each is a part of the story of becoming a 50-year athlete, from planning (Think) to validation (Test). Tiered by how often you film there.",
+    "sets": [
+      {
+        "verb": "Think",
+        "name": "Mission Control",
+        "key": "think",
+        "tier": "Anchor",
+        "purpose": "Weekly updates & reflection",
+        "content": [
+          "Dashboard review",
+          "BodySpec",
+          "Function Health",
+          "Goals",
+          "Planning",
+          "Calendar",
+          "Reflection"
+        ],
+        "style": "Standing by the dining table, living room behind · Documentary · Personal"
+      },
+      {
+        "verb": "Recover",
+        "name": "Recovery Room",
+        "key": "recover",
+        "tier": "Anchor",
+        "purpose": "Why recovery makes the athlete",
+        "content": [
+          "Chilipad",
+          "Sauna",
+          "Cold plunge",
+          "Normatec",
+          "Power Plate",
+          "Sleep",
+          "HRV",
+          "Recovery philosophy"
+        ],
+        "style": "Calm · Scientific · Personal"
+      },
+      {
+        "verb": "Build",
+        "name": "The Lab",
+        "key": "test",
+        "tier": "Regular",
+        "purpose": "Home performance lab — architect of the body",
+        "content": [
+          "Strength",
+          "Mobility",
+          "Assessments",
+          "Performance testing",
+          "Experimentation",
+          "Monthly benchmarks"
+        ],
+        "style": "Laboratory · Testing · Progress"
+      },
+      {
+        "verb": "Practice",
+        "name": "The Dojo",
+        "key": "perform",
+        "tier": "Anchor",
+        "purpose": "Being the student — mat humility",
+        "content": [
+          "BJJ",
+          "Mindset",
+          "Learning",
+          "Technique",
+          "Teaching moments",
+          "Humility",
+          "Post-class reflection"
+        ],
+        "style": "Athletic · Gritty · Authentic"
+      },
+      {
+        "verb": "Coach",
+        "name": "FCF Studio",
+        "key": "teach",
+        "tier": "Anchor",
+        "purpose": "Not about me — about the clients",
+        "content": [
+          "Exercise Library",
+          "Independence Series",
+          "Coach's Corner",
+          "Client success stories",
+          "Demonstrations",
+          "Teaching"
+        ],
+        "style": "Bright · Clean · Professional"
+      },
+      {
+        "verb": "Endure",
+        "name": "Outside Gym",
+        "key": "endure",
+        "tier": "Regular",
+        "purpose": "The hard-work location",
+        "content": [
+          "Sandbags",
+          "Sled",
+          "Carries",
+          "Conditioning",
+          "Heat",
+          "Work capacity",
+          "No excuses"
+        ],
+        "style": "Gritty · Raw · Earned"
+      },
+      {
+        "verb": "Fuel",
+        "name": "Kitchen",
+        "key": "fuel",
+        "tier": "Regular",
+        "purpose": "Nutrition & supplementation",
+        "content": [
+          "Meal prep",
+          "Supplements",
+          "Protein",
+          "Hydration",
+          "Recovery meals",
+          "Grocery discussions"
+        ],
+        "style": "Warm · Practical · Honest"
+      },
+      {
+        "verb": "Explore",
+        "name": "Trails",
+        "key": "explore",
+        "tier": "Event",
+        "purpose": "Podcast while moving",
+        "content": [
+          "Walks",
+          "Runs",
+          "Rucks",
+          "Thinking",
+          "Philosophy",
+          "Long-form conversations"
+        ],
+        "style": "Cinematic · Reflective · Adventure"
+      },
+      {
+        "verb": "Test",
+        "name": "Adventures",
+        "key": "adventure",
+        "tier": "Event",
+        "purpose": "Where the work gets validated",
+        "content": [
+          "Ultra races",
+          "Tahoe",
+          "Hiking",
+          "Camping",
+          "Moab",
+          "Tough Mudder",
+          "Spartan",
+          "Travel"
+        ],
+        "style": "Cinematic · Epic · Payoff"
+      }
+    ]
+  },
+  "content_bank": {
+    "series": [
+      {
+        "title": "Ground Control",
+        "subtitle": "Floor movement & fall-safety — Independence Through Movement follow-on. Frame every one as getting up safely; BJJ is the credibility, not the headline.",
+        "type": "series",
+        "tiers": [
+          {
+            "tier": "Tier 1 — Getting Down & Up Safely",
+            "items": [
+              "Get down to the floor safely (controlled descent)",
+              "Technical stand-up (up without both hands, stay protected)",
+              "Back fall breakfall (chin tuck, slap, exhale)",
+              "Side fall (left and right)"
+            ]
+          },
+          {
+            "tier": "Tier 2 — Ground Orientation",
+            "items": [
+              "Shrimping / hip escape (creating space)",
+              "Bridging (glute-driven hip bridge)",
+              "Bridge-and-shrimp combo (how they chain)",
+              "Scooting (head-first and foot-first on your back)"
+            ]
+          },
+          {
+            "tier": "Tier 3 — Rolling & Rotation",
+            "items": [
+              "Back roll (over the shoulder, not the neck)",
+              "Forward roll (controlled shoulder roll)",
+              "Rolling to a stand (roll into technical stand-up)"
+            ]
+          },
+          {
+            "tier": "Tier 4 — Transitions & Application",
+            "items": [
+              "Turning over (back-to-front / simplified granby)",
+              "Getting to hands-and-knees from your back",
+              "Full sequence: fall → recover → shrimp → stand"
+            ]
+          }
+        ]
+      }
+    ],
+    "banks": [
+      {
+        "title": "Coach's Corner ideas",
+        "subtitle": "Wednesday. One lesson you're applying this week — keep it real-time, tied to Current Focus.",
+        "type": "bank",
+        "items": [
+          "Getting up off the floor — why it predicts independence",
+          "Why I test before I train (the case for baselines)",
+          "What a DEXA scan actually tells you (and what it doesn't)",
+          "Sleep continuity — the recovery lever most people ignore",
+          "Zone 2 explained without the jargon",
+          "Why I don't cold plunge on strength days",
+          "Grip strength as a longevity marker",
+          "The one mobility drill I'd keep if I could only do one",
+          "Training around a diagnosis (thyroid — when ready)",
+          "Why 'functional' isn't a buzzword"
+        ]
+      },
+      {
+        "title": "Project 50 Update ideas",
+        "subtitle": "Sunday Journal. 60–90 sec, filmed in Mission Control or on the trail — connection, not polish.",
+        "type": "bank",
+        "items": [
+          "This week's win / this week's struggle",
+          "A number that moved (from the dashboard)",
+          "Something that surprised me in training",
+          "A recovery tool I'm dialing in",
+          "Countdown context — X days to 50, here's where I am",
+          "Behind-the-scenes from filming the documentary",
+          "A question from the comments, answered",
+          "What I'm testing this week",
+          "A trail / long-run reflection (film outside)",
+          "Honest check-in: am I on track for the 100-miler?"
+        ]
+      }
+    ]
+  },
+  "race_ladder": {
+    "goal": "5 miles → Canyonlands 100, Moab — Oct 2028",
+    "rules": [
+      "Never more than double your longest race distance in one jump",
+      "Run at least 100K (racing or training) before the 100-mile start line",
+      "Every race is a rehearsal for the next rung — log fuel taken, GI comfort, and what broke, every time.",
+      "Only rung 1 has a confirmed date. Everything else is a target until you have paid — pin the date when you register, not before."
+    ],
+    "rungs": [
+      {
+        "n": 1,
+        "dist": "Trail Half-Marathon",
+        "window": "Sat Dec 5 2026",
+        "year": "2026",
+        "candidates": "Peacock Gap Trail Run (San Rafael) -- REGISTERED, order 4496890",
+        "purpose": "First race back — re-blood the racing instinct, milestone long run.",
+        "signup": "Done. Registered Sep 5 2026, $98.12, non-refundable.",
+        "done": true,
+        "result": "Finished Sat Dec 5 2026 — 13.6 mi in 2:49:46, all-out effort.",
+        "links": [
+          {
+            "label": "Inside Trail Racing",
+            "url": "https://insidetrail.com/calendar/"
+          },
+          {
+            "label": "Coastal Trail Runs",
+            "url": "https://ultrasignup.com/groups.aspx?gid=69"
+          }
+        ],
+        "target_date": "2026-12-05",
+        "goal": "Finish strong with a negative split. The clock is secondary - 2:15-2:45 is a realistic band on trail. The climb begins 1.5 miles in, so the opening mile should feel too easy on purpose: everyone around you will go out hard on the flat and pay for it on the first ascent.",
+        "gate": "One 13 mi long run (Block 2, week 19) and one full dress rehearsal at race effort.",
+        "fuel_target": "40-60 g carb/hr in the race, rehearsed at 65 g/hr in training",
+        "vert_prep": "Peak training week ~4,000 ft; Peacock Gap runs the China Camp hills above San Rafael",
+        "teaches": "Racing again after a long layoff, and that fuel goes in before you feel like you need it.",
+        "kit": "CUPLESS RACE - no cups at aid stations or the finish. You must carry your own. They ask for at least one 20 oz bottle; a handheld or light vest covers it. Race shoes. Nothing unrehearsed.",
+        "date_status": "confirmed",
+        "venue": "China Camp State Park and Henry Barbier Park, 800 N San Pedro Rd, San Rafael",
+        "start_time": "8:30 AM (half marathon and 30K start together). Check-in and bib pickup 7:30-9:00 AM.",
+        "field_size": "275 runners across all three distances - a small field.",
+        "course": "Twisting single-track through thick forest, up and over the peak, then descending onto open trail on the San Pablo Bay side. Views of Mt. Tam and both bays. The climb starts 1.5 miles in.",
+        "on_course_fuel": "Gu gels, chews and Stroopwafels; Skratch Labs hydration mix (80 cal and 4 g sugar per 100 ml, 800 mg sodium per litre); trail mix, pretzels, chips, PB&J, bananas, watermelon, tangerines, Coke, ginger ale; Salt-Stick tablets. No anti-inflammatories on course.",
+        "logistics": "Free parking along N. San Pedro Rd at the Miwok Meadows entrance, then walk up the dirt access road to the start. Carpooling encouraged. Registration closed Fri Dec 4, 11:59 PM PT - you are already in.",
+        "verified": "Confirmed at UltraSignup, Sep 9 2026. Date, start time, venue, course, aid stations and cup policy all read off the official listing."
+      },
+      {
+        "n": 2,
+        "dist": "Marathon — the bridge",
+        "window": "Feb–Mar 2027",
+        "year": 2027,
+        "target_date": "2027-02-06",
+        "date_status": "confirmed",
+        "candidates": "Golden Gate Winter Trail Run (Coastal Trail Runs) — Sausalito, Sat Feb 6 2027. Full marathon, ~5,100 ft gain. Registered.",
+        "purpose": "The rung that makes the ladder legal. Without it the jump from half to 50K is 2.37x, past the ladder's own limit.",
+        "goal": "Finish a marathon on trail without walking from exhaustion. Time is irrelevant — this race exists to make the 50K a small step instead of a leap. Feb 6 leaves ~11 weeks to the Apr 24 SPASM 50K — enough to recover and build.",
+        "gate": "Longest run 18–20 mi, peak 30–33 mi/wk. You finish Block 2 at 29 mi/wk with a 13 mi long run, so this is a real extension rather than a new build.",
+        "fuel_target": "50–70 g carb/hr for 4–5 hr — the first time fuelling matters more than fitness",
+        "vert_prep": "3,000–4,000 ft weeks; one long run with 2,000+ ft. Golden Gate's ~5,100 ft of gain over 26.2 mi is itself good vert practice.",
+        "teaches": "What hours four and five feel like, and whether your stomach holds past the point where a half ends. Everything that breaks here is cheap to fix; the same failure in a 50K costs you the finish.",
+        "kit": "Vest with 1L, the fuel you settled on at Peacock Gap, tested chafe strategy.",
+        "signup": "Registered for Golden Gate Winter Trail Run, Feb 6 2027. Early-bird pricing held before Jan 30 2027.",
+        "done": false,
+        "links": [
+          {
+            "label": "Golden Gate Winter Trail Run (registered)",
+            "url": "https://www.halfmarathons.net/races/golden-gate-winter-50k-marathon-30k-half-marathon-8k/"
+          },
+          {
+            "label": "Coastal Trail Runs",
+            "url": "https://ultrasignup.com/groups.aspx?gid=69"
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "dist": "50K — first ultra",
+        "window": "Late Apr 2027",
+        "year": "2027",
+        "candidates": "SPASM Lake Chabot Trail Run (Castro Valley, ~Sat Apr 24) is the lead — it cards a 50K, marathon and 30K on one day. NOT Skyline 50K: despite being the classic first 50K, it runs early August, which leaves only 9 weeks to the October 50-miler.",
+        "purpose": "Officially an ultramarathoner. Big documentary beat.",
+        "signup": "Register Dec 17 2026 – Jan 16 2027. Verify the date at the source first.",
+        "done": false,
+        "links": [
+          {
+            "label": "Inside Trail (NorCal 50Ks)",
+            "url": "https://ultrasignup.com/groups.aspx?gid=44"
+          },
+          {
+            "label": "Coastal Trail Runs",
+            "url": "https://ultrasignup.com/groups.aspx?gid=69"
+          }
+        ],
+        "target_date": "2027-04-24",
+        "goal": "Finish your first ultra. Walk the climbs on purpose, run the flats and downs. No bonk, no GI blowup.",
+        "gate": "Longest run 20–22 mi, plus a back-to-back of 16 mi Sat / 10 mi Sun. Peak ~35–40 mi/wk, 4,000–5,000 ft/wk. The Feb marathon should have already covered most of this.",
+        "fuel_target": "60–80 g carb/hr, including real food (not gels alone) past hour 3",
+        "vert_prep": "Sustained 4,000–5,000 ft weeks; single long runs with 2,000+ ft",
+        "teaches": "Eating solid food while moving, and aid-station discipline — in and out, not a picnic.",
+        "kit": "Vest with 1.5 L capacity, poles if the course is steep, tested chafe strategy.",
+        "date_status": "target"
+      },
+      {
+        "n": 4,
+        "dist": "50-Mile",
+        "window": "Fall 2027",
+        "year": "2027",
+        "candidates": "A NorCal 50-miler with real climb (Inside Trail / Coastal events)",
+        "purpose": "Year-one racing capstone — first true long-day effort.",
+        "signup": "Register 4–6 months out. 50-milers have caps and can fill; earlier is safer.",
+        "done": false,
+        "links": [
+          {
+            "label": "Inside Trail Racing",
+            "url": "https://ultrasignup.com/groups.aspx?gid=44"
+          },
+          {
+            "label": "Dead Horse 50 (Moab option)",
+            "url": "https://www.madmooseevents.com/dead-horse-ultra"
+          }
+        ],
+        "goal": "Finish inside cutoffs with a working night section. First true long-day effort.",
+        "gate": "Longest run 26–30 mi, back-to-back 26 Sat / 14 Sun. Peak 45–50 mi/wk, 6,000+ ft/wk. At least two runs finished in the dark.",
+        "fuel_target": "60–90 g carb/hr sustained 11–14 hr; a caffeine plan for the night hours",
+        "vert_prep": "6,000+ ft weeks; back-to-back weekends with big descent volume",
+        "teaches": "Night running, low-point management, and that the race is decided by how you handle hour 9, not hour 1.",
+        "kit": "Headlamp + spare, drop bags, crew instructions written down.",
+        "date_status": "window",
+        "target_window": "Oct 2027"
+      },
+      {
+        "n": 5,
+        "dist": "100K — dress rehearsal",
+        "window": "Spring / early summer 2028",
+        "year": "2028",
+        "candidates": "Ideally altitude or technical terrain to prep for Moab",
+        "purpose": "The rung that proves you can go the distance. Final big test before the 100.",
+        "signup": "Register 6+ months out (late 2027). 100Ks are smaller-field and fill early — book once 2028 dates post.",
+        "done": false,
+        "links": [
+          {
+            "label": "UltraSignup (search 100K)",
+            "url": "https://ultrasignup.com/"
+          }
+        ],
+        "goal": "Dress rehearsal for the 100. Full crew, drop bags, night section, and the exact nutrition plan you'll use in Moab.",
+        "gate": "Longest run 30–35 mi, back-to-back 30 Sat / 18 Sun. Peak 55–60 mi/wk. 100K in training or racing before the 100 start line (ladder rule).",
+        "fuel_target": "70–90 g carb/hr sustained 14–18 hr, with a documented fallback for when sweet stops working",
+        "vert_prep": "7,000–9,000 ft weeks; long runs on terrain that matches Canyonlands",
+        "teaches": "Whether your stomach, feet, and crew plan survive a full day and night. Everything that breaks here gets fixed before Moab.",
+        "kit": "Full mandatory-gear rehearsal, foot care kit, pacer briefed.",
+        "date_status": "window",
+        "target_window": "May–Jun 2028"
+      },
+      {
+        "n": 6,
+        "dist": "Canyonlands 100 — Moab, UT",
+        "window": "Mid-October 2028",
+        "year": "2028",
+        "capstone": true,
+        "candidates": "Mad Moose Events · Run Moab Series · 100-mile",
+        "purpose": "THE capstone. As close to your 50th (Oct 22) as the race calendar allows.",
+        "signup": "Register the moment 2028 registration opens — typically ~9–12 months prior (watch late 2027). Moab 100s draw a national field and can fill; do not wait.",
+        "done": false,
+        "links": [
+          {
+            "label": "Run Moab - Mad Moose",
+            "url": "https://www.madmooseevents.com/runmoab"
+          },
+          {
+            "label": "Canyonlands Ultra",
+            "url": "https://www.madmooseevents.com/canyonlands-ultra"
+          }
+        ],
+        "goal": "Finish the Canyonlands 100, as close to your 50th as the calendar allows. Time goal is the cutoff; the real goal is the finish line.",
+        "gate": "Everything above cleared, 100K completed, Moab terrain trip done, 60–70 mi/wk peak with 8,000–10,000 ft.",
+        "fuel_target": "200–300 kcal/hr sustained 24–32 hr, sodium raised for desert dryness; savory options for late race",
+        "vert_prep": "Race-specific: red rock, sand, sustained runnable climbs. Train on terrain that matches, not just any trail.",
+        "teaches": "This is the one you've been building toward. Nothing after it to prepare for.",
+        "kit": "Crew, pacers, drop bags, sleep/no-sleep decision made in advance and written down.",
+        "date_status": "window",
+        "target_window": "Oct 2028"
+      }
+    ],
+    "bridge": "Skyline 50K (early Aug, Lake Chabot) is the classic NorCal first 50K and is deliberately NOT rung 3 — August collides with the October 50-miler. Keep it in mind as a 2028 tune-up instead. Optional 2028 training trip to Moab — run the actual red-rock terrain, acclimatize to altitude + sand. Documentary gold.",
+    "to_book": {
+      "headline": "Races to verify and book",
+      "note": "Two registration windows, both opening before the Dec 5 half. Book while you are still training, not after — Nov 7 sold out while this plan was being written around it.",
+      "caveat": "EVERY DATE BELOW IS UNVERIFIED. These came from web search, which returned at least one confirmed-wrong date (it claimed Skyline 50K ran Feb 20 2027; it actually runs in early August). Trust only what the race's own site says, and confirm before paying.",
+      "slots": [
+        {
+          "rung": 2,
+          "what": "Marathon or 30K — the bridge",
+          "opens": "2026-11-21",
+          "closes": "2026-12-22",
+          "why": "A marathon is 2.00x your half and makes the 50K a 1.19x step. A 30K is 1.42x — gentler, but leaves more of the jump for the 50K. Either keeps the ladder legal.",
+          "registered": "Golden Gate Winter Trail Run (Coastal Trail Runs) — Sausalito, Sat Feb 6 2027, full marathon, ~5,100 ft gain. This rung is settled; candidates below are the shortlist it was picked over.",
+          "candidates": [
+            {
+              "name": "Golden Gate Winter Trail Run",
+              "dist": "8K, half, 30K, marathon, 50K",
+              "date": "Sat Feb 6 2027",
+              "url": "https://www.halfmarathons.net/races/golden-gate-winter-50k-marathon-30k-half-marathon-8k/",
+              "note": "REGISTERED. Sausalito/Marin Headlands, ~5,100 ft gain on the marathon.",
+              "star": true
+            },
+            {
+              "name": "Napa Valley Trail",
+              "dist": "Marathon, half, 10K",
+              "date": "Sat Mar 20 2027",
+              "url": "https://insidetrail.com/calendar/",
+              "note": "The only true marathon found. ~1.5 hr drive.",
+              "star": true
+            },
+            {
+              "name": "Marin Ultra Challenge",
+              "dist": "8K, half, 30K, 50K",
+              "date": "~March, Marin Headlands",
+              "url": "https://insidetrail.com/calendar/marin-ultra-challenge/",
+              "note": "Coastal singletrack and fire road — good terrain match.",
+              "star": false
+            },
+            {
+              "name": "Pacifica Foothills Trail Run",
+              "dist": "10K, half, 30K",
+              "date": "~winter",
+              "url": "https://insidetrail.com/calendar/pacifica-foothills-trail-run/",
+              "note": "Closest of these to home.",
+              "star": false
+            },
+            {
+              "name": "Chabot Redtail Ridge",
+              "dist": "varies",
+              "date": "~winter",
+              "url": "https://insidetrail.com/calendar/chabot-redtail-ridge-trail-run/",
+              "note": "Same park as the 50K lead — worth knowing the ground.",
+              "star": false
+            }
+          ]
+        },
+        {
+          "rung": 3,
+          "what": "50K — first ultra",
+          "opens": "2026-12-17",
+          "closes": "2027-01-16",
+          "why": "Must be spring. An August 50K leaves only 9 weeks to the October 50-miler.",
+          "candidates": [
+            {
+              "name": "SPASM Lake Chabot Trail Run",
+              "dist": "8K, half, 30K, marathon, 50K",
+              "date": "Sat Apr 24 2027",
+              "url": "https://runsignup.com/Race/CA/CastroValley/LakeChabotTrailRun",
+              "note": "Best lead: cards the 30K, marathon AND 50K on one day, so it could serve as both the bridge and this rung across two years, on ground you would already know.",
+              "star": true
+            },
+            {
+              "name": "Big Alta",
+              "dist": "50K, 28K",
+              "date": "~March, Marin",
+              "url": "https://www.daybreakracing.com/big-alta",
+              "note": "Marin, real climbing.",
+              "star": false
+            },
+            {
+              "name": "Mendocino Coast 50K",
+              "dist": "50K",
+              "date": "~April",
+              "url": "https://mendocinoultra.com/",
+              "note": "Reported date matched my own placeholder exactly — likely a search echo. Verify hard.",
+              "star": false
+            },
+            {
+              "name": "Lake Chabot Trail Challenge",
+              "dist": "half, 5K",
+              "date": "2027",
+              "url": "https://runsignup.com/Race/CA/CastroValley/LakeChabotTrailChallenge",
+              "note": "No 50K — listed only so you don't confuse it with SPASM above.",
+              "star": false
+            }
+          ]
+        }
+      ],
+      "ruled_out": [
+        {
+          "name": "Skyline 50K — Castro Valley",
+          "url": "https://ultrasignup.com/register.aspx?did=132046",
+          "reason": "The classic NorCal first 50K, running since 1982 at Lake Chabot Marina — and deliberately NOT rung 3. It runs early August (Aug 2 2026, Aug 3 2025, Aug 6 2023), which leaves 9 weeks to the October 50-miler. Keep it for 2028."
+        }
+      ],
+      "calendars": [
+        {
+          "label": "Inside Trail Racing",
+          "url": "https://insidetrail.com/calendar/"
+        },
+        {
+          "label": "Coastal Trail Runs",
+          "url": "https://ultrasignup.com/groups.aspx?gid=69"
+        },
+        {
+          "label": "Inside Trail 50Ks (UltraSignup)",
+          "url": "https://ultrasignup.com/groups.aspx?gid=44"
+        },
+        {
+          "label": "Brazen Racing",
+          "url": "https://brazenracing.com/races/calendar/"
+        },
+        {
+          "label": "Enviro Sports",
+          "url": "https://envirosports.com/all-trail-runs"
+        },
+        {
+          "label": "RunGuides — all CA 50Ks",
+          "url": "https://www.runguides.com/california/runs/50k/all"
+        },
+        {
+          "label": "GoTrail — SF Bay",
+          "url": "https://gotrail.run/en/calendar/united-states/california/san-francisco"
+        },
+        {
+          "label": "UltraRunning — Inside Trail",
+          "url": "https://ultrarunning.com/calendar/organization/inside-trail-racing"
+        },
+        {
+          "label": "UltraRunning — Coastal",
+          "url": "https://ultrarunning.com/calendar/organization/coastal-trail-runs"
+        }
+      ],
+      "checklist": [
+        "Date — is it actually a Saturday inside the window?",
+        "Distance offered — 30K vs marathon changes the jump math",
+        "Vertical gain — for the 50-mile rung you want climb, not flat",
+        "Is registration actually open, and is there a cap?",
+        "Field size — small fields fill fastest, and that is how Nov 7 was lost"
+      ]
+    }
+  },
+  "race_history": {
+    "note": "Triathlon results before Project 50. The longest continuous effort so far is 13:48:07; the 100 will be roughly double that.",
+    "races": [
+      {
+        "name": "IRONMAN California",
+        "date": "2023-10-22",
+        "distance": "Full IRONMAN · 2.4 mi swim · 112 mi bike · 26.2 mi run",
+        "age_group": "M45-49",
+        "finish": "13:48:07",
+        "splits": [
+          {
+            "k": "Swim",
+            "v": "1:01:55"
+          },
+          {
+            "k": "T1",
+            "v": "12:57"
+          },
+          {
+            "k": "Bike",
+            "v": "6:37:45"
+          },
+          {
+            "k": "T2",
+            "v": "10:31"
+          },
+          {
+            "k": "Run",
+            "v": "5:44:58"
+          }
+        ],
+        "note": "Raced on your 45th birthday. Marathon at 13:10/mi after 112 miles on the bike."
+      },
+      {
+        "name": "IRONMAN 70.3 Boulder",
+        "date": "2024-06-08",
+        "distance": "70.3 · 1.2 mi swim · 56 mi bike · 13.1 mi run",
+        "age_group": "M45-49",
+        "finish": "7:46:48",
+        "splits": [
+          {
+            "k": "Swim",
+            "v": "1:03:55"
+          },
+          {
+            "k": "T1",
+            "v": "6:47"
+          },
+          {
+            "k": "Bike",
+            "v": "3:29:12"
+          },
+          {
+            "k": "T2",
+            "v": "6:09"
+          },
+          {
+            "k": "Run",
+            "v": "3:00:46"
+          }
+        ],
+        "note": "Half marathon at 13:48/mi, at altitude in Boulder."
+      }
+    ]
+  },
+  "mileage": {
+    "phase": "Block 2 — Trail Half Build",
+    "phase_window": "Sep 21 -> Dec 13 2026",
+    "current_weekly": "12–15 mi/wk",
+    "target_weekly": "29 mi/wk at Block 2 peak (week 19)",
+    "long_run_now": "5–6 mi",
+    "long_run_target": "13 mi dress rehearsal, week 19",
+    "rule": "Build the long run ~1 mi every 1–2 wks. Weekly volume never grows more than 10% over the previous peak — the peak, not the cutback week, so a post-cutback rebound isn't a real jump. Every 4th week cut back ~30%.",
+    "week_structure": [
+      {
+        "day": "Mon",
+        "run": "Easy short on tired legs (4-5 mi)",
+        "note": "The back-to-back stimulus: yesterday's long run is still in your legs, and that is the point. Deliberately slow. BJJ is technique and drilling only, not hard rolling."
+      },
+      {
+        "day": "Tue",
+        "run": "Easy short (3–5 mi, Zone 2)",
+        "note": "Legs-friendly around Strength A. Keep it easy."
+      },
+      {
+        "day": "Wed",
+        "run": "Moderate / tempo or hills",
+        "note": "Your quality midweek run - tempo or hills on rolling trail. Run first, then BJJ: this run is the priority, so drill and roll light rather than trading it away."
+      },
+      {
+        "day": "Sun",
+        "run": "Long run — trail, easy pace",
+        "note": "The most important run. Grows over time. Roll lighter Thu/Sat the week it jumps."
+      }
+    ],
+    "bjj_lever": "BJJ is Mon / Thu / Sat, and the week already balances itself: Saturday is a teaching day, so the load is naturally light going into Sunday's long run. Thursday is the one day to roll hard -- nothing runs Thursday or Friday. Monday is the only real collision, sharing the day with the back-to-back run, so that is where intensity gives if something has to. Wednesday carries no BJJ at all, which leaves the quality run day clean.",
+    "ladder_note": "3 days carries you through the half and 50K. Add a 4th easy day in 2027 when 50-mile / 100 volume demands it.",
+    "vert_note": "Weekly vertical gain is a tracked variable, not an afterthought: 1,600 ft in week 13 to 4,000 ft at peak. For the 100 it matters at least as much as mileage.",
+    "week_shape": "Mon run + BJJ · Tue run + Strength A · Wed QUALITY run + mobility (no BJJ) · Thu BJJ (hard) + core · Fri Strength B · Sat teach · Sun LONG RUN"
+  },
+  "fueling": {
+    "headline": "Gut Training & Race Fueling",
+    "principle": "The gut is trainable, and for anything past about three hours it is as likely to decide your race as your legs are. Carbohydrate tolerance goes up with deliberate, progressive practice — which means every long run is a nutrition session, not just a running session.",
+    "caveat": "These are starting protocols built on general endurance-nutrition guidance, not a personalized prescription. Individual tolerance varies a lot. Log what you actually take and how your stomach actually felt, then adjust from your own data rather than from the table.",
+    "current_block": {
+      "block": 2,
+      "name": "Trail Half Build",
+      "target_range": "30 -> 65 g carb/hr",
+      "note": "Ramps across 11 weeks. Week 19's peak long run (13 mi, Sun Nov 8) is the full dress rehearsal -- whatever works there becomes the Dec 5 race plan."
+    },
+    "ladder": [
+      {
+        "stage": "Block 2 - Trail Half",
+        "carbs_per_hr": "30 -> 65",
+        "duration": "2-3 hr",
+        "focus": "Start fueling at 30 min. Establish that food goes in on a clock, not on hunger."
+      },
+      {
+        "stage": "50K",
+        "carbs_per_hr": "60–80",
+        "duration": "5–7 hr",
+        "focus": "Introduce real food past hour 3. Gels alone stop working."
+      },
+      {
+        "stage": "50-Mile",
+        "carbs_per_hr": "60–90",
+        "duration": "11–14 hr",
+        "focus": "Sustain through a night section. Add a caffeine plan."
+      },
+      {
+        "stage": "100K",
+        "carbs_per_hr": "70–90",
+        "duration": "14–18 hr",
+        "focus": "Document a fallback for when sweet stops working. Savory, broth, salt."
+      },
+      {
+        "stage": "Canyonlands 100",
+        "carbs_per_hr": "200–300 kcal/hr",
+        "duration": "24–32 hr",
+        "focus": "Desert sodium load, hot/cold food swaps, eating while sleep-deprived."
+      }
+    ],
+    "long_run_rules": [
+      "Start fueling at 30 minutes. Every time. Not when you feel like it.",
+      "Fuel on a repeating timer, not on feel — the day you feel like eating is the day you're already behind.",
+      "Fluid 400–800 ml/hr, adjusted for heat and sweat rate. Sip steadily rather than gulping at aid.",
+      "Sodium 300–800 mg/hr, toward the top of that band in heat or if you finish crusted in salt.",
+      "Past 60 g/hr, split across two carb sources (e.g. glucose + fructose) — a single source hits an absorption ceiling.",
+      "Rehearse the race-day breakfast 2.5–3 hr before the peak long runs, not just the on-course fuel.",
+      "Log GI comfort 1–5 in the workout notes every long run. That log is the whole point.",
+      "Nothing new on race day. If it wasn't in a long run, it isn't in the race."
+    ],
+    "race_day_template": {
+      "night_before": "Normal-sized dinner, familiar food, nothing novel or high-fiber.",
+      "breakfast": "2.5-3 hr pre-start, the exact meal rehearsed in training. For an 8:30 AM start that is 5:30-6:00 AM. Carb-forward, low fibre, low fat.",
+      "final_top_up": "~15 min pre-start if the breakfast was early — small, liquid, familiar.",
+      "on_course": "Begin at 30 min, then on a timer. Hit the block's g/hr target from the first hour.",
+      "when_it_goes_wrong": "Back off the rate, switch to liquid calories or broth, slow down 10 minutes. Almost never fixes itself by pushing harder.",
+      "after": "Refuel within 30–60 min: carbs + protein + fluid + sodium."
+    },
+    "gi_troubleshooting": [
+      {
+        "symptom": "Sloshing / full stomach",
+        "likely": "Fluid ahead of absorption, or too concentrated a mix",
+        "try": "Dilute the drink, slow the intake, keep moving easy until it clears."
+      },
+      {
+        "symptom": "Nausea late in a long effort",
+        "likely": "Carb rate too high for current tolerance, or heat",
+        "try": "Drop to liquid calories or broth, cool down, resume at a lower rate."
+      },
+      {
+        "symptom": "Sweet fatigue (can't face another gel)",
+        "likely": "Normal past hour 4-5",
+        "try": "Have a savory option planned in advance — broth, salted potatoes, pretzels."
+      },
+      {
+        "symptom": "Cramping",
+        "likely": "Multifactorial — pace, sodium, and training load all play in",
+        "try": "Ease the effort, take sodium, and note the conditions. Look for the pattern across several runs, not one."
+      }
+    ],
+    "products_to_test": "Peacock Gap runs Gu (gels, chews, Stroopwafels) and Skratch Labs hydration on course. Train on those two specifically in weeks 17-19 rather than a generic carb source - race day is the wrong place to find out your stomach dislikes Skratch. Also test one savoury option for later races. Record brand, amount and GI comfort in the workout log. If Gu or Skratch disagrees with you, you carry your own on Dec 5 and ignore the tables."
+  },
+  "trails": {
+    "headline": "Long-Run Trails",
+    "anchor": "Anchored between San Mateo and Redwood City",
+    "principle": "Each Sunday has three options, ordered closest-first. They are not scenic picks — each one is chosen because its distance and climbing match what that specific week is trying to build. Early weeks stay close to home; the block branches out to Huddart, Purisima and El Corte de Madera as the long run grows and needs terrain that a small local park can't provide.",
+    "caveat": "Distances, elevation gain, ratings and trailhead distances are AllTrails figures. Trailhead distance is straight-line from the San Mateo / Redwood City midpoint, not drive time — check the actual route, and check park hours and closures (Purisima and El Corte de Madera close trails after heavy rain).",
+    "terrain_note": "The redwood singletrack at Huddart, Purisima and Wunderlich is the closest match to what a Bay Area trail half actually feels like. Get on it before race day so nothing on Dec 5 is new.",
+    "weeks": [
+      {
+        "week": 13,
+        "long_run_mi": 9,
+        "long_run_vert": "~1,000 ft",
+        "need": "Back-to-backs begin. Leave something in the tank — Monday's 3 mi on tired legs is the actual stimulus.",
+        "options": [
+          {
+            "name": "Skyline Watershed Ridge Trail",
+            "park": "Redwood City",
+            "miles": 11.7,
+            "vert_ft": 1381,
+            "trailhead_mi": 5.2,
+            "difficulty": "Moderate",
+            "route_type": "Out & back",
+            "rating": 4.6,
+            "url": "https://www.alltrails.com/trail/us/california/skyline-watershed-ridge-trail-2",
+            "why": "The workhorse of this block. Out-and-back means you set the distance exactly by when you turn around, and the vert-per-mile lands almost exactly on your weekly ratio.",
+            "adjust": "Turn around at 4.5 mi. Best vert-per-mile match of any option this week.",
+            "permit": "SFPUC watershed permit required — you have it (obtained Sep 2026). Carry it or have it on your phone."
+          },
+          {
+            "name": "Crystal Springs, Summit, Chinquapin and Dean Loop",
+            "park": "Huddart County Park",
+            "miles": 7.3,
+            "vert_ft": 1437,
+            "trailhead_mi": 5.7,
+            "difficulty": "Moderate",
+            "route_type": "Loop",
+            "rating": 4.7,
+            "url": "https://www.alltrails.com/trail/us/california/crystal-springs-summit-chinquapin-dean-loop",
+            "why": "Rolling rather than one big climb — closer to race rhythm than a single out-and-up.",
+            "adjust": "Add 1.7 mi. Rolling profile, good rhythm practice."
+          },
+          {
+            "name": "Lonely Trail to Richards Road Loop",
+            "park": "Huddart County Park",
+            "miles": 8.9,
+            "vert_ft": 1856,
+            "trailhead_mi": 5.7,
+            "difficulty": "Hard",
+            "route_type": "Loop",
+            "rating": 4.7,
+            "url": "https://www.alltrails.com/trail/us/california/crystal-springs-to-lonely-trail-loop",
+            "why": "The hardest thing at Huddart. Take it when you want the climbing to actually cost you something.",
+            "adjust": "Nearly the exact distance, but the extra 800 ft will cost you Monday. Only if week 16 left you fresh."
+          }
+        ]
+      },
+      {
+        "week": 14,
+        "long_run_mi": 10,
+        "long_run_vert": "~1,250 ft",
+        "need": "Sustained climbing on tired legs. This is the week the block starts asking real questions.",
+        "options": [
+          {
+            "name": "Skyline Watershed Ridge Trail",
+            "park": "Redwood City",
+            "miles": 11.7,
+            "vert_ft": 1381,
+            "trailhead_mi": 5.2,
+            "difficulty": "Moderate",
+            "route_type": "Out & back",
+            "rating": 4.6,
+            "url": "https://www.alltrails.com/trail/us/california/skyline-watershed-ridge-trail-2",
+            "why": "The workhorse of this block. Out-and-back means you set the distance exactly by when you turn around, and the vert-per-mile lands almost exactly on your weekly ratio.",
+            "adjust": "Turn around at 5 mi.",
+            "permit": "SFPUC watershed permit required — you have it (obtained Sep 2026). Carry it or have it on your phone."
+          },
+          {
+            "name": "Lonely, Mount Redondo, Dean and Chinquapin Trail Loop",
+            "park": "Huddart County Park",
+            "miles": 8.4,
+            "vert_ft": 1742,
+            "trailhead_mi": 6.8,
+            "difficulty": "Moderate",
+            "route_type": "Loop",
+            "rating": 4.7,
+            "url": "https://www.alltrails.com/trail/us/california/lonely-mount-redondo-dean-and-chinquapin-trail-loop",
+            "why": "Long sustained descents. This is where you train quads for downhill, which is what actually wrecks people late in a trail race.",
+            "adjust": "Add 1.6 mi. The long descents here are the point — let the quads take a beating."
+          },
+          {
+            "name": "Bear Gulch and Alambique Trail Loop",
+            "park": "Wunderlich County Park",
+            "miles": 10.0,
+            "vert_ft": 2076,
+            "trailhead_mi": 7.9,
+            "difficulty": "Hard",
+            "route_type": "Loop",
+            "rating": 4.6,
+            "url": "https://www.alltrails.com/trail/us/california/bear-gulch-and-alambique-trail-loop",
+            "why": "Ten miles on the nose, climbing throughout. New park, familiar redwood terrain.",
+            "adjust": "Exactly 10 mi. More vert than targeted; walk the steepest pitches and it lands right."
+          }
+        ]
+      },
+      {
+        "week": 15,
+        "long_run_mi": 11,
+        "long_run_vert": "~1,500 ft",
+        "need": "Biggest effort before the peak. Full fuel rehearsal — 60 g/hr, on the clock, from 30 minutes.",
+        "options": [
+          {
+            "name": "Skyline Watershed Ridge Trail",
+            "park": "Redwood City",
+            "miles": 11.7,
+            "vert_ft": 1381,
+            "trailhead_mi": 5.2,
+            "difficulty": "Moderate",
+            "route_type": "Out & back",
+            "rating": 4.6,
+            "url": "https://www.alltrails.com/trail/us/california/skyline-watershed-ridge-trail-2",
+            "why": "The workhorse of this block. Out-and-back means you set the distance exactly by when you turn around, and the vert-per-mile lands almost exactly on your weekly ratio.",
+            "adjust": "Run the full 11.7 mi. Closest match on both distance and vert of anything available.",
+            "permit": "SFPUC watershed permit required — you have it (obtained Sep 2026). Carry it or have it on your phone."
+          },
+          {
+            "name": "El Corte De Madera Loop - Fir Trail and Methuselah",
+            "park": "El Corte De Madera Creek",
+            "miles": 11.5,
+            "vert_ft": 2148,
+            "trailhead_mi": 7.9,
+            "difficulty": "Hard",
+            "route_type": "Loop",
+            "rating": 4.7,
+            "url": "https://www.alltrails.com/trail/us/california/el-corte-de-madera-loop-fir-trail-and-methuselah",
+            "why": "The most technical footing on this list. Roots, ruts, and switchbacks — run it once before race day so nothing surprises you.",
+            "adjust": "Technical footing. Run this at least once before race day so the terrain isn't new."
+          },
+          {
+            "name": "Whittemore Gulch and Purisima Creek Loop",
+            "park": "Purisima Creek Redwoods",
+            "miles": 9.8,
+            "vert_ft": 2125,
+            "trailhead_mi": 6.0,
+            "difficulty": "Hard",
+            "route_type": "Loop",
+            "rating": 4.8,
+            "url": "https://www.alltrails.com/trail/us/california/whittemore-gulch-and-purisima-creek-loop-trail",
+            "why": "Highest-rated trail within easy reach (4.8). Steep, wooded, and genuinely hard — the vert here is honest.",
+            "adjust": "Add 1.2 mi. Hardest option; back the effort off to compensate."
+          }
+        ]
+      },
+      {
+        "week": 16,
+        "long_run_mi": 8,
+        "long_run_vert": "~750 ft",
+        "need": "Second cutback, and the last one before peak. Absorb the last three weeks.",
+        "options": [
+          {
+            "name": "John S Brooks Memorial Trail Loop",
+            "park": "Water Dog Lake Open Space",
+            "miles": 5.6,
+            "vert_ft": 941,
+            "trailhead_mi": 2.3,
+            "difficulty": "Moderate",
+            "route_type": "Loop",
+            "rating": 4.6,
+            "url": "https://www.alltrails.com/trail/us/california/john-s-brooks-memorial-trail",
+            "why": "Your closest genuine trail. Real dirt, real climbing, 10 minutes from the door.",
+            "adjust": "Right distance, right effort, ten minutes away."
+          },
+          {
+            "name": "Dick Bishop, Hassler, Dusky-Footed Woodrat, and Polly Geraci Loop",
+            "park": "Pulgas Ridge Open Space",
+            "miles": 5.5,
+            "vert_ft": 1010,
+            "trailhead_mi": 3.4,
+            "difficulty": "Moderate",
+            "route_type": "Loop",
+            "rating": 4.6,
+            "url": "https://www.alltrails.com/trail/us/california/dick-bishop-hassler-dusky-footed-woodrat-and-polly-geraci-loop",
+            "why": "Steady sustained climb in a small package — the cheapest vert per mile of driving you have.",
+            "adjust": "Add half a mile. Keeps a little climbing in without a long day."
+          },
+          {
+            "name": "Lower Crystal Springs via Sawyer Camp Trail",
+            "park": "SF State Fish & Game Refuge",
+            "miles": 5.5,
+            "vert_ft": 387,
+            "trailhead_mi": null,
+            "difficulty": "Moderate",
+            "route_type": "Out & back",
+            "rating": 4.6,
+            "url": "https://www.alltrails.com/trail/us/california/sawyer-camp-trail-san-andreas-lake-to-lower-crystal-springs-reservoir",
+            "why": "Paved and near-flat. The bail-out when legs are cranky or it's dark early — you can run this one on autopilot.",
+            "adjust": "If the legs want flat, give them flat."
+          }
+        ]
+      },
+      {
+        "week": 17,
+        "long_run_mi": 12,
+        "long_run_vert": "~1,700 ft",
+        "need": "Longest run yet. Sustained climbing on legs that are still tired from Monday.",
+        "options": [
+          {
+            "name": "Skyline Watershed Ridge Trail",
+            "park": "Redwood City",
+            "miles": 11.7,
+            "vert_ft": 1381,
+            "trailhead_mi": 5.2,
+            "difficulty": "Moderate",
+            "route_type": "Out & back",
+            "rating": 4.6,
+            "url": "https://www.alltrails.com/trail/us/california/skyline-watershed-ridge-trail-2",
+            "why": "The workhorse of this block. Out-and-back means you set the distance exactly by when you turn around.",
+            "adjust": "Run 6 mi out and back for 12 exactly.",
+            "permit": "SFPUC watershed permit required — you have it (obtained Sep 2026). Carry it or have it on your phone."
+          },
+          {
+            "name": "El Corte De Madera Loop - Fir Trail and Methuselah",
+            "park": "El Corte De Madera Creek",
+            "miles": 11.5,
+            "vert_ft": 2148,
+            "trailhead_mi": 7.9,
+            "difficulty": "Hard",
+            "route_type": "Loop",
+            "rating": 4.7,
+            "url": "https://www.alltrails.com/trail/us/california/el-corte-de-madera-loop-fir-trail-and-methuselah",
+            "why": "The most technical footing on this list. Run it before race day so nothing surprises you.",
+            "adjust": "Add half a mile. Technical footing -- get this one in before race day."
+          },
+          {
+            "name": "Whittemore Gulch and Purisima Creek Loop",
+            "park": "Purisima Creek Redwoods",
+            "miles": 9.8,
+            "vert_ft": 2125,
+            "trailhead_mi": 6.0,
+            "difficulty": "Hard",
+            "route_type": "Loop",
+            "rating": 4.8,
+            "url": "https://www.alltrails.com/trail/us/california/whittemore-gulch-and-purisima-creek-loop-trail",
+            "why": "Highest-rated trail within easy reach (4.8). Steep, wooded, honest vert.",
+            "adjust": "Add 2.2 mi. Hardest option; back the effort off to compensate."
+          }
+        ]
+      },
+      {
+        "week": 18,
+        "long_run_mi": 10,
+        "long_run_vert": "~2,000 ft",
+        "need": "First time at race distance. Not race effort -- just proof the distance is routine.",
+        "options": [
+          {
+            "name": "Skyline Watershed Ridge Trail",
+            "park": "Redwood City",
+            "miles": 11.7,
+            "vert_ft": 1381,
+            "trailhead_mi": 5.2,
+            "difficulty": "Moderate",
+            "route_type": "Out & back",
+            "rating": 4.6,
+            "url": "https://www.alltrails.com/trail/us/california/skyline-watershed-ridge-trail-2",
+            "why": "The workhorse of this block. Out-and-back means you set the distance exactly by when you turn around.",
+            "adjust": "Add 1.3 mi.",
+            "permit": "SFPUC watershed permit required — you have it (obtained Sep 2026). Carry it or have it on your phone."
+          },
+          {
+            "name": "El Corte De Madera Loop - Fir Trail and Methuselah",
+            "park": "El Corte De Madera Creek",
+            "miles": 11.5,
+            "vert_ft": 2148,
+            "trailhead_mi": 7.9,
+            "difficulty": "Hard",
+            "route_type": "Loop",
+            "rating": 4.7,
+            "url": "https://www.alltrails.com/trail/us/california/el-corte-de-madera-loop-fir-trail-and-methuselah",
+            "why": "The most technical footing on this list. Run it before race day so nothing surprises you.",
+            "adjust": "Add 1.5 mi."
+          },
+          {
+            "name": "Bear Gulch and Alambique Trail Loop",
+            "park": "Wunderlich County Park",
+            "miles": 10.0,
+            "vert_ft": 2076,
+            "trailhead_mi": 7.9,
+            "difficulty": "Hard",
+            "route_type": "Loop",
+            "rating": 4.6,
+            "url": "https://www.alltrails.com/trail/us/california/bear-gulch-and-alambique-trail-loop",
+            "why": "Climbing throughout, long descents. Trains quads for the downhill that wrecks people late.",
+            "adjust": "Add 3 mi. More vert than targeted; walk the steepest pitches."
+          }
+        ]
+      },
+      {
+        "week": 19,
+        "long_run_mi": 13,
+        "long_run_vert": "~2,200 ft",
+        "need": "PEAK and full dress rehearsal - this is now the biggest run of the block. Race kit, race breakfast, 60-65 g carb/hr on the clock from 30 minutes, the bottle you will carry at Peacock Gap. Whatever works today becomes the race plan.",
+        "options": [
+          {
+            "name": "North and Harkins Ridge, Purisima Creek, and Whittemore Gulch Loop",
+            "park": "Purisima Creek Redwoods",
+            "miles": 13.1,
+            "vert_ft": 3192,
+            "trailhead_mi": 6.0,
+            "difficulty": "Hard",
+            "route_type": "Loop",
+            "rating": 4.7,
+            "url": "https://www.alltrails.com/trail/us/california/north-and-harkins-ridge-purisima-creek-and-whittemore-gulch-loop",
+            "why": "Exactly race distance, on trail, 6 miles from your door.",
+            "adjust": "Add 0.9 mi. Preview of the peak week's route -- worth knowing it in advance."
+          },
+          {
+            "name": "Gordon Mill to Timberview to Virginia Mill and Lawrence Creek Loop",
+            "park": "El Corte De Madera Creek",
+            "miles": 14.3,
+            "vert_ft": 3238,
+            "trailhead_mi": 8.7,
+            "difficulty": "Hard",
+            "route_type": "Loop",
+            "rating": 4.7,
+            "url": "https://www.alltrails.com/trail/us/california/gordon-mill-to-timberview-to-virginia-mill-and-lawrence-creek-loop",
+            "why": "Biggest day available close to home, and now the block is long enough to use it.",
+            "adjust": "14.3 mi as-is, near enough."
+          },
+          {
+            "name": "Skyline Watershed Ridge Trail",
+            "park": "Redwood City",
+            "miles": 11.7,
+            "vert_ft": 1381,
+            "trailhead_mi": 5.2,
+            "difficulty": "Moderate",
+            "route_type": "Out & back",
+            "rating": 4.6,
+            "url": "https://www.alltrails.com/trail/us/california/skyline-watershed-ridge-trail-2",
+            "why": "The workhorse of this block. Out-and-back means you set the distance exactly by when you turn around.",
+            "adjust": "Add 2.3 mi. The measured option if the legs are complaining.",
+            "permit": "SFPUC watershed permit required — you have it (obtained Sep 2026). Carry it or have it on your phone."
+          }
+        ]
+      },
+      {
+        "week": 20,
+        "long_run_mi": 9,
+        "long_run_vert": "~1,100 ft",
+        "need": "Cutback, and the last one before peak. Absorb the last three weeks.",
+        "options": [
+          {
+            "name": "Skyline Trail",
+            "park": "Redwood City",
+            "miles": 8.1,
+            "vert_ft": 1476,
+            "trailhead_mi": 6.9,
+            "difficulty": "Moderate",
+            "route_type": "Out & back",
+            "rating": 4.5,
+            "url": "https://www.alltrails.com/trail/us/california/skyline-trail--3",
+            "why": "Ridge running with a turnaround you choose.",
+            "adjust": "8.1 mi as-is."
+          },
+          {
+            "name": "Miramontes, Mount Redondo and Raymundo Trail Loop",
+            "park": "Huddart County Park",
+            "miles": 6.3,
+            "vert_ft": 1082,
+            "trailhead_mi": 5.7,
+            "difficulty": "Moderate",
+            "route_type": "Loop",
+            "rating": 4.6,
+            "url": "https://www.alltrails.com/trail/us/california/miramontes-mount-redondo-and-raymundo-trail-loop",
+            "why": "Redwood singletrack -- closest feel to a Bay Area trail half.",
+            "adjust": "Add 1.7 mi. Keeps some climbing without a long day."
+          },
+          {
+            "name": "Crystal Springs to Pulgas Water Temple",
+            "park": "SF Peninsula Watershed",
+            "miles": 5.0,
+            "vert_ft": 429,
+            "trailhead_mi": 3.5,
+            "difficulty": "Moderate",
+            "route_type": "Out & back",
+            "rating": 4.0,
+            "url": "https://www.alltrails.com/trail/us/california/crystal-springs-to-pulgas-water-temple",
+            "why": "Wide, gentle, low-consequence. Nothing here will beat you up.",
+            "adjust": "Add 3 mi. If the legs want gentle, give them gentle."
+          }
+        ]
+      },
+      {
+        "week": 21,
+        "long_run_mi": 7,
+        "long_run_vert": "~1,100 ft",
+        "need": "Taper. Race-like terrain at a light dose - rolling and runnable, like Peacock Gap, without the bill. Nothing new this close in.",
+        "options": [
+          {
+            "name": "Crystal Springs, Summit, Chinquapin and Dean Loop",
+            "park": "Huddart County Park",
+            "miles": 7.3,
+            "vert_ft": 1437,
+            "trailhead_mi": 5.7,
+            "difficulty": "Moderate",
+            "route_type": "Loop",
+            "rating": 4.7,
+            "url": "https://www.alltrails.com/trail/us/california/crystal-springs-summit-chinquapin-dean-loop",
+            "why": "Rolling rather than one big climb — closer to race rhythm than a single out-and-up.",
+            "adjust": "7.3 mi as-is. Closest match to the day."
+          },
+          {
+            "name": "Miramontes, Mount Redondo and Raymundo Trail Loop",
+            "park": "Huddart County Park",
+            "miles": 6.3,
+            "vert_ft": 1082,
+            "trailhead_mi": 5.7,
+            "difficulty": "Moderate",
+            "route_type": "Loop",
+            "rating": 4.6,
+            "url": "https://www.alltrails.com/trail/us/california/miramontes-mount-redondo-and-raymundo-trail-loop",
+            "why": "Redwood singletrack -- closest feel to a Bay Area trail half.",
+            "adjust": "6.3 mi as-is, or add a short out-and-back."
+          },
+          {
+            "name": "Skyline Trail",
+            "park": "Redwood City",
+            "miles": 8.1,
+            "vert_ft": 1476,
+            "trailhead_mi": 6.9,
+            "difficulty": "Moderate",
+            "route_type": "Out & back",
+            "rating": 4.5,
+            "url": "https://www.alltrails.com/trail/us/california/skyline-trail--3",
+            "why": "Ridge running with a turnaround you choose.",
+            "adjust": "Turn around at 3.5 mi. Redwood singletrack, no permit needed."
+          }
+        ]
+      },
+      {
+        "week": 22,
+        "long_run_mi": 6,
+        "long_run_vert": "~700 ft",
+        "need": "Taper. Sharpen, don't build. Familiar ground only -- nothing new this close in.",
+        "options": [
+          {
+            "name": "Miramontes, Mount Redondo and Raymundo Trail Loop",
+            "park": "Huddart County Park",
+            "miles": 6.3,
+            "vert_ft": 1082,
+            "trailhead_mi": 5.7,
+            "difficulty": "Moderate",
+            "route_type": "Loop",
+            "rating": 4.6,
+            "url": "https://www.alltrails.com/trail/us/california/miramontes-mount-redondo-and-raymundo-trail-loop",
+            "why": "Redwood singletrack -- closest feel to a Bay Area trail half.",
+            "adjust": "6.3 mi as-is."
+          },
+          {
+            "name": "John S Brooks Memorial Trail Loop",
+            "park": "Water Dog Lake Open Space",
+            "miles": 5.6,
+            "vert_ft": 941,
+            "trailhead_mi": 2.3,
+            "difficulty": "Moderate",
+            "route_type": "Loop",
+            "rating": 4.6,
+            "url": "https://www.alltrails.com/trail/us/california/john-s-brooks-memorial-trail",
+            "why": "Your closest genuine trail. Real dirt, real climbing, 10 minutes from the door.",
+            "adjust": "5.6 mi and only 2.3 mi from home - the low-friction option."
+          },
+          {
+            "name": "Crystal Springs, Summit, Chinquapin and Dean Loop",
+            "park": "Huddart County Park",
+            "miles": 7.3,
+            "vert_ft": 1437,
+            "trailhead_mi": 5.7,
+            "difficulty": "Moderate",
+            "route_type": "Loop",
+            "rating": 4.7,
+            "url": "https://www.alltrails.com/trail/us/california/crystal-springs-summit-chinquapin-dean-loop",
+            "why": "Rolling rather than one big climb — closer to race rhythm than a single out-and-up.",
+            "adjust": "7.3 mi. Take it only if the legs feel good."
+          }
+        ]
+      }
+    ]
+  },
+  "short_runs": {
+    "headline": "Short-Run Options",
+    "principle": "The Monday, Tuesday and Wednesday runs are three of your four running days, and they each want different ground — Monday flat, Tuesday gentle, Wednesday whatever that week's workout needs. Every session below gives you a Quick option near the Peninsula anchor for days you're behind, a Trail option when you want dirt, something New when the routine gets stale, and now a Home option genuinely close to the house in Los Altos for days errands or traffic make the Peninsula drive impractical.",
+    "rotation": "Variety is the point, but not at the cost of the session. Rotate the Trail and New options week to week; keep Quick and Home as the two fallbacks that mean the run still happens — Quick if you're already near the Peninsula side, Home if you're not. A run done on the boring loop beats a run skipped because the good trail was an hour away.",
+    "caveat": "AllTrails figures. Quick/Trail/New trailhead distance is straight-line from the San Mateo / Redwood City midpoint, not drive time. The Home option's trailhead distance is straight-line from Loyola Corners (Los Altos) instead, and is deliberately capped south at Stevens Creek Reservoir / Fremont Older — nothing further south than that even when it would fit the day's terrain need better. Several of these are shared with mountain bikers — Water Dog and Big Canyon especially, and Rancho San Antonio on the Home side — so expect company on weekday evenings. Rancho San Antonio can require a parking reservation on weekends; check before driving over.",
+    "sessions": [
+      {
+        "key": "mon",
+        "day": "Mon",
+        "title": "Back-to-back easy",
+        "when": "Weeks 13-22",
+        "distance": "3–4 mi",
+        "weeks": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "need": "Flat. The tired legs from yesterday's long run ARE the stimulus — you don't need terrain to make this hard, and adding climbing here just steals from Tuesday.",
+        "avoid": "Sustained climbing, technical footing, and any temptation to 'make it count'. Deliberately slow is the instruction.",
+        "options": [
+          {
+            "tag": "Quick",
+            "name": "Hallmark Park Loop",
+            "park": "Hallmark Park",
+            "miles": 3.4,
+            "vert_ft": 272,
+            "trailhead_mi": 2.1,
+            "difficulty": "Easy",
+            "route_type": "Loop",
+            "rating": 4.5,
+            "url": "https://www.alltrails.com/trail/us/california/hallmark-park-loop",
+            "why": "Closest easy loop to the house. Two miles out, in and done inside an hour.",
+            "how": "Right distance as-is. Add half a lap on the 4 mi weeks."
+          },
+          {
+            "tag": "Trail",
+            "name": "John Brooks Trail and Lake Loop",
+            "park": "Water Dog Lake Open Space",
+            "miles": 3.0,
+            "vert_ft": 462,
+            "trailhead_mi": 1.41,
+            "difficulty": "Easy",
+            "route_type": "Loop",
+            "rating": 4.6,
+            "url": "https://www.alltrails.com/trail/us/california/john-brooks-trail-and-lake-loop-trail",
+            "why": "Nearest real trail on this whole list — 1.4 mi out. Dirt underfoot without the drive.",
+            "how": "Add a half-mile out-and-back from the lot to reach 3.5–4."
+          },
+          {
+            "tag": "New",
+            "name": "Ravenswood Loop",
+            "park": "Ravenswood Open Space",
+            "miles": 4.5,
+            "vert_ft": 22,
+            "trailhead_mi": 8.5,
+            "difficulty": "Easy",
+            "route_type": "Loop",
+            "rating": 3.8,
+            "url": "https://www.alltrails.com/trail/us/california/ravenswood-loop",
+            "why": "22 ft of gain across 4.5 mi — nothing else near you is this flat. Wide-open bay levee, a total change of scene from the redwoods.",
+            "how": "Right distance as-is; cut it short anywhere."
+          },
+          {
+            "tag": "Home",
+            "name": "Packard Trail",
+            "park": "Los Altos Hills",
+            "miles": 1.7,
+            "vert_ft": 209,
+            "trailhead_mi": 1.2,
+            "difficulty": "Easy",
+            "route_type": "Out & back",
+            "rating": 4.3,
+            "url": "https://www.alltrails.com/trail/us/california/packard-trail-2",
+            "why": "The flattest, closest thing to the house — nothing in the Los Altos foothills matches Ravenswood's 22 ft, but this is the gentlest option that doesn't need a drive at all.",
+            "how": "Confirmed by running it: the dirt ends at Taaffe Road at 0.85 mi, but the Los Altos Hills Pathway System continues straight on through the neighborhood streets past there — no need to double back on the same dirt. Keep going on the street paths to add distance, then turn around wherever the day's target says. The connected Broken House Path/Deer Creek/Los Altos Loop (Tuesday's Home pick, 4.5 mi) runs through the same street-path network if you want a mapped version of the extension."
+          }
+        ]
+      },
+      {
+        "key": "tue",
+        "day": "Tue",
+        "title": "Zone 2 easy",
+        "when": "Every week",
+        "distance": "3.5–5 mi",
+        "weeks": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "need": "Gentle rolling. Holding HR under the ceiling is the entire point of this run, and a steep climb spikes it — which quietly turns your easy day into a second hard day.",
+        "avoid": "Anything you'd describe as a climb. If you're walking to keep HR down, the trail is wrong for this session, not you.",
+        "options": [
+          {
+            "tag": "Quick",
+            "name": "Lake Road and John Brooks Trail Loop",
+            "park": "Water Dog Lake Open Space",
+            "miles": 4.1,
+            "vert_ft": 626,
+            "trailhead_mi": 1.41,
+            "difficulty": "Moderate",
+            "route_type": "Loop",
+            "rating": 4.6,
+            "url": "https://www.alltrails.com/trail/us/california/lake-road-and-john-brooks-trail-loop",
+            "why": "Closest trail loop you have, and almost exactly the Tuesday distance. This is the default when the day is tight.",
+            "how": "4.1 mi as-is. Trim the lake spur for 3.5, add it twice for 5."
+          },
+          {
+            "tag": "Trail",
+            "name": "Edgewood, Serpentine, Franciscan and Baywood Glen Trail Loop",
+            "park": "Edgewood Park & Nature Preserve",
+            "miles": 4.0,
+            "vert_ft": 616,
+            "trailhead_mi": 3.51,
+            "difficulty": "Moderate",
+            "route_type": "Loop",
+            "rating": 4.7,
+            "url": "https://www.alltrails.com/trail/us/california/edgewood-serpentine-franciscan-and-baywood-glen-trail-loop",
+            "why": "Open serpentine grassland — completely different feel from the redwood singletrack you'll spend Sundays in. Rated 4.7.",
+            "how": "4.0 mi as-is; the Sylvan loop next door adds 2.6 if you want 5+."
+          },
+          {
+            "tag": "New",
+            "name": "Crystal Springs to Pulgas Water Temple",
+            "park": "SF Peninsula Watershed",
+            "miles": 5.0,
+            "vert_ft": 429,
+            "trailhead_mi": 3.5,
+            "difficulty": "Moderate",
+            "route_type": "Out & back",
+            "rating": 4.0,
+            "url": "https://www.alltrails.com/trail/us/california/crystal-springs-to-pulgas-water-temple",
+            "why": "Gentlest grade of anything at this distance — 429 ft across 5 mi. The easiest place to actually hold Zone 2 rather than fight it.",
+            "how": "Out-and-back, so turn around whenever the distance says."
+          },
+          {
+            "tag": "Home",
+            "name": "Broken House Path, Deer Creek Trail, and Los Altos Loop",
+            "park": "Los Altos",
+            "miles": 4.5,
+            "vert_ft": 715,
+            "trailhead_mi": 1.48,
+            "difficulty": "Moderate",
+            "route_type": "Loop",
+            "rating": 4.2,
+            "url": "https://www.alltrails.com/trail/us/california/broken-house-path-deer-creek-trail-and-los-altos-loop",
+            "why": "Right on the Tuesday distance and genuinely close — 1.5 mi from Loyola Corners. Rolling rather than one big pitch, close to the gentle profile this session wants.",
+            "how": "4.5 mi as-is. Cut the Deer Creek spur for something closer to 3.5 if HR is running hot."
+          }
+        ]
+      },
+      {
+        "key": "wed-hills",
+        "day": "Wed",
+        "title": "Hill repeats",
+        "when": "Weeks 13, 14, 17, 19",
+        "distance": "4.5-7 mi",
+        "weeks": [
+          13,
+          14,
+          17,
+          19
+        ],
+        "need": "One climb you can run five to eight times. A scenic loop is the wrong shape for this — you want a single pitch with a runnable descent, not a tour.",
+        "avoid": "Loops where the climb only comes once. You'll end up jogging a lot of flat between efforts and doing half the work.",
+        "options": [
+          {
+            "tag": "Quick",
+            "name": "Big Canyon Trail",
+            "park": "Big Canyon Park",
+            "miles": 4.0,
+            "vert_ft": 944,
+            "trailhead_mi": 2.76,
+            "difficulty": "Moderate",
+            "route_type": "Out & back",
+            "rating": 4.4,
+            "url": "https://www.alltrails.com/trail/us/california/big-canyon-trail",
+            "why": "944 ft packed into 4 mi — the steepest thing within 3 miles of your door, and out-and-back so the repeat structure is built in.",
+            "how": "Run the climb, jog back down, repeat. Stop at the week's rep count rather than the full distance."
+          },
+          {
+            "tag": "Trail",
+            "name": "Dick Bishop, Hassler, Dusky-Footed Woodrat, and Polly Geraci Loop",
+            "park": "Pulgas Ridge Open Space",
+            "miles": 5.5,
+            "vert_ft": 1010,
+            "trailhead_mi": 3.4,
+            "difficulty": "Moderate",
+            "route_type": "Loop",
+            "rating": 4.6,
+            "url": "https://www.alltrails.com/trail/us/california/dick-bishop-hassler-dusky-footed-woodrat-and-polly-geraci-loop",
+            "why": "Best sustained repeat gradient close to home — 1,010 ft, consistent pitch, no technical footing to think about while you're breathing hard.",
+            "how": "Use the lower climb as the repeat; jog down as recovery. Warm up on the flat section first."
+          },
+          {
+            "tag": "New",
+            "name": "Chinquapin Trail",
+            "park": "Huddart County Park",
+            "miles": 5.1,
+            "vert_ft": 1269,
+            "trailhead_mi": 5.7,
+            "difficulty": "Moderate",
+            "route_type": "Loop",
+            "rating": 4.6,
+            "url": "https://www.alltrails.com/trail/us/california/chinquapin-trail",
+            "why": "Redwood singletrack climbing — race-like footing while you do hard work. Worth the extra drive on the bigger rep weeks.",
+            "how": "Best on the 90s and 2–3 min rep weeks where you want a longer sustained pitch."
+          },
+          {
+            "tag": "Home",
+            "name": "Rhus Ridge Trail",
+            "park": "Rancho San Antonio Open Space Preserve",
+            "miles": 1.8,
+            "vert_ft": 626,
+            "trailhead_mi": 1.85,
+            "difficulty": "Moderate",
+            "route_type": "Out & back",
+            "rating": 4.7,
+            "url": "https://www.alltrails.com/trail/us/california/rhus-ridge-trail",
+            "why": "Out-and-back shape with a real single pitch — 626 ft in under a mile each way, right at the door in Rancho San Antonio.",
+            "how": "Run the climb, jog back down, repeat to the week's rep count rather than chasing full distance."
+          }
+        ]
+      },
+      {
+        "key": "wed-tempo",
+        "day": "Wed",
+        "title": "Tempo on rolling trail",
+        "when": "Weeks 15, 18",
+        "distance": "5-7 mi",
+        "weeks": [
+          15,
+          18
+        ],
+        "need": "Undulating and runnable, so you can hold one steady comfortably-hard effort. Tempo means continuous — every steep pitch that forces a walk break breaks the session.",
+        "avoid": "Real climbing. If you can't hold the effort through the terrain, it's a hill workout wearing a tempo costume.",
+        "options": [
+          {
+            "tag": "Quick",
+            "name": "Hallmark Park Loop",
+            "park": "Hallmark Park",
+            "miles": 3.4,
+            "vert_ft": 272,
+            "trailhead_mi": 2.1,
+            "difficulty": "Easy",
+            "route_type": "Loop",
+            "rating": 4.5,
+            "url": "https://www.alltrails.com/trail/us/california/hallmark-park-loop",
+            "why": "Gentle enough to hold a real tempo pace, and close enough that the whole session fits a lunch break.",
+            "how": "Warm up a lap, tempo the second, cool down. Add a partial lap for 4–5 mi."
+          },
+          {
+            "tag": "Trail",
+            "name": "Serpentine Trail",
+            "park": "Edgewood Park & Nature Preserve",
+            "miles": 3.9,
+            "vert_ft": 672,
+            "trailhead_mi": 3.51,
+            "difficulty": "Moderate",
+            "route_type": "Loop",
+            "rating": 4.7,
+            "url": "https://www.alltrails.com/trail/us/california/serpentine-trail",
+            "why": "Rolling open grassland with good rhythm — climbs are short enough to run through rather than survive. Rated 4.7.",
+            "how": "Warm up 1 mi, then run the tempo block continuously through the rolling section."
+          },
+          {
+            "tag": "New",
+            "name": "Crystal Springs Trail",
+            "park": "SF Peninsula Watershed",
+            "miles": 3.9,
+            "vert_ft": 452,
+            "trailhead_mi": 4.44,
+            "difficulty": "Moderate",
+            "route_type": "Out & back",
+            "rating": 3.7,
+            "url": "https://www.alltrails.com/trail/us/california/crystal-springs-trail--2",
+            "why": "Long steady grades rather than punchy ones — the easiest terrain here to settle into a threshold effort and stay there.",
+            "how": "Out-and-back; run the tempo block on the outbound, jog home."
+          },
+          {
+            "tag": "Home",
+            "name": "Hidden Villa, Rhus Ridge, Black Mountain, Creek Trail Loop",
+            "park": "Rancho San Antonio Open Space Preserve",
+            "miles": 5.1,
+            "vert_ft": 813,
+            "trailhead_mi": 2.31,
+            "difficulty": "Moderate",
+            "route_type": "Loop",
+            "rating": 4.4,
+            "url": "https://www.alltrails.com/trail/us/california/hidden-villa-rhus-ridge-black-mountain-creek-trail-loop",
+            "why": "Continuous rolling loop right in the Wednesday tempo distance — 2.3 mi from Loyola Corners, no out-and-back turnaround to break rhythm.",
+            "how": "Warm up the first mile, hold tempo through the rolling middle section, cool down on the return."
+          }
+        ]
+      },
+      {
+        "key": "wed-strides",
+        "day": "Wed",
+        "title": "Strides on flat",
+        "when": "Weeks 16, 20",
+        "distance": "4-6 mi",
+        "weeks": [
+          16,
+          20
+        ],
+        "need": "Genuinely flat and smooth. Strides are near-max leg speed — that's how you roll an ankle on technical trail, and this is a cutback week where the whole point is to arrive at the peak intact.",
+        "avoid": "Roots, rocks, ruts. Save the technical footing for a day you aren't sprinting.",
+        "options": [
+          {
+            "tag": "Quick",
+            "name": "Upper Crystal Springs Reservoir",
+            "park": "SF Peninsula Watershed",
+            "miles": 2.9,
+            "vert_ft": 209,
+            "trailhead_mi": 3.52,
+            "difficulty": "Easy",
+            "route_type": "Out & back",
+            "rating": 3.5,
+            "url": "https://www.alltrails.com/trail/us/california/upper-crystal-springs-reservoir",
+            "why": "Flat, smooth, wide. 209 ft across 2.9 mi and nothing underfoot to catch a toe on.",
+            "how": "Extend the out-and-back to 4 mi; do the strides on the flattest straight."
+          },
+          {
+            "tag": "Trail",
+            "name": "Lower Crystal Springs via Sawyer Camp Trail",
+            "park": "SF State Fish & Game Refuge",
+            "miles": 5.5,
+            "vert_ft": 387,
+            "trailhead_mi": null,
+            "difficulty": "Moderate",
+            "route_type": "Out & back",
+            "rating": 4.6,
+            "url": "https://www.alltrails.com/trail/us/california/sawyer-camp-trail-san-andreas-lake-to-lower-crystal-springs-reservoir",
+            "why": "Paved, near-flat, zero surprises underfoot. The safest possible surface for full-speed strides.",
+            "how": "Turn around at 2 mi. Strides on the flat paved section, easy jog between."
+          },
+          {
+            "tag": "New",
+            "name": "Ravenswood Loop",
+            "park": "Ravenswood Open Space",
+            "miles": 4.5,
+            "vert_ft": 22,
+            "trailhead_mi": 8.5,
+            "difficulty": "Easy",
+            "route_type": "Loop",
+            "rating": 3.8,
+            "url": "https://www.alltrails.com/trail/us/california/ravenswood-loop",
+            "why": "Dead flat and wide open — you can see every stride you're about to take.",
+            "how": "Right distance. Strides anywhere; it's uniformly flat."
+          },
+          {
+            "tag": "Home",
+            "name": "Dawson Path",
+            "park": "Juan Prado Mesa Preserve",
+            "miles": 1.2,
+            "vert_ft": 147,
+            "trailhead_mi": 1.58,
+            "difficulty": "Easy",
+            "route_type": "Out & back",
+            "rating": 4.0,
+            "url": "https://www.alltrails.com/trail/us/california/dawson-path",
+            "why": "The smoothest, flattest surface close to the house — partially paved, nothing to catch a toe on for full-speed strides.",
+            "how": "Out-and-back repeats to build to 4 mi; do the strides on the flattest paved stretch."
+          }
+        ]
+      },
+      {
+        "key": "wed-racepace",
+        "day": "Wed",
+        "title": "Race-pace on race-like terrain",
+        "when": "Weeks 21, 22, 23",
+        "distance": "3-7 mi",
+        "weeks": [
+          21,
+          22,
+          23
+        ],
+        "need": "Terrain that resembles Dec 5 at Peacock Gap — rolling, runnable, real trail. This is the last sharpening before the race.",
+        "avoid": "In week 23 (race week), take the Quick option and nothing else. Nothing new the week of a race -- that rule applies to trails as much as to gels.",
+        "options": [
+          {
+            "tag": "Quick",
+            "name": "Lake Road and John Brooks Trail Loop",
+            "park": "Water Dog Lake Open Space",
+            "miles": 4.1,
+            "vert_ft": 626,
+            "trailhead_mi": 1.41,
+            "difficulty": "Moderate",
+            "route_type": "Loop",
+            "rating": 4.6,
+            "url": "https://www.alltrails.com/trail/us/california/lake-road-and-john-brooks-trail-loop",
+            "why": "Real trail, 1.4 mi from home, ground you'll know cold by December. The correct race-week choice.",
+            "how": "4.1 mi as-is; trim to 3 in race week."
+          },
+          {
+            "tag": "Trail",
+            "name": "Edgewood Trail Loop",
+            "park": "Edgewood Park & Nature Preserve",
+            "miles": 3.4,
+            "vert_ft": 593,
+            "trailhead_mi": 3.51,
+            "difficulty": "Moderate",
+            "route_type": "Loop",
+            "rating": 4.7,
+            "url": "https://www.alltrails.com/trail/us/california/edgewood-trail-loop",
+            "why": "Rolling with runnable climbs — about the profile a Bay Area trail half actually throws at you. Rated 4.7.",
+            "how": "3.4 mi as-is. Weeks 21-22 only."
+          },
+          {
+            "tag": "New",
+            "name": "Sylvan Loop Trail",
+            "park": "Edgewood Park & Nature Preserve",
+            "miles": 2.6,
+            "vert_ft": 479,
+            "trailhead_mi": 3.53,
+            "difficulty": "Moderate",
+            "route_type": "Loop",
+            "rating": 4.7,
+            "url": "https://www.alltrails.com/trail/us/california/sylvan-loop-trail",
+            "why": "Short and punchy — lap it so each rep starts fresh on the same terrain.",
+            "how": "Run it once as a warm-up, then use it as the interval loop. Weeks 21-22 only."
+          },
+          {
+            "tag": "Home",
+            "name": "Rhus Ridge to Mary Davey and Chamise Trail",
+            "park": "Rancho San Antonio Open Space Preserve",
+            "miles": 2.5,
+            "vert_ft": 688,
+            "trailhead_mi": 1.84,
+            "difficulty": "Moderate",
+            "route_type": "Out & back",
+            "rating": 4.6,
+            "url": "https://www.alltrails.com/trail/us/california/rhus-ridge-to-mary-davey-and-chamise-loop-trail",
+            "why": "Rolling, real trail, close enough that traffic can't cost you the session in race week -- a fair stand-in for Peacock Gap's profile.",
+            "how": "2.5 mi as-is; the shorter distance is the point in a taper week."
+          }
+        ]
+      }
+    ]
+  },
+  "coaching": {
+    "headline": "Running Coaching",
+    "principle": "Three things decide whether a 48-year-old gets to a 100-mile start line intact: running easy enough on easy days, hiking climbs well rather than badly, and protecting the quads on descents. Everything below serves one of those three.",
+    "caveat": "These bands are from a lab VO2max/lactate threshold test (Revolutions in Fitness, Nov 13 2026), not a formula estimate -- the thyroid-driven HR variability that made the old age-based formula shaky doesn't apply here, since this measured your actual response. The talk test and RPE columns are still the primary control day-to-day; the lab numbers are the baseline to check them against. If your HR behaves oddly on a given day, trust how you feel over the number.",
+    "zones": {
+      "basis": "Lab-tested VO2max and lactate threshold assessment -- Revolutions in Fitness, Nov 13 2026 (Test ID 179536485654). VO2 Max 41.71 mL/kg/min (4179 mL/min absolute); MLSS/lactate threshold 9:04 min/mi (6.62 mph, 86.9% of VO2max). Replaces the earlier Tanaka/Karvonen/MAF formula estimate -- these bpm and pace targets are directly measured, not derived from age and resting HR. Retest recommended in 3-4 months (~Mar 2027) as fitness shifts the zones.",
+      "talk_test": "Zone 2 means full sentences without gasping. If you can only manage short phrases you are in Zone 3, which is the most common way endurance athletes ruin an easy day. If you can sing, you are too easy -- but that costs you far less than being too hard.",
+      "ceiling": "14:58 min/mi pace — run slower than this to stay in Zone 2 (lab-tested boundary). Heart rate climbing toward 138 bpm (the Zone 3 target) is the same signal.",
+      "fatmax": "15:19 min/mi is the single pace that maximizes fat oxidation (365 kcal/hr). The crossover to primarily-carb fuel happens at 12:02 min/mi; by 12:52 min/mi you're burning 90 g carb/hr (110 kcal/hr) -- useful for calibrating the gut-training carb targets in Fueling.",
+      "bands": [
+        {
+          "zone": "Z1 — recovery",
+          "bpm": "Target 89",
+          "pace": "19:50–30:08 min/mi (target 23:57)",
+          "rpe": "1–4, very light",
+          "feel": "Minimal effort, comfortable conversation, breathing not heavy. Sustainable all day.",
+          "use": "Warm-ups, gentle recovery."
+        },
+        {
+          "zone": "Z2 — endurance",
+          "bpm": "Target 106",
+          "pace": "14:58–19:50 min/mi (target 17:01)",
+          "rpe": "5–6, moderate",
+          "feel": "Breathing and HR up, short sentences possible, some effort felt. Sustainable 2–4 hr.",
+          "use": "Tuesday, Monday, and every long run — most of your mileage lives here. Includes Fatmax (15:19/mi)."
+        },
+        {
+          "zone": "Z3 — tempo",
+          "bpm": "Target 138",
+          "pace": "10:19–12:07 min/mi (target 11:09)",
+          "rpe": "7, hard",
+          "feel": "Really working, brief phrases only, legs feel it. Sustainable 60–90 min.",
+          "use": "Wednesday tempo. You cross from fat to carb as primary fuel partway through this zone (12:02/mi)."
+        },
+        {
+          "zone": "Z4 — threshold (MLSS/LT)",
+          "bpm": "Target 159",
+          "pace": "8:32–9:38 min/mi (target 9:03)",
+          "rpe": "8, very hard",
+          "feel": "Working significantly, speech labored. Sustainable 30–60 min.",
+          "use": "Wednesday tempo-hard and race-pace efforts. This is your measured lactate threshold."
+        },
+        {
+          "zone": "Z5 — VO2 (CP6)",
+          "bpm": "Target max",
+          "pace": "7:05–8:07 min/mi (target 7:43)",
+          "rpe": "8–9, very very hard",
+          "feel": "Near maximal, a word at a time, lungs and legs burning after 60–90 sec.",
+          "use": "Hill repeat / VO2 interval efforts. Sustainable 3–7 min."
+        },
+        {
+          "zone": "Z6 — anaerobic capacity",
+          "bpm": "HR lags the effort, doesn't catch up",
+          "pace": "Not pace-defined",
+          "rpe": "9–10",
+          "feel": "Severe leg fatigue, conversation impossible.",
+          "use": "Short efforts, 30 sec–3 min."
+        },
+        {
+          "zone": "Z6/7 — neuromuscular power",
+          "bpm": "HR lags the effort, doesn't catch up",
+          "pace": "Not pace-defined",
+          "rpe": "Maximum",
+          "feel": "All-out, 100% effort.",
+          "use": "5–20 sec max — strides, sprints."
+        }
+      ]
+    },
+    "skills": [
+      {
+        "name": "Power hiking — the ultra skill you don't have yet",
+        "cue": "Hands on quads, push down on each step. Short steps, tall chest, eyes 10 ft ahead. Drive with the arms.",
+        "why": "From the 50K up you will walk every steep climb, and hiking well is a trainable skill that is roughly as fast as running the same grade at a fraction of the cost. Most first-time ultrarunners lose more time hiking badly than they ever gain by running climbs.",
+        "drill": "On any climb over ~10% grade, hike it deliberately even when you could run. Practise on the Wednesday hill sessions and every Sunday climb."
+      },
+      {
+        "name": "Downhill — what actually ends trail races",
+        "cue": "Quick light steps, let gravity do it, lean slightly INTO the hill not back. Never brake with a stiff leg.",
+        "why": "Braking on descents is eccentric quad loading, and that is the damage that shows up at hour six as legs that will not run any more. It is the single most under-trained skill in trail running.",
+        "drill": "The long descents at Huddart and Wunderlich are the training ground. Start conservative — downhill damage accumulates silently and you feel it two days later."
+      },
+      {
+        "name": "Cadence",
+        "cue": "Aim ~170–180 steps/min. Count right-foot strikes for 30 s and double it, then double again.",
+        "why": "A low cadence means long strides, which means landing ahead of your body and braking on every step. Raising cadence is the cheapest form fix there is and reduces impact load per step.",
+        "drill": "If you are under 160, add 5% at a time, not all at once. A metronome app or 170+ bpm playlist works."
+      },
+      {
+        "name": "Posture and lean",
+        "cue": "Tall through the chest, lean from the ANKLES not the waist. Head over shoulders over hips.",
+        "why": "Bending at the waist closes the diaphragm and cuts breathing efficiency exactly when you need it — which is why form collapses on climbs and late in long runs.",
+        "drill": "Every 10 minutes on a long run, run a check: head, shoulders, hips, hands. It takes three seconds."
+      },
+      {
+        "name": "Arms and hands",
+        "cue": "Elbows ~90°, hands relaxed as if holding a crisp you don't want to crush. Swing front-to-back, not across.",
+        "why": "Clenched hands send tension up into the shoulders and neck, and cross-body arm swing rotates the torso and wastes energy over hours.",
+        "drill": "Every posture check, drop the shoulders and shake the hands out once."
+      },
+      {
+        "name": "Foot strike and landing",
+        "cue": "Land under your hips, not out in front. Light and quiet — if you can hear yourself slapping, you're overstriding.",
+        "why": "Where you land matters far more than which part of the foot lands. Landing ahead of the body brakes; landing under it rolls you forward.",
+        "drill": "Fix it with cadence rather than by consciously changing your foot. Cadence corrects overstriding on its own."
+      },
+      {
+        "name": "Eyes and line choice",
+        "cue": "Scan 10–15 ft ahead on trail, not at your feet. Pick the line before you get there.",
+        "why": "Looking straight down means reacting to every root instead of planning around it, and it drops your head, which drops your posture.",
+        "drill": "On technical ground at El Corte de Madera, deliberately lift the gaze. It feels wrong for a mile, then it feels obvious."
+      },
+      {
+        "name": "Uphill running",
+        "cue": "Shorten the stride, keep the cadence, let the pace drop. Same effort, not same speed.",
+        "why": "Trying to hold pace uphill spikes HR into Z4 on what is supposed to be an easy run — the commonest way an easy day quietly becomes a hard one.",
+        "drill": "Watch HR on the Tuesday climbs. If it crosses 140, hike until it comes back down. That is the session working, not you failing."
+      }
+    ],
+    "warmup": {
+      "before": "10 min easy jog, then 4 x 20 s strides building to fast-but-relaxed with a full walk-back. Required before Wednesday quality; optional before easy runs.",
+      "after": "5 min walk, then the mobility flow already in the plan. On long-run days get carbs and protein in within 30–60 min — that window matters more as you age."
+    },
+    "stop_signals": [
+      "Sharp pain — not soreness. Sharp means stop the run, today, no negotiation.",
+      "Pain that changes your gait. Limping to finish a session buys one workout and costs several weeks.",
+      "Resting HR up more than ~7 bpm from your 56 baseline for two mornings running — you are under-recovered or getting sick. Take the easy day, or take the day off.",
+      "HRV well below your ~42 ms weekly average alongside feeling flat. One low reading is noise; a trend is data.",
+      "Any chest symptom, unusual breathlessness, or your heart rate refusing to come down — stop and get it looked at. At 48, with a documented thyroid condition, that is not a run to push through."
+    ]
+  },
+  "recovery_sync": {
+    "headline": "Recovery Auto-Complete",
+    "principle": "Apple Health has no sensor for a sauna, a cold plunge or a red-light panel — nothing detects them. What it does record is a Mindfulness session, so one logged session can stand in for the whole stack you do alongside it. Everything the Watch can genuinely see is ticked automatically; everything it can't stays a manual tap.",
+    "how_to_log": "On the Watch: Mindfulness app → Breathe (or Reflect) for the length of your breathwork. That single session is what arrives here. You do not need to log the red light separately — the mapping below treats them as one morning block because that is how you actually do them.",
+    "signal": {
+      "key": "mindfulMinutes",
+      "label": "Mindful minutes",
+      "source": "Apple Health · HKCategoryType mindfulSession",
+      "note": "Summed across every mindful session that day. Omitted entirely on days with none, so a missed day never overwrites a real value with a zero."
+    },
+    "mappings": [
+      {
+        "tool": "Wim Hof Breathwork",
+        "mode": "auto",
+        "threshold_min": 7,
+        "why": "This IS the mindfulness session. His usual round lands at 8 minutes, so the ticker sits at 7 - a minute of margin below normal, and still high enough that a stray two-minute Breathe log doesn't tick the day for him."
+      },
+      {
+        "tool": "Red Light Therapy",
+        "mode": "auto",
+        "threshold_min": 7,
+        "why": "Done in the same morning block as the breathwork, so the same session ticks it. Uncheck manually on days you skipped the panel."
+      },
+      {
+        "tool": "Infrared Sauna",
+        "mode": "manual",
+        "why": "No Health signal exists. Log it as an 'Other' workout if you want it counted later."
+      },
+      {
+        "tool": "Cold Plunge",
+        "mode": "manual",
+        "why": "No Health signal exists."
+      },
+      {
+        "tool": "Steam",
+        "mode": "manual",
+        "why": "No Health signal exists."
+      },
+      {
+        "tool": "Normatec Boots + Hip Attachment",
+        "mode": "manual",
+        "why": "No Health signal exists."
+      },
+      {
+        "tool": "Stick Mobility",
+        "mode": "manual",
+        "why": "Would show as a Mind & Body workout if you started one, but it is usually done inside the mobility flow rather than logged separately."
+      },
+      {
+        "tool": "RAD Massage Ball Kit",
+        "mode": "manual",
+        "why": "No Health signal exists."
+      },
+      {
+        "tool": "Power Plate",
+        "mode": "manual",
+        "why": "No Health signal exists."
+      },
+      {
+        "tool": "NeoCarbon EMS Stim",
+        "mode": "manual",
+        "why": "No Health signal exists."
+      },
+      {
+        "tool": "Venom Back/Shoulder Wrap",
+        "mode": "manual",
+        "why": "No Health signal exists."
+      },
+      {
+        "tool": "Venom Lower Back Band",
+        "mode": "manual",
+        "why": "No Health signal exists."
+      }
+    ],
+    "caveat": "An auto-tick is evidence a session happened, not proof you did the whole stack. Untick anything you did not actually do — the log is only worth what it honestly records."
+  },
+  "nutrition": {
+    "headline": "Nutrition Targets",
+    "basis": "Derived from your Function Health panel, not generic RDAs. Each target names the marker driving it. Synced daily from Apple Health, so whatever nutrition app you log in feeds this.",
+    "medical_note": "🔒 Medical note locked with your blood work.",
+    "targets": [
+      {
+        "key": "dietaryFiber",
+        "name": "Fiber",
+        "unit": "g",
+        "target": 40,
+        "direction": "up",
+        "priority": 1,
+        "marker": "🔒 Linked to your blood work",
+        "why": "🔒 Unlock blood work to see the why behind this target.",
+        "food": "Oats, beans, lentils, chia, psyllium, berries, avocado. Build up gradually — jumping to 40 g overnight causes exactly the GI distress your gut training is trying to avoid.",
+        "chart": true
+      },
+      {
+        "key": "dietarySugar",
+        "name": "Sugar",
+        "unit": "g",
+        "target": 40,
+        "direction": "down",
+        "priority": 2,
+        "marker": "🔒 Linked to your blood work",
+        "why": "🔒 Unlock blood work to see the why behind this target.",
+        "food": "The cap is on added sugar, not fruit. Sports fuel during long runs is exempt: that carbohydrate is being burned, not stored, and the fuelling plan needs it.",
+        "chart": true
+      },
+      {
+        "key": "dietaryFatSaturated",
+        "name": "Saturated Fat",
+        "unit": "g",
+        "target": 20,
+        "direction": "down",
+        "priority": 3,
+        "marker": "🔒 Linked to your blood work",
+        "why": "🔒 Unlock blood work to see the why behind this target.",
+        "food": "Swap toward olive oil, nuts, avocado, fatty fish. Replacing saturated fat with unsaturated works better than just removing fat."
+      },
+      {
+        "key": "dietaryProtein",
+        "name": "Protein",
+        "unit": "g",
+        "target": 165,
+        "direction": "up",
+        "priority": 4,
+        "marker": "🔒 Linked to your blood work",
+        "why": "🔒 Unlock blood work to see the why behind this target.",
+        "food": "Spread across the day rather than one large serving. Aim for 30-40 g in the post-long-run window.",
+        "chart": true
+      },
+      {
+        "key": "dietaryWater",
+        "name": "Water",
+        "unit": "fl oz",
+        "target": 120,
+        "direction": "up",
+        "priority": 5,
+        "marker": "🔒 Linked to your blood work",
+        "why": "🔒 Unlock blood work to see the why behind this target.",
+        "food": "120 fl oz is the BASELINE for a non-running day. Training adds on top — see the day-adjusted target on the chart. Front-load it: most of it before evening, or it costs you sleep.",
+        "chart": true,
+        "dynamic": {
+          "baseline_oz": 120,
+          "per_training_hour_oz": 20,
+          "pace_min_per_mile": 12,
+          "note": "Baseline plus 20 fl oz per hour of running. Hours are estimated from the day's planned mileage at a 12 min/mi trail pace — deliberately rough, because the point is to drink more on big days, not to hit a decimal. Heat, or a day that leaves you crusted in salt, means more."
+        }
+      },
+      {
+        "key": "dietaryVitaminD",
+        "name": "Vitamin D",
+        "unit": "mcg",
+        "target": 100,
+        "direction": "up",
+        "priority": 6,
+        "marker": "🔒 Linked to your blood work",
+        "why": "🔒 Unlock blood work to see the why behind this target.",
+        "food": "Diet alone rarely closes a gap this size — the supplement you are already taking is the main lever. This tracks what food adds on top."
+      },
+      {
+        "key": "dietaryFolate",
+        "name": "Folate",
+        "unit": "mcg",
+        "target": 400,
+        "direction": "up",
+        "priority": 7,
+        "marker": "🔒 Linked to your blood work",
+        "why": "🔒 Unlock blood work to see the why behind this target.",
+        "food": "Leafy greens, legumes, asparagus, citrus."
+      },
+      {
+        "key": "dietaryVitaminB12",
+        "name": "B12",
+        "unit": "mcg",
+        "target": 2.4,
+        "direction": "up",
+        "priority": 8,
+        "marker": "🔒 Linked to your blood work",
+        "why": "🔒 Unlock blood work to see the why behind this target.",
+        "food": "Animal protein covers this easily at your intake."
+      },
+      {
+        "key": "dietaryZinc",
+        "name": "Zinc",
+        "unit": "mg",
+        "target": 11,
+        "direction": "up",
+        "priority": 9,
+        "marker": "🔒 Linked to your blood work",
+        "why": "🔒 Unlock blood work to see the why behind this target.",
+        "food": "Oysters, beef, pumpkin seeds, legumes."
+      },
+      {
+        "key": "dietaryMagnesium",
+        "name": "Magnesium",
+        "unit": "mg",
+        "target": 420,
+        "direction": "up",
+        "priority": 10,
+        "marker": "🔒 Linked to your blood work",
+        "why": "🔒 Unlock blood work to see the why behind this target.",
+        "food": "Pumpkin seeds, dark chocolate, spinach, almonds."
+      },
+      {
+        "key": "dietaryPotassium",
+        "name": "Potassium",
+        "unit": "mg",
+        "target": 3400,
+        "direction": "up",
+        "priority": 11,
+        "marker": "🔒 Linked to your blood work",
+        "why": "🔒 Unlock blood work to see the why behind this target.",
+        "food": "Potatoes, beans, bananas, leafy greens."
+      },
+      {
+        "key": "dietarySodium",
+        "name": "Sodium",
+        "unit": "mg",
+        "target": null,
+        "direction": "neutral",
+        "priority": 12,
+        "marker": "🔒 Linked to your blood work",
+        "why": "🔒 Unlock blood work to see the why behind this target.",
+        "food": "Race and long-run intake is separate from daily baseline — do not confuse the two."
+      }
+    ],
+    "not_trackable": {
+      "what": "Omega-3 (EPA + DHA)",
+      "marker": "🔒 Linked to your blood work",
+      "why": "🔒 Unlock blood work to see the why behind this target."
+    },
+    "caveat": "These are nutrition targets reasoned from your lab values using general clinical guidance. They are not a prescription, and I am not your physician. Numbers this far out of range — particularly the lipid panel — warrant a doctor's plan; use this to execute and track that plan, not to replace it."
+  }
+}

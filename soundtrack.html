@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Project 50 — Soundtrack</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0d1520">
+<link rel="apple-touch-icon" sizes="180x180" href="./icons/icon-180.png">
+<link rel="icon" href="./icons/icon-512.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#0d1520;--panel:#16243a;--line:#26364f;--text:#eef1f6;--muted:#8d9bb0;--z:#4a7ec7}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:var(--bg);color:var(--text)}
+  body{font-family:'Barlow',system-ui,sans-serif;min-height:100vh;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:560px;margin:0 auto;padding:max(18px,env(safe-area-inset-top)) 16px 40px}
+  .top{display:flex;justify-content:space-between;align-items:baseline}
+  .eyebrow{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.26em;font-size:.7rem;font-weight:600;color:var(--z);transition:color .6s}
+  h1{font-family:'Bebas Neue',sans-serif;font-size:2.3rem;line-height:1}
+  a.back{color:var(--muted);text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-size:.9rem}
+  .stage{position:relative;margin:22px auto 10px;width:min(78vw,300px);aspect-ratio:1}
+  .ring{position:absolute;inset:0;border-radius:50%;border:2px solid var(--z);opacity:.35;transition:border-color .6s}
+  .pulse{position:absolute;inset:12%;border-radius:50%;background:radial-gradient(circle,var(--z) 0%,transparent 70%);opacity:.25;transition:background .6s}
+  .pulse.beat{animation:beat .28s ease-out}
+  @keyframes beat{0%{transform:scale(1.08);opacity:.55}100%{transform:scale(1);opacity:.25}}
+  .center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+  .hr{font-family:'Bebas Neue',sans-serif;font-size:5.4rem;line-height:.9}
+  .hr small{font-size:1.2rem;color:var(--muted);margin-left:4px}
+  .zone{font-family:'Barlow Condensed',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:1rem;color:var(--z);transition:color .6s}
+  .bpm{font-family:'Barlow Condensed',sans-serif;font-size:.85rem;color:var(--muted);margin-top:2px}
+  .say{text-align:center;font-size:1.05rem;min-height:3em;margin:6px 0 16px;color:#dce2ec}
+  .say b{color:var(--z);font-family:'Barlow Condensed',sans-serif;letter-spacing:.06em;text-transform:uppercase;font-size:.85rem;margin-right:4px}
+  button{font-family:'Barlow Condensed',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:1rem;padding:14px 18px;border:none;border-radius:4px;cursor:pointer;background:var(--panel);color:var(--text);border:1px solid var(--line)}
+  button.primary{background:var(--z);border-color:var(--z);color:#fff;width:100%;font-size:1.15rem;padding:16px;transition:background .6s,border-color .6s}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px;margin-top:14px}
+  .panel h2{font-family:'Bebas Neue',sans-serif;font-size:1.3rem;margin-bottom:4px}
+  .hint{font-size:.85rem;color:var(--muted);line-height:1.45}
+  .src{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:10px}
+  .src button{padding:10px 6px;font-size:.85rem}
+  .src button.on{background:var(--z);border-color:var(--z)}
+  .manual{margin-top:14px}
+  input[type=range]{width:100%;accent-color:var(--z)}
+  .scale{display:flex;justify-content:space-between;font-size:.72rem;color:var(--muted);font-family:'Barlow Condensed',sans-serif;letter-spacing:.06em;margin-top:2px}
+  .layers{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+  .layer{font-family:'Barlow Condensed',sans-serif;font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:12px;border:1px solid var(--line);color:var(--muted);transition:all .4s}
+  .layer.on{background:var(--z);border-color:var(--z);color:#fff}
+  .zones{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin-top:10px}
+  .zones div{font-family:'Barlow Condensed',sans-serif;font-size:.7rem;text-align:center;padding:6px 2px;border-radius:3px;background:#0f1a2a;color:var(--muted);line-height:1.2}
+  .zones div b{display:block;font-size:.85rem}
+  .zones div.on{color:#fff}
+  .msg{font-size:.85rem;color:#f0c674;margin-top:10px;display:none}
+  .msg.show{display:block}
+  .hide{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><div><div class="eyebrow" id="eyebrow">Project 50</div><h1>Soundtrack</h1></div><a class="back" href="index.html">← Dashboard</a></div>
+
+  <div class="stage">
+    <div class="ring"></div><div class="pulse" id="pulse"></div>
+    <div class="center"><div class="hr" id="hr">--<small>bpm</small></div><div class="zone" id="zone">Ready</div><div class="bpm" id="tempo">Music follows your heart</div></div>
+  </div>
+  <div class="say" id="say">Pick how your heart rate comes in, then hit play. Harder you go, harder it hits.</div>
+
+  <button class="primary" id="play">▶ Play</button>
+
+  <div class="panel">
+    <h2>Heart rate from</h2>
+    <div class="src">
+      <button data-s="strap" id="srcStrap">Chest strap</button>
+      <button data-s="manual" class="on">Dial it</button>
+      <button data-s="demo">Demo run</button>
+    </div>
+    <div class="msg" id="srcMsg"></div>
+    <div class="manual" id="manualBox">
+      <input type="range" id="dial" min="80" max="185" value="100">
+      <div class="scale"><span>80</span><span>Easy</span><span>Tempo</span><span>Threshold</span><span>185</span></div>
+    </div>
+    <div class="zones" id="zones"></div>
+    <div class="layers" id="layers"></div>
+  </div>
+
+  <div class="panel">
+    <h2>How it works</h2>
+    <div class="hint">Zone 1 is just a pad and a slow heartbeat kick. Zone 2 brings in the beat and bass. Zone 3 adds hats and speeds up. Zone 4 drops the lead and doubles the bass. Zone 5 is everything, full send. The tempo tracks your heart rate the whole way. Zones come from your Nov 13 lab test.</div>
+    <div class="hint" style="margin-top:8px">Chest strap works in Chrome on Android or a computer (Bluetooth heart-rate straps like Polar or Garmin). On iPhone, use Dial it or the Demo for now. Keep the screen on while it plays.</div>
+  </div>
+</div>
+
+<!-- silent loop: lets Web Audio play with the iPhone's silent switch on -->
+<audio id="unmute" loop playsinline preload="auto"></audio>
+
+<script>
+// ---- zones (from the Nov 13 2026 lab test; Z2 ceiling ~138 is the Zone 3 signal) ----
+const ZONES=[
+  {n:1,name:'Z1 Recovery', lo:0,   hi:105, color:'#5b8fd6', say:['Easy does it. Let the legs wake up.','Warm-up. Nobody wins the first mile.']},
+  {n:2,name:'Z2 Endurance',lo:105, hi:138, color:'#3f8f5b', say:['Cruise. This is all-day pace.','Full sentences, nose breathing. This is where hundreds are built.','Perfect. Stay right here, old man.']},
+  {n:3,name:'Z3 Tempo',    lo:138, hi:152, color:'#c89031', say:['Tempo. Is this on purpose? If not, ease off.','Comfortably hard. Own it or back it down.']},
+  {n:4,name:'Z4 Threshold',lo:152, hi:166, color:'#d9673a', say:['Threshold. This is where Moab gets earned.','Lungs on fire? Good. Hold it.']},
+  {n:5,name:'Z5 Max',      lo:166, hi:999, color:'#c0503f', say:['FULL SEND. Short and sharp, then back off.','This is the finish chute. Empty it.']}
+];
+const zoneOf=hr=>ZONES.find(z=>hr<z.hi)||ZONES[4];
+const $=id=>document.getElementById(id);
+$('zones').innerHTML=ZONES.map(z=>`<div data-z="${z.n}"><b>Z${z.n}</b>${z.hi<999?(z.lo?z.lo+'–':'<')+z.hi:z.lo+'+'}</div>`).join('');
+const LAYERS=['Pad','Heartbeat','Kick','Bass','Hats','Snare','Lead'];
+$('layers').innerHTML=LAYERS.map(l=>`<span class="layer" data-l="${l}">${l}</span>`).join('');
+
+// ---- heart-rate input ----
+let source='manual', hrRaw=100, hr=100, demoT0=0, strapDev=null;
+$('dial').oninput=e=>{ hrRaw=+e.target.value; };
+document.querySelectorAll('.src button').forEach(b=>b.onclick=async()=>{
+  const s=b.dataset.s; $('srcMsg').classList.remove('show');
+  if(s==='strap'){ const ok=await connectStrap(); if(!ok) return; }
+  if(s==='demo') demoT0=performance.now();
+  source=s; document.querySelectorAll('.src button').forEach(x=>x.classList.toggle('on',x===b));
+  $('manualBox').classList.toggle('hide',s!=='manual');
+});
+async function connectStrap(){
+  if(!navigator.bluetooth){ msg("Bluetooth isn't available in this browser. On iPhone, use Dial it or Demo run. A strap works in Chrome on Android or a computer."); return false; }
+  try{
+    strapDev=await navigator.bluetooth.requestDevice({filters:[{services:['heart_rate']}]});
+    const srv=await strapDev.gatt.connect();
+    const ch=await (await srv.getPrimaryService('heart_rate')).getCharacteristic('heart_rate_measurement');
+    ch.addEventListener('characteristicvaluechanged',e=>{ const v=e.target.value; const f=v.getUint8(0); hrRaw = (f&1)? v.getUint16(1,true) : v.getUint8(1); });
+    await ch.startNotifications();
+    strapDev.addEventListener('gattserverdisconnected',()=>msg('Strap disconnected. Tap Chest strap to reconnect.'));
+    msg('Connected to '+(strapDev.name||'strap')+' ✓'); return true;
+  }catch(e){ msg("Couldn't connect: "+e.message); return false; }
+}
+function msg(t){ $('srcMsg').textContent=t; $('srcMsg').classList.add('show'); }
+// demo: a 3-minute hill run compressed: warm-up, cruise, climb to threshold, a surge, recover
+function demoHR(t){
+  const pts=[[0,92],[15,108],[40,128],[70,136],[95,150],[120,162],[135,172],[150,150],[170,118],[180,104]];
+  t=t%180; for(let i=1;i<pts.length;i++){ if(t<=pts[i][0]){ const [a,ha]=pts[i-1],[b,hb]=pts[i]; return ha+(hb-ha)*(t-a)/(b-a); } } return 100;
+}
+
+// ---- music engine (Web Audio) ----
+let ctx=null, master=null, comp=null, delay=null, playing=false, nextTime=0, step=0, bar=0, timer=null;
+const CHORDS=[[57,60,64],[53,57,60],[48,52,55],[55,59,62]];  // Am F C G, the climb
+const midi=n=>440*Math.pow(2,(n-69)/12);
+const gains={pad:0,heart:0,kick:0,bass:0,hats:0,snare:0,lead:0};
+let tempo=90, padFilter=null, padVoices=[];
+function target(z){ // layer mix per zone
+  return [
+    {pad:1,heart:1,kick:0,bass:0,hats:0,snare:0,lead:0},
+    {pad:.9,heart:0,kick:1,bass:.8,hats:0,snare:0,lead:0},
+    {pad:.8,heart:0,kick:1,bass:.9,hats:.8,snare:0,lead:0},
+    {pad:.7,heart:0,kick:1,bass:1,hats:1,snare:.8,lead:.8},
+    {pad:.7,heart:0,kick:1,bass:1,hats:1,snare:1,lead:1}
+  ][z.n-1];
+}
+function startAudio(){
+  ctx=new (window.AudioContext||window.webkitAudioContext)();
+  comp=ctx.createDynamicsCompressor(); comp.threshold.value=-16; comp.ratio.value=4;
+  master=ctx.createGain(); master.gain.value=.8; master.connect(comp); comp.connect(ctx.destination);
+  delay=ctx.createDelay(1); const fb=ctx.createGain(); fb.gain.value=.32; const dw=ctx.createGain(); dw.gain.value=.35;
+  delay.connect(fb); fb.connect(delay); delay.connect(dw); dw.connect(master);
+  // sustained pad: detuned saws through a lowpass that opens with effort
+  padFilter=ctx.createBiquadFilter(); padFilter.type='lowpass'; padFilter.frequency.value=600; padFilter.Q.value=4;
+  const padGain=ctx.createGain(); padGain.gain.value=.0; padFilter.connect(padGain); padGain.connect(master);
+  padVoices=[0,1,2].map(i=>[-7,7].map(det=>{ const o=ctx.createOscillator(); o.type='sawtooth'; o.detune.value=det; const g=ctx.createGain(); g.gain.value=.05; o.connect(g); g.connect(padFilter); o.start(); return o; }));
+  padVoices.gain=padGain;
+}
+function setChord(ci,t){ CHORDS[ci].forEach((n,i)=>padVoices[i].forEach(o=>o.frequency.setTargetAtTime(midi(n),t,.08))); }
+function env(g,t,a,peak,d){ g.gain.cancelScheduledValues(t); g.gain.setValueAtTime(0.0001,t); g.gain.exponentialRampToValueAtTime(peak,t+a); g.gain.exponentialRampToValueAtTime(0.0001,t+a+d); }
+function kick(t,v){ const o=ctx.createOscillator(), g=ctx.createGain(); o.frequency.setValueAtTime(140,t); o.frequency.exponentialRampToValueAtTime(42,t+.14); o.connect(g); g.connect(master); env(g,t,.003,v,.32); o.start(t); o.stop(t+.4); }
+let noiseBuf=null;
+function noise(){ if(noiseBuf) return noiseBuf; noiseBuf=ctx.createBuffer(1,ctx.sampleRate*.5,ctx.sampleRate); const d=noiseBuf.getChannelData(0); for(let i=0;i<d.length;i++) d[i]=Math.random()*2-1; return noiseBuf; }
+function hat(t,v,open){ const s=ctx.createBufferSource(); s.buffer=noise(); const f=ctx.createBiquadFilter(); f.type='highpass'; f.frequency.value=7500; const g=ctx.createGain(); s.connect(f); f.connect(g); g.connect(master); env(g,t,.002,v,open?.18:.05); s.start(t); s.stop(t+.25); }
+function snare(t,v){ const s=ctx.createBufferSource(); s.buffer=noise(); const f=ctx.createBiquadFilter(); f.type='bandpass'; f.frequency.value=1800; const g=ctx.createGain(); s.connect(f); f.connect(g); g.connect(master); env(g,t,.002,v,.16);
+  const o=ctx.createOscillator(), og=ctx.createGain(); o.frequency.value=190; o.connect(og); og.connect(master); env(og,t,.002,v*.5,.08); s.start(t); s.stop(t+.3); o.start(t); o.stop(t+.15); }
+function bass(t,n,v,len){ const o=ctx.createOscillator(), f=ctx.createBiquadFilter(), g=ctx.createGain(); o.type='sawtooth'; o.frequency.value=midi(n); f.type='lowpass'; f.frequency.setValueAtTime(900,t); f.frequency.exponentialRampToValueAtTime(180,t+len); o.connect(f); f.connect(g); g.connect(master); env(g,t,.005,v,len); o.start(t); o.stop(t+len+.05); }
+function lead(t,n,v){ const o=ctx.createOscillator(), g=ctx.createGain(); o.type='triangle'; o.frequency.value=midi(n); o.connect(g); g.connect(master); g.connect(delay); env(g,t,.004,v,.18); o.start(t); o.stop(t+.25); }
+function heartbeat(t,v){ kick(t,v*.7); kick(t+.16,v*.45); }
+
+function scheduleStep(t){
+  const s=step%16, ci=Math.floor(bar/2)%4, ch=CHORDS[ci], root=ch[0]-24;
+  if(s===0){ setChord(ci,t); }
+  if(gains.heart>.05 && (s===0||s===8)) heartbeat(t,.7*gains.heart);
+  if(gains.kick>.05 && s%4===0) kick(t,.9*gains.kick);
+  if(gains.bass>.05){
+    const sixteenths = gains.lead>.5;      // Z4+: driving 16ths
+    if(sixteenths ? true : s%2===0) bass(t, root+(s%8===6?12:0), .32*gains.bass, sixteenths?.1:.18);
+  }
+  if(gains.hats>.05){ if(gains.lead>.5 ? true : s%4===2) hat(t,(s%4===2?.22:.1)*gains.hats, s%8===6); }
+  if(gains.snare>.05 && (s===4||s===12)) snare(t,.5*gains.snare);
+  if(gains.lead>.05){ const arp=[0,1,2,1,0,2,1,2]; const n=ch[arp[s%8]]+12+(s>=8?12:0); if(s%2===0||gains.lead>.9) lead(t,n,.14*gains.lead); }
+  if(s%4===0){ const p=$('pulse'); p.classList.remove('beat'); void p.offsetWidth; setTimeout(()=>p.classList.add('beat'),Math.max(0,(t-ctx.currentTime)*1000)); }
+  step++; if(step%16===0) bar++;
+}
+function scheduler(){
+  while(nextTime < ctx.currentTime+.12){ scheduleStep(nextTime); nextTime += 60/tempo/4; }
+}
+
+// ---- the loop that ties heart rate to the music ----
+let lastZone=null, sayTimer=0;
+function update(){
+  if(source==='demo') hrRaw=demoHR((performance.now()-demoT0)/1000);
+  hr += (hrRaw-hr)*.08;                          // smooth it
+  const h=Math.round(hr), z=zoneOf(h);
+  tempo = Math.max(78, Math.min(160, 78 + (h-85)*0.85));
+  $('hr').innerHTML=`${h}<small>bpm</small>`; $('zone').textContent=z.name; $('tempo').textContent=`Music ${Math.round(tempo)} bpm`;
+  document.documentElement.style.setProperty('--z',z.color);
+  document.querySelectorAll('#zones div').forEach(d=>{ const on=+d.dataset.z===z.n; d.classList.toggle('on',on); d.style.background=on?z.color:''; });
+  if(playing){
+    const tg=target(z);
+    for(const k in gains) gains[k] += (tg[k]-gains[k])*.05;
+    padVoices.gain.gain.setTargetAtTime(.9*gains.pad, ctx.currentTime, .3);
+    padFilter.frequency.setTargetAtTime(500 + (h-80)*28, ctx.currentTime, .4);
+    const map={Pad:'pad',Heartbeat:'heart',Kick:'kick',Bass:'bass',Hats:'hats',Snare:'snare',Lead:'lead'};
+    document.querySelectorAll('.layer').forEach(l=>l.classList.toggle('on',gains[map[l.dataset.l]]>.3));
+  }
+  if(z!==lastZone || performance.now()-sayTimer>25000){
+    if(playing || z!==lastZone){ const line=z.say[Math.floor(Math.random()*z.say.length)]; $('say').innerHTML=`<b>Fifty:</b>${line}`; }
+    lastZone=z; sayTimer=performance.now();
+  }
+  requestAnimationFrame(update);
+}
+requestAnimationFrame(update);
+
+// a real half-second of silence, looped, so iPhone treats this as media playback (plays with the silent switch on)
+(function(){ const sr=8000,n=sr/2,buf=new ArrayBuffer(44+n*2),v=new DataView(buf),w=(o,str)=>{for(let i=0;i<str.length;i++)v.setUint8(o+i,str.charCodeAt(i))};
+  w(0,'RIFF');v.setUint32(4,36+n*2,true);w(8,'WAVE');w(12,'fmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,sr,true);v.setUint32(28,sr*2,true);v.setUint16(32,2,true);v.setUint16(34,16,true);w(36,'data');v.setUint32(40,n*2,true);
+  $('unmute').src=URL.createObjectURL(new Blob([buf],{type:'audio/wav'})); })();
+
+let wake=null;
+$('play').onclick=async()=>{
+  if(!playing){
+    try{ $('unmute').play().catch(()=>{}); }catch(e){}
+    if(!ctx) startAudio();
+    await ctx.resume();
+    nextTime=ctx.currentTime+.05; timer=setInterval(scheduler,25); playing=true;
+    $('play').textContent='❚❚ Pause';
+    try{ wake = await navigator.wakeLock.request('screen'); }catch(e){}
+  }else{
+    clearInterval(timer); playing=false; await ctx.suspend(); $('play').textContent='▶ Play';
+    try{ wake && wake.release(); }catch(e){}
+  }
+};
+document.addEventListener('visibilitychange',async()=>{ if(playing&&document.visibilityState==='visible'){ try{ wake=await navigator.wakeLock.request('screen'); }catch(e){} } });
+</script>
+</body>
+</html>

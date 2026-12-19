@@ -1,0 +1,4745 @@
+{
+  "meta": {
+    "program": "Project 50 -- Year 1 of 2, Blocks 1-3 of 8",
+    "blocks": [
+      {
+        "block": 1,
+        "name": "Foundation Phase",
+        "weeks": "1-12",
+        "window": "Jun 26 - Sep 18 2026",
+        "goal": "Build a runnable base around BJJ"
+      },
+      {
+        "block": 2,
+        "name": "Trail Half Build",
+        "weeks": "13-24",
+        "window": "Sep 21 - Dec 13 2026",
+        "goal": "Peacock Gap Trail Run half marathon (Sat Dec 5 2026, San Rafael) -- rung 1 of the race ladder",
+        "adds": "weekly vertical targets to 3,600 ft, back-to-back long/easy pairing, gut training to 65 g/hr, strength held at maintenance"
+      },
+      {
+        "block": 3,
+        "name": "Trail Marathon Build",
+        "weeks": "25-39",
+        "window": "Dec 14 2026 - Mar 28 2027",
+        "goal": "Trail marathon (target Sat Mar 20 2027) -- rung 2 of the race ladder, the bridge from the half to the 50K",
+        "adds": "long run from 10 to 20 mi (capped by time, not just distance), vertical to 4,000 ft/wk with one 2,000+ ft long run, fuelling to 50-70 g/hr for 4-5 hours, Wednesday quality paced from the Nov 13 lab zones, strength held at maintenance"
+      }
+    ],
+    "entry_assumption": "Block 1 peaks at 21 mi/wk with an 11 mi long run in week 10, then week 11 eases to 18 mi and week 12 deloads to 12 mi for the retest. Block 2 opens at 20.5 mi with a 9 mi long run - below the Block 1 peak on purpose - and builds over 7 build weeks to 29 mi and a 13 mi long run in week 19, then tapers four weeks into Dec 5. No build week grows more than 10% over the previous peak. If you arrive at week 13 short of 18 mi/wk or an 8 mi long run, repeat week 13 before advancing and accept a smaller peak.",
+    "_comment": "EDIT VIA workout.html, not by hand. done=true/false, notes are free text, panel.results[i].value holds the logged number as a string.",
+    "block3_entry": "Block 3 opens at 22 mi with a 10 mi long run - below the Block 2 peak (29 mi, 13 mi long run) on purpose, two weeks after Peacock Gap. It builds in 3-up/1-down cycles to 34 mi and a 20 mi dress rehearsal in week 35, then tapers three weeks into the race. No build week grows more than 10% over the previous peak. If the half or the holidays leave you short of 18 mi/wk by week 25, repeat week 25 before advancing and drop the peak long run to 18 mi."
+  },
+  "recovery_tools": [
+    {
+      "tool": "Wim Hof Breathwork",
+      "frequency": "Daily",
+      "duration": "15-20 min, 3-4 rounds",
+      "timing": "Anytime; Sun gets the extended session"
+    },
+    {
+      "tool": "Red Light Therapy",
+      "frequency": "3-5x/week",
+      "duration": "10-20 min",
+      "timing": "After strength work (Tue/Fri)"
+    },
+    {
+      "tool": "Infrared Sauna",
+      "frequency": "3-5x/week",
+      "duration": "20-30 min @ 120-140F",
+      "timing": "Sat anchor session, post-teach"
+    },
+    {
+      "tool": "Cold Plunge",
+      "frequency": "2-3x/week",
+      "duration": "2-5 min @ 50-59F",
+      "timing": "Wait 4-6 hrs after strength; safe on Sat/BJJ days"
+    },
+    {
+      "tool": "Steam",
+      "frequency": "3-4x/week",
+      "duration": "15-20 min",
+      "timing": "Sun, after the long aerobic session"
+    },
+    {
+      "tool": "Normatec Boots + Hip Attachment",
+      "frequency": "3-4x/week",
+      "duration": "20-30 min",
+      "timing": "After BJJ (Thu) and long runs (Sun)"
+    },
+    {
+      "tool": "Venom Back/Shoulder Wrap",
+      "frequency": "As needed",
+      "duration": "15 min",
+      "timing": "Post-strength, Sat recovery block"
+    },
+    {
+      "tool": "Venom Lower Back Band",
+      "frequency": "As needed",
+      "duration": "15 min",
+      "timing": "Post-strength or long run, Sat recovery block"
+    },
+    {
+      "tool": "Power Plate",
+      "frequency": "2-3x/week",
+      "duration": "10-15 min recovery mode; 5-10 min pre-train mobility",
+      "timing": "After Friday strength"
+    },
+    {
+      "tool": "Stick Mobility",
+      "frequency": "Mon/Wed/Thu",
+      "duration": "Built into the post-BJJ mobility flow",
+      "timing": "15-20 min flow"
+    },
+    {
+      "tool": "RAD Massage Ball Kit",
+      "frequency": "3-4x/week",
+      "duration": "5-10 min per area",
+      "timing": "Pair with mobility flow days"
+    },
+    {
+      "tool": "NeoCarbon EMS Stim",
+      "frequency": "3x/week",
+      "duration": "20-30 min, recovery mode",
+      "timing": "Target the muscles trained that day"
+    }
+  ],
+  "weeks": [
+    {
+      "week": 1,
+      "type": "baseline",
+      "label": "Week 1 -- Baseline Panel",
+      "panel": {
+        "date": "",
+        "bodyweight_lb": null,
+        "notes": "1-mile time backfilled from Apple Health: Sat Aug 1 2026 outdoor run, 1.00 mi in 12:59 (avg pace 12'53\"/mi, avg HR 129 bpm). First tracked run of the program -- used as the baseline mile since no panel date was ever logged.",
+        "results": [
+          {
+            "label": "Push-ups, max in 1 min",
+            "unit": "reps",
+            "value": ""
+          },
+          {
+            "label": "Goblet squat, max reps in 1 min (note DB weight used)",
+            "unit": "reps / lb",
+            "value": ""
+          },
+          {
+            "label": "Farmer carry, max distance in 60 sec (note load used)",
+            "unit": "distance / lb",
+            "value": ""
+          },
+          {
+            "label": "Plank hold, max time",
+            "unit": "min:sec",
+            "value": ""
+          },
+          {
+            "label": "1-mile run or hike, time",
+            "unit": "min:sec",
+            "value": "12:59"
+          },
+          {
+            "label": "Sit-and-reach",
+            "unit": "cm",
+            "value": ""
+          },
+          {
+            "label": "Ankle dorsiflexion, knee-to-wall (L / R)",
+            "unit": "cm / cm",
+            "value": ""
+          },
+          {
+            "label": "Resting heart rate, morning avg",
+            "unit": "bpm",
+            "value": ""
+          },
+          {
+            "label": "Average sleep, past 7 nights",
+            "unit": "hrs",
+            "value": ""
+          }
+        ]
+      },
+      "block": 1
+    },
+    {
+      "week": 2,
+      "type": "training",
+      "phase": "Foundation Phase",
+      "days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Mobility",
+          "plan": [
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s"
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": ""
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Strength",
+          "plan": [
+            "RUN: Easy 3 mi, Zone 2 (conversational) — keep it truly easy around strength",
+            "Strength A -- Lower / Posterior Chain",
+            "Goblet Squat 3x12",
+            "Bulgarian Split Squat 3x10/leg",
+            "Romanian Deadlift 3x12",
+            "Hip Thrust 3x15",
+            "Standing Calf Raise 3x15",
+            "Pallof Press 3x10/side"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 3
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Moderate 4 mi — relaxed tempo or rolling hills. Run before BJJ, or roll lighter tonight",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s"
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 4
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Foundation",
+          "plan": [
+            "BJJ + Foundation Core",
+            "Core circuit x2: Plank 30s, Bird Dog 10/side, Side Plank 20s/side"
+          ],
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs)",
+          "done": false,
+          "notes": ""
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "plan": [
+            "Strength B -- Upper / Pull",
+            "Pull-up or Lat Pulldown 3x8",
+            "DB Bench Press 3x12",
+            "Single-Arm DB Row 3x12/side",
+            "DB Overhead Press 3x12",
+            "Farmer Carry 3x40m / Dead Bug 3x10/side",
+            "Zone 2 cardio finisher, 20 min"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min + Power Plate 10 min",
+          "done": false,
+          "notes": ""
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Longevity",
+          "plan": [
+            "Teach + Low-Med Rolling",
+            "Longevity: Sauna 20 min",
+            "Cold plunge 2-3 min",
+            "Red light 10 min"
+          ],
+          "recovery": "Wim Hof 15 min + Sauna 20-30 min + Cold Plunge 2-4 min + Red Light 15 min + Venom wraps 15 min ea",
+          "done": false,
+          "notes": ""
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Foundation",
+          "plan": [
+            "RUN: Long 5 mi, trail, easy conversational pace",
+            "Wim Hof breathwork, 3 rounds",
+            "Weekly review (Project 50 dashboard)"
+          ],
+          "recovery": "Wim Hof 20 min (extended) + Normatec boots 20-30 min (legs) + Steam 15-20 min",
+          "done": false,
+          "notes": "",
+          "mileage": 5
+        }
+      },
+      "weekly_mileage": 12,
+      "block": 1
+    },
+    {
+      "week": 3,
+      "type": "training",
+      "phase": "Foundation Phase",
+      "days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Mobility",
+          "plan": [
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s"
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": ""
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Strength",
+          "plan": [
+            "RUN: Easy 3 mi, Zone 2 (conversational) — keep it truly easy around strength",
+            "Strength A -- Lower / Posterior Chain",
+            "Goblet Squat 3x12",
+            "Bulgarian Split Squat 3x10/leg",
+            "Romanian Deadlift 3x12",
+            "Hip Thrust 3x15",
+            "Standing Calf Raise 3x15",
+            "Pallof Press 3x10/side"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 3
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Moderate 4 mi — relaxed tempo or rolling hills. Run before BJJ, or roll lighter tonight",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s"
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 4
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Foundation",
+          "plan": [
+            "BJJ + Foundation Core",
+            "Core circuit x2: Plank 30s, Bird Dog 10/side, Side Plank 20s/side"
+          ],
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs)",
+          "done": false,
+          "notes": ""
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "plan": [
+            "Strength B -- Upper / Pull",
+            "Pull-up or Lat Pulldown 3x8",
+            "DB Bench Press 3x12",
+            "Single-Arm DB Row 3x12/side",
+            "DB Overhead Press 3x12",
+            "Farmer Carry 3x40m / Dead Bug 3x10/side",
+            "Zone 2 cardio finisher, 20 min"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min + Power Plate 10 min",
+          "done": false,
+          "notes": ""
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Longevity",
+          "plan": [
+            "Teach + Low-Med Rolling",
+            "Longevity: Sauna 20 min",
+            "Cold plunge 2-3 min",
+            "Red light 10 min"
+          ],
+          "recovery": "Wim Hof 15 min + Sauna 20-30 min + Cold Plunge 2-4 min + Red Light 15 min + Venom wraps 15 min ea",
+          "done": false,
+          "notes": ""
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Foundation",
+          "plan": [
+            "RUN: Long 6 mi, trail, easy conversational pace",
+            "Wim Hof breathwork, 3 rounds",
+            "Weekly review (Project 50 dashboard)"
+          ],
+          "recovery": "Wim Hof 20 min (extended) + Normatec boots 20-30 min (legs) + Steam 15-20 min",
+          "done": false,
+          "notes": "",
+          "mileage": 6
+        }
+      },
+      "weekly_mileage": 13,
+      "block": 1
+    },
+    {
+      "week": 4,
+      "type": "training",
+      "phase": "Foundation Phase",
+      "days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Mobility",
+          "plan": [
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s"
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": ""
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Strength",
+          "plan": [
+            "RUN: Easy 3 mi, Zone 2 (conversational) — keep it truly easy around strength",
+            "Strength A -- Lower / Posterior Chain",
+            "Goblet Squat 3x12",
+            "Bulgarian Split Squat 3x10/leg",
+            "Romanian Deadlift 3x12",
+            "Hip Thrust 3x15",
+            "Standing Calf Raise 3x15",
+            "Pallof Press 3x10/side"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 3
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Moderate 5 mi — relaxed tempo or rolling hills. Run before BJJ, or roll lighter tonight",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s"
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 5
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Foundation",
+          "plan": [
+            "BJJ + Foundation Core",
+            "Core circuit x2: Plank 30s, Bird Dog 10/side, Side Plank 20s/side"
+          ],
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs)",
+          "done": false,
+          "notes": ""
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "plan": [
+            "Strength B -- Upper / Pull",
+            "Pull-up or Lat Pulldown 3x8",
+            "DB Bench Press 3x12",
+            "Single-Arm DB Row 3x12/side",
+            "DB Overhead Press 3x12",
+            "Farmer Carry 3x40m / Dead Bug 3x10/side",
+            "Zone 2 cardio finisher, 20 min"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min + Power Plate 10 min",
+          "done": false,
+          "notes": ""
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Longevity",
+          "plan": [
+            "Teach + Low-Med Rolling",
+            "Longevity: Sauna 20 min",
+            "Cold plunge 2-3 min",
+            "Red light 10 min"
+          ],
+          "recovery": "Wim Hof 15 min + Sauna 20-30 min + Cold Plunge 2-4 min + Red Light 15 min + Venom wraps 15 min ea",
+          "done": false,
+          "notes": ""
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Foundation",
+          "plan": [
+            "RUN: Long 6 mi, trail, easy conversational pace",
+            "Wim Hof breathwork, 3 rounds",
+            "Weekly review (Project 50 dashboard)"
+          ],
+          "recovery": "Wim Hof 20 min (extended) + Normatec boots 20-30 min (legs) + Steam 15-20 min",
+          "done": false,
+          "notes": "",
+          "mileage": 6
+        }
+      },
+      "weekly_mileage": 14,
+      "block": 1
+    },
+    {
+      "week": 5,
+      "type": "training",
+      "phase": "Foundation Phase",
+      "days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Mobility",
+          "plan": [
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s"
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": true,
+          "notes": ""
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Strength",
+          "plan": [
+            "RUN: Easy 3 mi, Zone 2 (conversational) — keep it truly easy around strength",
+            "Strength A -- Lower / Posterior Chain",
+            "Goblet Squat 3x12",
+            "Bulgarian Split Squat 3x10/leg",
+            "Romanian Deadlift 3x12",
+            "Hip Thrust 3x15",
+            "Standing Calf Raise 3x15",
+            "Pallof Press 3x10/side"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min (legs)",
+          "done": true,
+          "notes": "",
+          "mileage": 3
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Moderate 4 mi — relaxed tempo or rolling hills. Run before BJJ, or roll lighter tonight",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s"
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": true,
+          "notes": "",
+          "mileage": 4
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Foundation",
+          "plan": [
+            "BJJ + Foundation Core",
+            "Core circuit x2: Plank 30s, Bird Dog 10/side, Side Plank 20s/side"
+          ],
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs)",
+          "done": true,
+          "notes": ""
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "plan": [
+            "Strength B -- Upper / Pull",
+            "Pull-up or Lat Pulldown 3x8",
+            "DB Bench Press 3x12",
+            "Single-Arm DB Row 3x12/side",
+            "DB Overhead Press 3x12",
+            "Farmer Carry 3x40m / Dead Bug 3x10/side",
+            "Zone 2 cardio finisher, 20 min"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min + Power Plate 10 min",
+          "done": true,
+          "notes": ""
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Longevity",
+          "plan": [
+            "Teach + Low-Med Rolling",
+            "Longevity: Sauna 20 min",
+            "Cold plunge 2-3 min",
+            "Red light 10 min"
+          ],
+          "recovery": "Wim Hof 15 min + Sauna 20-30 min + Cold Plunge 2-4 min + Red Light 15 min + Venom wraps 15 min ea",
+          "done": true,
+          "notes": ""
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Foundation",
+          "plan": [
+            "RUN: Long 6 mi, trail, easy conversational pace (cutback week)",
+            "Wim Hof breathwork, 3 rounds",
+            "Weekly review (Project 50 dashboard)"
+          ],
+          "recovery": "Wim Hof 20 min (extended) + Normatec boots 20-30 min (legs) + Steam 15-20 min",
+          "done": true,
+          "notes": "Did the bike 1/2 hour- too hot outside ",
+          "mileage": 6
+        }
+      },
+      "weekly_mileage": 13,
+      "block": 1
+    },
+    {
+      "week": 6,
+      "type": "training",
+      "phase": "Build Phase",
+      "days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Mobility",
+          "plan": [
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s"
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": true,
+          "notes": "No BJJ bloodwork tomorrow"
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Strength",
+          "plan": [
+            "RUN: Easy 4 mi, Zone 2 (conversational) — keep it truly easy around strength",
+            "Strength A -- Lower / Posterior Chain",
+            "Trap Bar Deadlift 4x8",
+            "Bulgarian Split Squat 4x8/leg",
+            "Single-Leg RDL 3x10/leg",
+            "Hip Thrust 4x10",
+            "Standing Calf Raise 4x12",
+            "Pallof Press 3x12/side"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min (legs)",
+          "done": true,
+          "notes": "Grey KB double \nYellow kb single",
+          "mileage": 4
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Moderate 5 mi — relaxed tempo or rolling hills. Run before BJJ, or roll lighter tonight",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s"
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 5
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Foundation",
+          "plan": [
+            "BJJ + Foundation Core",
+            "Core circuit x3: Plank 45s, Bird Dog 12/side, Side Plank 30s/side"
+          ],
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs)",
+          "done": false,
+          "notes": ""
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "plan": [
+            "Strength B -- Upper / Pull",
+            "Weighted Pull-up or Pull-up 4x6",
+            "DB Bench Press 4x8",
+            "Single-Arm DB Row 4x8/side",
+            "DB Overhead Press 4x8",
+            "Farmer Carry 4x50m / Dead Bug 3x12/side",
+            "Zone 2 cardio finisher, 30 min"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min + Power Plate 10 min",
+          "done": false,
+          "notes": ""
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Longevity",
+          "plan": [
+            "Teach + Low-Med Rolling",
+            "Longevity: Sauna 20 min",
+            "Cold plunge 2-3 min",
+            "Red light 10 min"
+          ],
+          "recovery": "Wim Hof 15 min + Sauna 20-30 min + Cold Plunge 2-4 min + Red Light 15 min + Venom wraps 15 min ea",
+          "done": false,
+          "notes": ""
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Foundation",
+          "plan": [
+            "RUN: Long 7 mi, trail, easy conversational pace",
+            "Wim Hof breathwork, 3 rounds",
+            "Weekly review (Project 50 dashboard)"
+          ],
+          "recovery": "Wim Hof 20 min (extended) + Normatec boots 20-30 min (legs) + Steam 15-20 min",
+          "done": false,
+          "notes": "",
+          "mileage": 7
+        }
+      },
+      "weekly_mileage": 16,
+      "block": 1
+    },
+    {
+      "week": 7,
+      "type": "training",
+      "phase": "Build Phase",
+      "days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Mobility",
+          "plan": [
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s"
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": true,
+          "notes": "No stretching\n"
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Strength",
+          "plan": [
+            "RUN: Easy 4 mi, Zone 2 (conversational) — keep it truly easy around strength",
+            "Strength A -- Lower / Posterior Chain",
+            "Trap Bar Deadlift 4x8",
+            "Bulgarian Split Squat 4x8/leg",
+            "Single-Leg RDL 3x10/leg",
+            "Hip Thrust 4x10",
+            "Standing Calf Raise 4x12",
+            "Pallof Press 3x12/side"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min (legs)",
+          "done": true,
+          "notes": "Ran but no lifting",
+          "mileage": 4
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Moderate 5 mi — relaxed tempo or rolling hills. Run before BJJ, or roll lighter tonight",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s"
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 5
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Foundation",
+          "plan": [
+            "BJJ + Foundation Core",
+            "Core circuit x3: Plank 45s, Bird Dog 12/side, Side Plank 30s/side"
+          ],
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs)",
+          "done": true,
+          "notes": ""
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "plan": [
+            "Strength B -- Upper / Pull",
+            "Weighted Pull-up or Pull-up 4x6",
+            "DB Bench Press 4x8",
+            "Single-Arm DB Row 4x8/side",
+            "DB Overhead Press 4x8",
+            "Farmer Carry 4x50m / Dead Bug 3x12/side",
+            "Zone 2 cardio finisher, 30 min"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min + Power Plate 10 min",
+          "done": false,
+          "notes": ""
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Longevity",
+          "plan": [
+            "Teach + Low-Med Rolling",
+            "Longevity: Sauna 20 min",
+            "Cold plunge 2-3 min",
+            "Red light 10 min"
+          ],
+          "recovery": "Wim Hof 15 min + Sauna 20-30 min + Cold Plunge 2-4 min + Red Light 15 min + Venom wraps 15 min ea",
+          "done": true,
+          "notes": ""
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Foundation",
+          "plan": [
+            "RUN: Long 8 mi, trail, easy conversational pace",
+            "Wim Hof breathwork, 3 rounds",
+            "Weekly review (Project 50 dashboard)"
+          ],
+          "recovery": "Wim Hof 20 min (extended) + Normatec boots 20-30 min (legs) + Steam 15-20 min",
+          "done": true,
+          "notes": "",
+          "mileage": 8
+        }
+      },
+      "weekly_mileage": 17,
+      "block": 1
+    },
+    {
+      "week": 8,
+      "type": "training",
+      "phase": "Build Phase",
+      "days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Mobility",
+          "plan": [
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s"
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": ""
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Strength",
+          "plan": [
+            "RUN: Easy 4 mi, Zone 2 (conversational) — keep it truly easy around strength",
+            "Strength A -- Lower / Posterior Chain",
+            "Trap Bar Deadlift 4x8",
+            "Bulgarian Split Squat 4x8/leg",
+            "Single-Leg RDL 3x10/leg",
+            "Hip Thrust 4x10",
+            "Standing Calf Raise 4x12",
+            "Pallof Press 3x12/side"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 4
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Moderate 6 mi — relaxed tempo or rolling hills. Run before BJJ, or roll lighter tonight",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s"
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 6
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Foundation",
+          "plan": [
+            "BJJ + Foundation Core",
+            "Core circuit x3: Plank 45s, Bird Dog 12/side, Side Plank 30s/side"
+          ],
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs)",
+          "done": false,
+          "notes": ""
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "plan": [
+            "Strength B -- Upper / Pull",
+            "Weighted Pull-up or Pull-up 4x6",
+            "DB Bench Press 4x8",
+            "Single-Arm DB Row 4x8/side",
+            "DB Overhead Press 4x8",
+            "Farmer Carry 4x50m / Dead Bug 3x12/side",
+            "Zone 2 cardio finisher, 30 min"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min + Power Plate 10 min",
+          "done": false,
+          "notes": ""
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Longevity",
+          "plan": [
+            "Teach + Low-Med Rolling",
+            "Longevity: Sauna 20 min",
+            "Cold plunge 2-3 min",
+            "Red light 10 min"
+          ],
+          "recovery": "Wim Hof 15 min + Sauna 20-30 min + Cold Plunge 2-4 min + Red Light 15 min + Venom wraps 15 min ea",
+          "done": false,
+          "notes": ""
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Foundation",
+          "plan": [
+            "RUN: Long 9 mi, trail, easy conversational pace",
+            "Wim Hof breathwork, 3 rounds",
+            "Weekly review (Project 50 dashboard)"
+          ],
+          "recovery": "Wim Hof 20 min (extended) + Normatec boots 20-30 min (legs) + Steam 15-20 min",
+          "done": false,
+          "notes": "",
+          "mileage": 9
+        }
+      },
+      "weekly_mileage": 19,
+      "block": 1
+    },
+    {
+      "week": 9,
+      "type": "training",
+      "phase": "Build Phase",
+      "days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Mobility",
+          "plan": [
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s"
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": ""
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Strength",
+          "plan": [
+            "RUN: Easy 4 mi, Zone 2 (conversational) — keep it truly easy around strength",
+            "Strength A -- Lower / Posterior Chain",
+            "Trap Bar Deadlift 4x8",
+            "Bulgarian Split Squat 4x8/leg",
+            "Single-Leg RDL 3x10/leg",
+            "Hip Thrust 4x10",
+            "Standing Calf Raise 4x12",
+            "Pallof Press 3x12/side"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 4
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Moderate 5 mi — relaxed tempo or rolling hills. Run before BJJ, or roll lighter tonight",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s"
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 5
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Foundation",
+          "plan": [
+            "BJJ + Foundation Core",
+            "Core circuit x3: Plank 45s, Bird Dog 12/side, Side Plank 30s/side"
+          ],
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs)",
+          "done": false,
+          "notes": ""
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "plan": [
+            "Strength B -- Upper / Pull",
+            "Weighted Pull-up or Pull-up 4x6",
+            "DB Bench Press 4x8",
+            "Single-Arm DB Row 4x8/side",
+            "DB Overhead Press 4x8",
+            "Farmer Carry 4x50m / Dead Bug 3x12/side",
+            "Zone 2 cardio finisher, 30 min"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min + Power Plate 10 min",
+          "done": false,
+          "notes": ""
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Longevity",
+          "plan": [
+            "Teach + Low-Med Rolling",
+            "Longevity: Sauna 20 min",
+            "Cold plunge 2-3 min",
+            "Red light 10 min"
+          ],
+          "recovery": "Wim Hof 15 min + Sauna 20-30 min + Cold Plunge 2-4 min + Red Light 15 min + Venom wraps 15 min ea",
+          "done": false,
+          "notes": ""
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Foundation",
+          "plan": [
+            "RUN: Long 8 mi, trail, easy conversational pace (cutback week)",
+            "Wim Hof breathwork, 3 rounds",
+            "Weekly review (Project 50 dashboard)"
+          ],
+          "recovery": "Wim Hof 20 min (extended) + Normatec boots 20-30 min (legs) + Steam 15-20 min",
+          "done": false,
+          "notes": "",
+          "mileage": 8
+        }
+      },
+      "weekly_mileage": 17,
+      "block": 1
+    },
+    {
+      "week": 10,
+      "type": "training",
+      "phase": "Peak Phase",
+      "days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Mobility",
+          "plan": [
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s"
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": ""
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Strength",
+          "plan": [
+            "RUN: Easy 4 mi, Zone 2 (conversational) — keep it truly easy around strength",
+            "Strength A -- Lower / Posterior Chain",
+            "Trap Bar Deadlift 5x5 (heavy)",
+            "Bulgarian Split Squat 4x6/leg (weighted)",
+            "Single-Leg RDL 4x8/leg",
+            "Hip Thrust 4x8 (heavy)",
+            "Weighted Carry Finisher",
+            "Pallof Press 3x15/side"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 4
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Moderate 6 mi — relaxed tempo or rolling hills. Run before BJJ, or roll lighter tonight",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s"
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 6
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Foundation",
+          "plan": [
+            "BJJ + Foundation Core",
+            "Core circuit x3: Plank 60s, Bird Dog 15/side, Side Plank 40s/side, Hollow Hold 20s"
+          ],
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs)",
+          "done": false,
+          "notes": ""
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "plan": [
+            "Strength B -- Upper / Pull",
+            "Weighted Pull-up 5x4",
+            "DB Bench Press 4x6 (heavy)",
+            "Single-Arm DB Row 4x6/side (heavy)",
+            "DB Overhead Press 4x6",
+            "Heavy Farmer Carry 4x60m / Dead Bug 3x15/side",
+            "Zone 2 cardio finisher, 35 min"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min + Power Plate 10 min",
+          "done": false,
+          "notes": ""
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Longevity",
+          "plan": [
+            "Teach + Low-Med Rolling",
+            "Longevity: Sauna 20 min",
+            "Cold plunge 2-3 min",
+            "Red light 10 min"
+          ],
+          "recovery": "Wim Hof 15 min + Sauna 20-30 min + Cold Plunge 2-4 min + Red Light 15 min + Venom wraps 15 min ea",
+          "done": false,
+          "notes": ""
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Foundation",
+          "plan": [
+            "RUN: Long 11 mi, trail, easy conversational pace",
+            "Wim Hof breathwork, 3 rounds",
+            "Weekly review (Project 50 dashboard)"
+          ],
+          "recovery": "Wim Hof 20 min (extended) + Normatec boots 20-30 min (legs) + Steam 15-20 min",
+          "done": true,
+          "notes": "45 min Normatic boots",
+          "mileage": 11
+        }
+      },
+      "weekly_mileage": 21,
+      "block": 1
+    },
+    {
+      "week": 11,
+      "type": "training",
+      "phase": "Peak Phase",
+      "days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Mobility",
+          "plan": [
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s"
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": true,
+          "notes": ""
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Strength",
+          "plan": [
+            "RUN: Easy 4 mi, Zone 2 (conversational) — keep it truly easy around strength",
+            "Strength A -- Lower / Posterior Chain",
+            "Trap Bar Deadlift 5x5 (heavy)",
+            "Bulgarian Split Squat 4x6/leg (weighted)",
+            "Single-Leg RDL 4x8/leg",
+            "Hip Thrust 4x8 (heavy)",
+            "Weighted Carry Finisher",
+            "Pallof Press 3x15/side"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min (legs)",
+          "done": true,
+          "notes": "",
+          "mileage": 4
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Moderate 6 mi — relaxed tempo or rolling hills. Run before BJJ, or roll lighter tonight",
+            "Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s"
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": true,
+          "notes": "",
+          "mileage": 6
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Foundation",
+          "plan": [
+            "BJJ + Foundation Core",
+            "Core circuit x3: Plank 60s, Bird Dog 15/side, Side Plank 40s/side, Hollow Hold 20s"
+          ],
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs)",
+          "done": false,
+          "notes": ""
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "plan": [
+            "Strength B -- Upper / Pull",
+            "Weighted Pull-up 5x4",
+            "DB Bench Press 4x6 (heavy)",
+            "Single-Arm DB Row 4x6/side (heavy)",
+            "DB Overhead Press 4x6",
+            "Heavy Farmer Carry 4x60m / Dead Bug 3x15/side",
+            "Zone 2 cardio finisher, 35 min"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min + Power Plate 10 min",
+          "done": false,
+          "notes": ""
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Longevity",
+          "plan": [
+            "Teach + Low-Med Rolling",
+            "Longevity: Sauna 20 min",
+            "Cold plunge 2-3 min",
+            "Red light 10 min"
+          ],
+          "recovery": "Wim Hof 15 min + Sauna 20-30 min + Cold Plunge 2-4 min + Red Light 15 min + Venom wraps 15 min ea",
+          "done": false,
+          "notes": ""
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Foundation",
+          "plan": [
+            "RUN: Long 8 mi, trail, easy conversational pace",
+            "Wim Hof breathwork, 3 rounds",
+            "Weekly review (Project 50 dashboard)"
+          ],
+          "recovery": "Wim Hof 20 min (extended) + Normatec boots 20-30 min (legs) + Steam 15-20 min",
+          "done": true,
+          "notes": "",
+          "mileage": 8
+        }
+      },
+      "weekly_mileage": 18,
+      "block": 1
+    },
+    {
+      "week": 12,
+      "type": "deload_retest",
+      "phase": "Deload + Retest",
+      "label": "Week 12 -- Deload + Retest",
+      "week_start": "2026-09-14",
+      "deload_days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Mobility",
+          "done": false,
+          "notes": "",
+          "plan": [
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "RETEST 1 of 3 -- MOBILITY. Do these warm, straight after the flow: Sit-and-reach (cm), Ankle dorsiflexion knee-to-wall L and R (cm).",
+            "Log both in the Week 12 panel. Week 1 is the number you are beating.",
+            "BJJ: technique and drilling only all week. Deload means the mat gets lighter too."
+          ],
+          "mileage": 0,
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min"
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Strength",
+          "done": true,
+          "notes": "",
+          "plan": [
+            "RETEST 2 of 3 -- STRENGTH. Do these FIRST, fully fresh, before the run: Push-ups max in 1 min, Goblet squat max reps in 1 min (note DB weight), Farmer carry max distance in 60s (note load), Plank hold max time.",
+            "Use the same loads you used in week 1 or the comparison means nothing. If you cannot remember, note what you used this time and that becomes the new baseline.",
+            "RUN: Easy 3 mi -- Zone 2, HR under 140. Shakeout after the tests, not a session in itself",
+            "No Strength A this week. The tests are the strength work."
+          ],
+          "mileage": 3,
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min (legs)"
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Mobility",
+          "done": true,
+          "notes": "",
+          "plan": [
+            "RUN: Easy 4 mi -- Zone 2, HR under 140. Flat and relaxed; no quality this week",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: run first, drill only. There is no tempo run this week -- that is the point of a deload."
+          ],
+          "mileage": 4,
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min"
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Foundation",
+          "done": false,
+          "notes": "",
+          "plan": [
+            "BJJ + Foundation Core",
+            "Core circuit x2 (not x3 -- deload): Plank 60s, Bird Dog 15/side, Side Plank 40s/side, Hollow Hold 20s"
+          ],
+          "mileage": 0,
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs)"
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "done": true,
+          "notes": "",
+          "plan": [
+            "Strength B -- Upper / Pull (DELOAD: 2 sets not 3, same weights)",
+            "Pull-up 2x6",
+            "DB Bench Press 2x8",
+            "Single-Arm DB Row 2x10/side",
+            "DB Overhead Press 2x8",
+            "Skip the carries and the cardio finisher this week."
+          ],
+          "mileage": 0,
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min + Power Plate 10 min"
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Longevity",
+          "done": false,
+          "notes": "",
+          "plan": [
+            "Teach + Low-Med Rolling",
+            "Longevity: Sauna 20 min",
+            "Cold plunge 2-3 min",
+            "Red light 10 min"
+          ],
+          "mileage": 0,
+          "recovery": "Wim Hof 15 min + Sauna 20-30 min + Cold Plunge 2-4 min + Red Light 15 min + Venom wraps 15 min ea"
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Foundation",
+          "done": true,
+          "notes": "",
+          "plan": [
+            "RETEST 3 of 3 -- THE MILE. Warm up 1.5 mi easy, then 1 mile as hard as you can hold, then 2.5 mi easy to cool down. 5 mi total.",
+            "Run it on flat ground you can repeat -- track, bike path, anything measured. Same course every retest or the number drifts.",
+            "Pull the last two numbers off Apple Health and log them: Resting heart rate (morning average) and Average sleep across the past 7 nights.",
+            "Fill in the rest of the Week 12 panel and compare every line to week 1. This is the whole point of the week.",
+            "Block 2 starts tomorrow. Twelve weeks to Peacock Gap, and Monday becomes a running day."
+          ],
+          "mileage": 5,
+          "recovery": "Wim Hof 20 min (extended) + Normatec boots 20-30 min (legs) + Steam 15-20 min"
+        }
+      },
+      "panel": {
+        "date": "2026-09-20",
+        "bodyweight_lb": null,
+        "notes": "1-mile retest from Sun Sep 20 run (5.01 mi total: 1.5 mi warm-up, 1 mi hard, 2.53 mi cooldown). Hard mile: 9:26 (9'25\"/mi pace), up from the 12:59 Week 1 baseline.",
+        "results": [
+          {
+            "label": "Push-ups, max in 1 min",
+            "unit": "reps",
+            "value": ""
+          },
+          {
+            "label": "Goblet squat, max reps in 1 min (note DB weight used)",
+            "unit": "reps / lb",
+            "value": ""
+          },
+          {
+            "label": "Farmer carry, max distance in 60 sec (note load used)",
+            "unit": "distance / lb",
+            "value": ""
+          },
+          {
+            "label": "Plank hold, max time",
+            "unit": "min:sec",
+            "value": ""
+          },
+          {
+            "label": "1-mile run or hike, time",
+            "unit": "min:sec",
+            "value": "9:26"
+          },
+          {
+            "label": "Sit-and-reach",
+            "unit": "cm",
+            "value": ""
+          },
+          {
+            "label": "Ankle dorsiflexion, knee-to-wall (L / R)",
+            "unit": "cm / cm",
+            "value": ""
+          },
+          {
+            "label": "Resting heart rate, morning avg",
+            "unit": "bpm",
+            "value": "56"
+          },
+          {
+            "label": "Average sleep, past 7 nights",
+            "unit": "hrs",
+            "value": "5.92"
+          }
+        ]
+      },
+      "block": 1,
+      "weekly_mileage": 12,
+      "weekly_vert_ft": 800,
+      "carbs_per_hr_target": 40,
+      "mileage_note": "Week 12 (Sep 14): 12 mi, ~800 ft. "
+    },
+    {
+      "week": 13,
+      "block": 2,
+      "type": "training",
+      "phase": "Build + Back-to-Back",
+      "week_start": "2026-09-21",
+      "days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Easy 3 mi -- ON TIRED LEGS from yesterday's long run. Deliberately slow; this is the back-to-back stimulus",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: technique and drilling only today -- no hard rolling. Run first if you can; the tired legs from yesterday are the point of the Monday run."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": true,
+          "notes": "",
+          "mileage": 3
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Strength",
+          "plan": [
+            "RUN: Easy 4 mi -- Zone 2, HR under 140. Truly easy around strength",
+            "Strength A -- Lower / Posterior Chain (MAINTENANCE volume)",
+            "Trap Bar Deadlift 3x5 @ ~80% of Block 1 top set",
+            "Bulgarian Split Squat 3x8/leg",
+            "Single-Leg RDL 2x10/leg",
+            "Eccentric Calf Raise 3x12 (4s lower) -- downhill armor",
+            "Pallof Press 3x12/side"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min (legs)",
+          "done": true,
+          "notes": "",
+          "mileage": 4
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Quality 4.5 mi -- Hills 5 x 2 min @ hard-but-repeatable, jog down",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: run first -- Wednesday's run is the week's quality session and it stays the priority. Technique and drilling on the mat tonight, roll light."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": true,
+          "notes": "",
+          "mileage": 4.5
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Foundation",
+          "plan": [
+            "BJJ + Foundation Core",
+            "Core circuit x3: Plank 60s, Bird Dog 15/side, Side Plank 40s/side, Hollow Hold 20s"
+          ],
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "plan": [
+            "Strength B -- Upper / Pull (MAINTENANCE volume)",
+            "Pull-up 3x6",
+            "DB Bench Press 3x8",
+            "Single-Arm DB Row 3x10/side",
+            "DB Overhead Press 3x8",
+            "Farmer Carry 3x50m / Dead Bug 3x12/side",
+            "Zone 2 cardio finisher, 20 min (bike/row -- keep it off the legs)"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min + Power Plate 10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Longevity",
+          "plan": [
+            "Teach + Low-Med Rolling",
+            "Longevity: Sauna 20 min",
+            "Cold plunge 2-3 min",
+            "Red light 10 min"
+          ],
+          "recovery": "Wim Hof 15 min + Sauna 20-30 min + Cold Plunge 2-4 min + Red Light 15 min + Venom wraps 15 min ea",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Foundation",
+          "plan": [
+            "RUN: Long 9 mi, trail, easy conversational pace",
+            "Long run + first real back-to-back: Monday's easy 3 is run ON TIRED LEGS from this.",
+            "FUEL: 45 g/hr. Rehearse race breakfast 2.5-3 hr before the long run for the first time."
+          ],
+          "recovery": "Wim Hof 20 min (extended) + Normatec boots 20-30 min (legs) + Steam 15-20 min",
+          "done": true,
+          "notes": "",
+          "mileage": 9
+        }
+      },
+      "weekly_mileage": 20.5,
+      "weekly_vert_ft": 1600,
+      "carbs_per_hr_target": 30,
+      "mileage_note": "Week 13 (Sep 21): 20.5 mi, ~1,600 ft. Block 2 opens. Monday is new - an easy run on tired legs from Sunday."
+    },
+    {
+      "week": 14,
+      "block": 2,
+      "type": "training",
+      "phase": "Build + Back-to-Back",
+      "week_start": "2026-09-28",
+      "days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Easy 3 mi -- ON TIRED LEGS from yesterday's long run. Deliberately slow; this is the back-to-back stimulus",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: technique and drilling only today -- no hard rolling. Run first if you can; the tired legs from yesterday are the point of the Monday run."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 3
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Strength",
+          "plan": [
+            "RUN: Easy 4.5 mi -- Zone 2, HR under 140. Truly easy around strength",
+            "Strength A -- Lower / Posterior Chain (MAINTENANCE volume)",
+            "Trap Bar Deadlift 3x5 @ ~80% of Block 1 top set",
+            "Bulgarian Split Squat 3x8/leg",
+            "Single-Leg RDL 2x10/leg",
+            "Eccentric Calf Raise 3x12 (4s lower) -- downhill armor",
+            "Pallof Press 3x12/side"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 4.5
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Quality 5 mi -- Hills 6 x 2 min @ hard-but-repeatable, jog down",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: run first -- Wednesday's run is the week's quality session and it stays the priority. Technique and drilling on the mat tonight, roll light."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 5
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Foundation",
+          "plan": [
+            "BJJ + Foundation Core",
+            "Core circuit x3: Plank 60s, Bird Dog 15/side, Side Plank 40s/side, Hollow Hold 20s"
+          ],
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "plan": [
+            "Strength B -- Upper / Pull (MAINTENANCE volume)",
+            "Pull-up 3x6",
+            "DB Bench Press 3x8",
+            "Single-Arm DB Row 3x10/side",
+            "DB Overhead Press 3x8",
+            "Farmer Carry 3x50m / Dead Bug 3x12/side",
+            "Zone 2 cardio finisher, 20 min (bike/row -- keep it off the legs)"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min + Power Plate 10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Longevity",
+          "plan": [
+            "Teach + Low-Med Rolling",
+            "Longevity: Sauna 20 min",
+            "Cold plunge 2-3 min",
+            "Red light 10 min"
+          ],
+          "recovery": "Wim Hof 15 min + Sauna 20-30 min + Cold Plunge 2-4 min + Red Light 15 min + Venom wraps 15 min ea",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Foundation",
+          "plan": [
+            "RUN: Long 10 mi, trail, easy conversational pace",
+            "Long run. Add 3-4 controlled DOWNHILL efforts -- quads take the damage in a trail race, train them.",
+            "FUEL: Step to 60 g/hr. Split across two carb sources if a single one sits heavy."
+          ],
+          "recovery": "Wim Hof 20 min (extended) + Normatec boots 20-30 min (legs) + Steam 15-20 min",
+          "done": false,
+          "notes": "",
+          "mileage": 10
+        }
+      },
+      "weekly_mileage": 22.5,
+      "weekly_vert_ft": 2000,
+      "carbs_per_hr_target": 40,
+      "mileage_note": "Week 14 (Sep 28): 22.5 mi, ~2,000 ft. Long run climbs a mile. Carb target steps to 40 g/hr."
+    },
+    {
+      "week": 15,
+      "block": 2,
+      "type": "training",
+      "phase": "Build + Back-to-Back",
+      "week_start": "2026-10-05",
+      "days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Easy 3.5 mi -- ON TIRED LEGS from yesterday's long run. Deliberately slow; this is the back-to-back stimulus",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: technique and drilling only today -- no hard rolling. Run first if you can; the tired legs from yesterday are the point of the Monday run."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 3.5
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Strength",
+          "plan": [
+            "RUN: Easy 5 mi -- Zone 2, HR under 140. Truly easy around strength",
+            "Strength A -- Lower / Posterior Chain (MAINTENANCE volume)",
+            "Trap Bar Deadlift 3x5 @ ~80% of Block 1 top set",
+            "Bulgarian Split Squat 3x8/leg",
+            "Single-Leg RDL 2x10/leg",
+            "Eccentric Calf Raise 3x12 (4s lower) -- downhill armor",
+            "Pallof Press 3x12/side"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 5
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Quality 5 mi -- Tempo 25 min on rolling trail at threshold effort",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: run first -- Wednesday's run is the week's quality session and it stays the priority. Technique and drilling on the mat tonight, roll light."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 5
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Foundation",
+          "plan": [
+            "BJJ + Foundation Core",
+            "Core circuit x3: Plank 60s, Bird Dog 15/side, Side Plank 40s/side, Hollow Hold 20s"
+          ],
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "plan": [
+            "Strength B -- Upper / Pull (MAINTENANCE volume)",
+            "Pull-up 3x6",
+            "DB Bench Press 3x8",
+            "Single-Arm DB Row 3x10/side",
+            "DB Overhead Press 3x8",
+            "Farmer Carry 3x50m / Dead Bug 3x12/side",
+            "Zone 2 cardio finisher, 20 min (bike/row -- keep it off the legs)"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min + Power Plate 10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Longevity",
+          "plan": [
+            "Teach + Low-Med Rolling",
+            "Longevity: Sauna 20 min",
+            "Cold plunge 2-3 min",
+            "Red light 10 min"
+          ],
+          "recovery": "Wim Hof 15 min + Sauna 20-30 min + Cold Plunge 2-4 min + Red Light 15 min + Venom wraps 15 min ea",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Foundation",
+          "plan": [
+            "RUN: Long 11 mi, trail, easy conversational pace",
+            "Long run with sustained climbing. Practice power-hiking anything over ~15% grade.",
+            "FUEL: 60 g/hr. Test two different product types this run and log which one your gut prefers."
+          ],
+          "recovery": "Wim Hof 20 min (extended) + Normatec boots 20-30 min (legs) + Steam 15-20 min",
+          "done": false,
+          "notes": "",
+          "mileage": 11
+        }
+      },
+      "weekly_mileage": 24.5,
+      "weekly_vert_ft": 2400,
+      "carbs_per_hr_target": 45,
+      "mileage_note": "Week 15 (Oct 5): 24.5 mi, ~2,400 ft. Third build week. Long run 11 mi."
+    },
+    {
+      "week": 16,
+      "block": 2,
+      "type": "training",
+      "phase": "Cutback",
+      "week_start": "2026-10-12",
+      "days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Easy 3 mi -- ON TIRED LEGS from yesterday's long run. Deliberately slow; this is the back-to-back stimulus",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: technique and drilling only today -- no hard rolling. Run first if you can; the tired legs from yesterday are the point of the Monday run."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 3
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Strength",
+          "plan": [
+            "RUN: Easy 4 mi -- Zone 2, HR under 140. Truly easy around strength",
+            "Strength A -- Lower / Posterior Chain (MAINTENANCE volume)",
+            "Trap Bar Deadlift 3x5 @ ~80% of Block 1 top set",
+            "Bulgarian Split Squat 3x8/leg",
+            "Single-Leg RDL 2x10/leg",
+            "Eccentric Calf Raise 3x12 (4s lower) -- downhill armor",
+            "Pallof Press 3x12/side"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 4
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Quality 4 mi -- 5 x 60s strides on flat, otherwise easy",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: run first -- Wednesday's run is the week's quality session and it stays the priority. Technique and drilling on the mat tonight, roll light."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 4
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Foundation",
+          "plan": [
+            "BJJ + Foundation Core",
+            "Core circuit x3: Plank 60s, Bird Dog 15/side, Side Plank 40s/side, Hollow Hold 20s"
+          ],
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "plan": [
+            "Strength B -- Upper / Pull (MAINTENANCE volume)",
+            "Pull-up 3x6",
+            "DB Bench Press 3x8",
+            "Single-Arm DB Row 3x10/side",
+            "DB Overhead Press 3x8",
+            "Farmer Carry 3x50m / Dead Bug 3x12/side",
+            "Zone 2 cardio finisher, 20 min (bike/row -- keep it off the legs)"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min + Power Plate 10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Longevity",
+          "plan": [
+            "Teach + Low-Med Rolling",
+            "Longevity: Sauna 20 min",
+            "Cold plunge 2-3 min",
+            "Red light 10 min"
+          ],
+          "recovery": "Wim Hof 15 min + Sauna 20-30 min + Cold Plunge 2-4 min + Red Light 15 min + Venom wraps 15 min ea",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Foundation",
+          "plan": [
+            "RUN: Long 8 mi, trail, easy conversational pace",
+            "Easy cutback long run before the peak two weeks.",
+            "FUEL: Back to 45 g/hr on the easy week. Absorption practice, not a test."
+          ],
+          "recovery": "Wim Hof 20 min (extended) + Normatec boots 20-30 min (legs) + Steam 15-20 min",
+          "done": false,
+          "notes": "",
+          "mileage": 8
+        }
+      },
+      "weekly_mileage": 19,
+      "weekly_vert_ft": 1200,
+      "carbs_per_hr_target": 45,
+      "mileage_note": "Week 16 (Oct 12): 19 mi, ~1,200 ft. Cutback. Volume drops ~25% so the next block lands on fresh legs."
+    },
+    {
+      "week": 17,
+      "block": 2,
+      "type": "training",
+      "phase": "Build + Back-to-Back",
+      "week_start": "2026-10-19",
+      "days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Easy 4 mi -- ON TIRED LEGS from yesterday's long run. Deliberately slow; this is the back-to-back stimulus",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: technique and drilling only today -- no hard rolling. Run first if you can; the tired legs from yesterday are the point of the Monday run."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 4
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Strength",
+          "plan": [
+            "RUN: Easy 4.5 mi -- Zone 2, HR under 140. Truly easy around strength",
+            "Strength A -- Lower / Posterior Chain (MAINTENANCE volume)",
+            "Trap Bar Deadlift 3x5 @ ~80% of Block 1 top set",
+            "Bulgarian Split Squat 3x8/leg",
+            "Single-Leg RDL 2x10/leg",
+            "Eccentric Calf Raise 3x12 (4s lower) -- downhill armor",
+            "Pallof Press 3x12/side"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 4.5
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Quality 6 mi -- Hills 4 x 3 min at goal race effort",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: run first -- Wednesday's run is the week's quality session and it stays the priority. Technique and drilling on the mat tonight, roll light."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 6
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Foundation",
+          "plan": [
+            "BJJ + Foundation Core",
+            "Core circuit x3: Plank 60s, Bird Dog 15/side, Side Plank 40s/side, Hollow Hold 20s"
+          ],
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "plan": [
+            "Strength B -- Upper / Pull (MAINTENANCE volume)",
+            "Pull-up 3x6",
+            "DB Bench Press 3x8",
+            "Single-Arm DB Row 3x10/side",
+            "DB Overhead Press 3x8",
+            "Farmer Carry 3x50m / Dead Bug 3x12/side",
+            "Zone 2 cardio finisher, 20 min (bike/row -- keep it off the legs)"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min + Power Plate 10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Longevity",
+          "plan": [
+            "Teach + Low-Med Rolling",
+            "Longevity: Sauna 20 min",
+            "Cold plunge 2-3 min",
+            "Red light 10 min"
+          ],
+          "recovery": "Wim Hof 15 min + Sauna 20-30 min + Cold Plunge 2-4 min + Red Light 15 min + Venom wraps 15 min ea",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Foundation",
+          "plan": [
+            "RUN: Long 12 mi, trail, easy conversational pace",
+            "PEAK LONG RUN -- full dress rehearsal: race shoes, race vest, race breakfast, race fuel.",
+            "FUEL: 60-75 g/hr, full dress rehearsal. Whatever works here is your race plan. Nothing new after this."
+          ],
+          "recovery": "Wim Hof 20 min (extended) + Normatec boots 20-30 min (legs) + Steam 15-20 min",
+          "done": false,
+          "notes": "",
+          "mileage": 12
+        }
+      },
+      "weekly_mileage": 26.5,
+      "weekly_vert_ft": 2800,
+      "carbs_per_hr_target": 50,
+      "mileage_note": "Week 17 (Oct 19): 26.5 mi, ~2,800 ft. Build resumes. Longest run yet at 12 mi."
+    },
+    {
+      "week": 18,
+      "block": 2,
+      "type": "training",
+      "phase": "Build + Back-to-Back",
+      "week_start": "2026-10-26",
+      "days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Easy 4 mi -- ON TIRED LEGS from yesterday's long run. Deliberately slow; this is the back-to-back stimulus",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: technique and drilling only today -- no hard rolling. Run first if you can; the tired legs from yesterday are the point of the Monday run."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 4
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Strength",
+          "plan": [
+            "RUN: Easy 5 mi -- Zone 2, HR under 140. Truly easy around strength",
+            "Strength A -- Lower / Posterior Chain (MAINTENANCE volume)",
+            "Trap Bar Deadlift 3x5 @ ~80% of Block 1 top set",
+            "Bulgarian Split Squat 3x8/leg",
+            "Single-Leg RDL 2x10/leg",
+            "Eccentric Calf Raise 3x12 (4s lower) -- downhill armor",
+            "Pallof Press 3x12/side"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 5
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Quality 7 mi -- Tempo 30 min on rolling trail at threshold effort",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: run first -- Wednesday's run is the week's quality session and it stays the priority. Technique and drilling on the mat tonight, roll light."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 7
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Foundation",
+          "plan": [
+            "BJJ + Foundation Core",
+            "Core circuit x3: Plank 60s, Bird Dog 15/side, Side Plank 40s/side, Hollow Hold 20s"
+          ],
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "plan": [
+            "Strength B -- Upper / Pull (MAINTENANCE volume)",
+            "Pull-up 3x6",
+            "DB Bench Press 3x8",
+            "Single-Arm DB Row 3x10/side",
+            "DB Overhead Press 3x8",
+            "Farmer Carry 3x50m / Dead Bug 3x12/side",
+            "Zone 2 cardio finisher, 20 min (bike/row -- keep it off the legs)"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min + Power Plate 10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Longevity",
+          "plan": [
+            "Teach + Low-Med Rolling",
+            "Longevity: Sauna 20 min",
+            "Cold plunge 2-3 min",
+            "Red light 10 min"
+          ],
+          "recovery": "Wim Hof 15 min + Sauna 20-30 min + Cold Plunge 2-4 min + Red Light 15 min + Venom wraps 15 min ea",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Foundation",
+          "plan": [
+            "RUN: Long 10 mi, trail, easy conversational pace",
+            "PEAK LONG RUN -- full dress rehearsal: race shoes, race vest, race breakfast, race fuel.",
+            "FUEL: 60-75 g/hr, full dress rehearsal. Whatever works here is your race plan. Nothing new after this."
+          ],
+          "recovery": "Wim Hof 20 min (extended) + Normatec boots 20-30 min (legs) + Steam 15-20 min",
+          "done": false,
+          "notes": "",
+          "mileage": 10
+        }
+      },
+      "weekly_mileage": 26,
+      "weekly_vert_ft": 3200,
+      "carbs_per_hr_target": 55,
+      "mileage_note": "Week 18 (Oct 26): 26 mi, ~3,200 ft. Steady week. Hold the vert, hold the fuelling."
+    },
+    {
+      "week": 19,
+      "block": 2,
+      "type": "training",
+      "phase": "Build + Back-to-Back",
+      "week_start": "2026-11-02",
+      "days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Easy 4.5 mi -- ON TIRED LEGS from yesterday's long run. Deliberately slow; this is the back-to-back stimulus",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: technique and drilling only today -- no hard rolling. Run first if you can; the tired legs from yesterday are the point of the Monday run."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 4.5
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Strength",
+          "plan": [
+            "RUN: Easy 4.5 mi -- Zone 2, HR under 140. Truly easy around strength",
+            "Strength A -- Lower / Posterior Chain (MAINTENANCE volume)",
+            "Trap Bar Deadlift 3x5 @ ~80% of Block 1 top set",
+            "Bulgarian Split Squat 3x8/leg",
+            "Single-Leg RDL 2x10/leg",
+            "Eccentric Calf Raise 3x12 (4s lower) -- downhill armor",
+            "Pallof Press 3x12/side"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 4.5
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Quality 7 mi -- Hills 5 x 3 min at goal race effort",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: run first -- Wednesday's run is the week's quality session and it stays the priority. Technique and drilling on the mat tonight, roll light."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 7
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Foundation",
+          "plan": [
+            "BJJ + Foundation Core",
+            "Core circuit x3: Plank 60s, Bird Dog 15/side, Side Plank 40s/side, Hollow Hold 20s"
+          ],
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "plan": [
+            "Strength B -- Upper / Pull (MAINTENANCE volume)",
+            "Pull-up 3x6",
+            "DB Bench Press 3x8",
+            "Single-Arm DB Row 3x10/side",
+            "DB Overhead Press 3x8",
+            "Farmer Carry 3x50m / Dead Bug 3x12/side",
+            "Zone 2 cardio finisher, 20 min (bike/row -- keep it off the legs)"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min + Power Plate 10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Longevity",
+          "plan": [
+            "Teach + Low-Med Rolling",
+            "Longevity: Sauna 20 min",
+            "Cold plunge 2-3 min",
+            "Red light 10 min"
+          ],
+          "recovery": "Wim Hof 15 min + Sauna 20-30 min + Cold Plunge 2-4 min + Red Light 15 min + Venom wraps 15 min ea",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Foundation",
+          "plan": [
+            "RUN: Long 13 mi, trail, easy conversational pace (PEAK — last big week)",
+            "PEAK LONG RUN -- full dress rehearsal: race shoes, race vest, race breakfast, race fuel.",
+            "FUEL: 60-75 g/hr, full dress rehearsal. Whatever works here is your race plan. Nothing new after this."
+          ],
+          "recovery": "Wim Hof 20 min (extended) + Normatec boots 20-30 min (legs) + Steam 15-20 min",
+          "done": false,
+          "notes": "",
+          "mileage": 13
+        }
+      },
+      "weekly_mileage": 29,
+      "weekly_vert_ft": 3600,
+      "carbs_per_hr_target": 60,
+      "mileage_note": "Week 19 (Nov 2): 29 mi, ~3,600 ft. PEAK. The 13 mi long run is the full dress rehearsal - race kit, race breakfast, race fuelling."
+    },
+    {
+      "week": 20,
+      "block": 2,
+      "type": "training",
+      "phase": "Cutback",
+      "week_start": "2026-11-09",
+      "days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Easy 3.5 mi -- ON TIRED LEGS from yesterday's long run. Deliberately slow; this is the back-to-back stimulus",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: technique and drilling only today -- no hard rolling. Run first if you can; the tired legs from yesterday are the point of the Monday run."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 3.5
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Strength",
+          "plan": [
+            "RUN: Easy 4.5 mi -- Zone 2, HR under 140. Truly easy around strength",
+            "Strength A -- Lower / Posterior Chain (MAINTENANCE volume)",
+            "Trap Bar Deadlift 3x5 @ ~80% of Block 1 top set",
+            "Bulgarian Split Squat 3x8/leg",
+            "Single-Leg RDL 2x10/leg",
+            "Eccentric Calf Raise 3x12 (4s lower) -- downhill armor",
+            "Pallof Press 3x12/side"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 4.5
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Quality 6 mi -- 5 x 60s strides on flat, otherwise easy",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: run first -- Wednesday's run is the week's quality session and it stays the priority. Technique and drilling on the mat tonight, roll light."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 6
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Foundation",
+          "plan": [
+            "BJJ + Foundation Core",
+            "Core circuit x3: Plank 60s, Bird Dog 15/side, Side Plank 40s/side, Hollow Hold 20s"
+          ],
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "plan": [
+            "Strength B -- Upper / Pull (MAINTENANCE volume)",
+            "Pull-up 3x6",
+            "DB Bench Press 3x8",
+            "Single-Arm DB Row 3x10/side",
+            "DB Overhead Press 3x8",
+            "Farmer Carry 3x50m / Dead Bug 3x12/side",
+            "Zone 2 cardio finisher, 20 min (bike/row -- keep it off the legs)"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min + Power Plate 10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Longevity",
+          "plan": [
+            "Teach + Low-Med Rolling",
+            "Longevity: Sauna 20 min",
+            "Cold plunge 2-3 min",
+            "Red light 10 min"
+          ],
+          "recovery": "Wim Hof 15 min + Sauna 20-30 min + Cold Plunge 2-4 min + Red Light 15 min + Venom wraps 15 min ea",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Foundation",
+          "plan": [
+            "RUN: Long 9 mi, trail, easy conversational pace (taper)",
+            "Easy cutback long run before the peak two weeks.",
+            "FUEL: Back to 45 g/hr on the easy week. Absorption practice, not a test."
+          ],
+          "recovery": "Wim Hof 20 min (extended) + Normatec boots 20-30 min (legs) + Steam 15-20 min",
+          "done": false,
+          "notes": "",
+          "mileage": 9
+        }
+      },
+      "weekly_mileage": 23,
+      "weekly_vert_ft": 1800,
+      "carbs_per_hr_target": 45,
+      "mileage_note": "Week 20 (Nov 9): 23 mi, ~1,800 ft. Cutback into the taper. Nothing to prove here."
+    },
+    {
+      "week": 21,
+      "block": 2,
+      "type": "training",
+      "phase": "Peak",
+      "week_start": "2026-11-16",
+      "days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Easy 5 mi -- ON TIRED LEGS from yesterday's long run. Deliberately slow; this is the back-to-back stimulus",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: technique and drilling only today -- no hard rolling. Run first if you can; the tired legs from yesterday are the point of the Monday run."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 5
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Strength",
+          "plan": [
+            "RUN: Easy 6 mi -- Zone 2, HR under 140. Truly easy around strength",
+            "Strength A -- Lower / Posterior Chain (MAINTENANCE volume)",
+            "Trap Bar Deadlift 3x5 @ ~80% of Block 1 top set",
+            "Bulgarian Split Squat 3x8/leg",
+            "Single-Leg RDL 2x10/leg",
+            "Eccentric Calf Raise 3x12 (4s lower) -- downhill armor",
+            "Pallof Press 3x12/side"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 6
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Quality 7 mi -- Race-pace 3 x 10 min on terrain like the course",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: run first -- Wednesday's run is the week's quality session and it stays the priority. Technique and drilling on the mat tonight, roll light."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 7
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Foundation",
+          "plan": [
+            "BJJ + Foundation Core",
+            "Core circuit x3: Plank 60s, Bird Dog 15/side, Side Plank 40s/side, Hollow Hold 20s"
+          ],
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "plan": [
+            "Strength B -- Upper / Pull (MAINTENANCE volume)",
+            "Pull-up 3x6",
+            "DB Bench Press 3x8",
+            "Single-Arm DB Row 3x10/side",
+            "DB Overhead Press 3x8",
+            "Farmer Carry 3x50m / Dead Bug 3x12/side",
+            "Zone 2 cardio finisher, 20 min (bike/row -- keep it off the legs)"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min + Power Plate 10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Longevity",
+          "plan": [
+            "Teach + Low-Med Rolling",
+            "Longevity: Sauna 20 min",
+            "Cold plunge 2-3 min",
+            "Red light 10 min"
+          ],
+          "recovery": "Wim Hof 15 min + Sauna 20-30 min + Cold Plunge 2-4 min + Red Light 15 min + Venom wraps 15 min ea",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Foundation",
+          "plan": [
+            "RUN: Long 7 mi, trail, easy conversational pace (taper)",
+            "PEAK LONG RUN -- full dress rehearsal: race shoes, race vest, race breakfast, race fuel.",
+            "FUEL: 65 g/hr, full dress rehearsal. Whatever works here is your race plan. Nothing new after this."
+          ],
+          "recovery": "Wim Hof 20 min (extended) + Normatec boots 20-30 min (legs) + Steam 15-20 min",
+          "done": false,
+          "notes": "",
+          "mileage": 7
+        }
+      },
+      "weekly_mileage": 25,
+      "weekly_vert_ft": 2400,
+      "carbs_per_hr_target": 65,
+      "mileage_note": "Week 21 (Nov 16): 25 mi, ~2,400 ft. Taper. Race-like terrain at a light dose; sharpen, don't build."
+    },
+    {
+      "week": 22,
+      "block": 2,
+      "type": "training",
+      "phase": "Taper",
+      "week_start": "2026-11-23",
+      "days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Easy 4 mi -- ON TIRED LEGS from yesterday's long run. Deliberately slow; this is the back-to-back stimulus",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: technique and drilling only today -- no hard rolling. Run first if you can; the tired legs from yesterday are the point of the Monday run."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 4
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Strength",
+          "plan": [
+            "RUN: Easy 5 mi -- Zone 2, HR under 140. Truly easy around strength",
+            "Strength A -- Lower (TAPER: movement quality only, no load PRs)",
+            "Trap Bar Deadlift 2x5 @ light-moderate",
+            "Bulgarian Split Squat 2x8/leg (bodyweight or light)",
+            "Eccentric Calf Raise 2x12 (4s lower)",
+            "Pallof Press 2x12/side"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 5
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Quality 6 mi -- Race-pace 3 x 8 min on terrain like the course",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: run first -- Wednesday's run is the week's quality session and it stays the priority. Technique and drilling on the mat tonight, roll light."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 6
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Foundation",
+          "plan": [
+            "BJJ + Foundation Core",
+            "Core circuit x3: Plank 60s, Bird Dog 15/side, Side Plank 40s/side, Hollow Hold 20s"
+          ],
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "plan": [
+            "Strength B -- Upper (TAPER: light, keep the groove)",
+            "Pull-up 2x5",
+            "DB Bench Press 2x8 (light)",
+            "Single-Arm DB Row 2x10/side",
+            "Dead Bug 2x12/side",
+            "Zone 2 cardio finisher, 20 min (bike/row -- keep it off the legs)"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min + Power Plate 10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Longevity",
+          "plan": [
+            "Teach + Low-Med Rolling",
+            "Longevity: Sauna 20 min",
+            "Cold plunge 2-3 min",
+            "Red light 10 min"
+          ],
+          "recovery": "Wim Hof 15 min + Sauna 20-30 min + Cold Plunge 2-4 min + Red Light 15 min + Venom wraps 15 min ea",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Foundation",
+          "plan": [
+            "RUN: Long 5 mi, trail, easy conversational pace (race-week shakeout)",
+            "Shorter long run at race effort for the middle third. Legs should start feeling springy.",
+            "FUEL: 60 g/hr at race pace -- confirms the plan works at intensity, not just at easy pace."
+          ],
+          "recovery": "Wim Hof 20 min (extended) + Normatec boots 20-30 min (legs) + Steam 15-20 min",
+          "done": false,
+          "notes": "",
+          "mileage": 5
+        }
+      },
+      "weekly_mileage": 20,
+      "weekly_vert_ft": 1400,
+      "carbs_per_hr_target": 60,
+      "mileage_note": "Week 22 (Nov 23): 20 mi, ~1,400 ft. Taper continues. Familiar ground only - nothing new this close in."
+    },
+    {
+      "week": 23,
+      "block": 2,
+      "type": "training",
+      "phase": "Race Week",
+      "week_start": "2026-11-30",
+      "days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Mobility",
+          "plan": [
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s"
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Strength",
+          "plan": [
+            "RUN: Easy 4 mi -- Zone 2, HR under 140. Truly easy around strength",
+            "Strength A -- Lower (TAPER: movement quality only, no load PRs)",
+            "Trap Bar Deadlift 2x5 @ light-moderate",
+            "Bulgarian Split Squat 2x8/leg (bodyweight or light)",
+            "Eccentric Calf Raise 2x12 (4s lower)",
+            "Pallof Press 2x12/side"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 4
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Quality 3 mi -- 4 x 90s at race effort, then done. Stay well within yourself.",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: race is Saturday. Technique and drilling only, no rolling -- and skip the mat entirely if the legs feel anything but fresh. Nothing you gain Wednesday helps Saturday."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 3
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Foundation",
+          "plan": [
+            "BJJ + Foundation Core",
+            "Core circuit x3: Plank 60s, Bird Dog 15/side, Side Plank 40s/side, Hollow Hold 20s"
+          ],
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "plan": [
+            "Strength B -- Upper (TAPER: light, keep the groove)",
+            "Pull-up 2x5",
+            "DB Bench Press 2x8 (light)",
+            "Single-Arm DB Row 2x10/side",
+            "Dead Bug 2x12/side",
+            "Zone 2 cardio finisher, 20 min (bike/row -- keep it off the legs)"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min + Power Plate 10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Foundation",
+          "plan": [
+            "RACE DAY -- Peacock Gap Trail Run half (13.1 mi)",
+            "Breakfast 2.5-3 hr pre, exactly as rehearsed in week 21",
+            "Fuel 40-60 g carb/hr from the first 30 min -- do not wait for hunger",
+            "First 3 mi deliberately slower than feels right; power-hike anything steep",
+            "Negative-split the back half. That is the race goal, not the clock"
+          ],
+          "recovery": "Post-race: walk 10 min, refuel within 30-60 min, Normatec + easy evening",
+          "done": true,
+          "notes": "Peacock Gap trail half: 13.6 mi in 2:49:46, all-out effort.",
+          "mileage": 13.6
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Longevity",
+          "plan": [
+            "Recovery walk or easy hike 30-45 min",
+            "Sauna + cold plunge",
+            "Log the race: fuel taken, GI comfort, what to change for the 50K"
+          ],
+          "recovery": "Wim Hof 20 min (extended) + Normatec boots 20-30 min (legs) + Steam 15-20 min",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        }
+      },
+      "weekly_mileage": 20.1,
+      "weekly_vert_ft": 0,
+      "carbs_per_hr_target": 60,
+      "mileage_note": "Week 23 (Nov 30): 20.1 mi. Race week. Peacock Gap half on Saturday Dec 5."
+    },
+    {
+      "week": 24,
+      "block": 2,
+      "type": "deload_retest",
+      "label": "Week 24 -- Recovery + Retest (Block 2 close-out)",
+      "week_start": "2026-12-07",
+      "deload_days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Recovery",
+          "plan": [
+            "Full rest -- no training today",
+            "Two days post-race. The quad damage from Saturday's downhill is still accumulating; this is not the day it shows up worst",
+            "Walk if you want to move -- 15-20 min, flat, easy pace only"
+          ],
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs) + Red Light 15 min",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Mobility",
+          "plan": [
+            "RETEST 1 of 3 -- MOBILITY. Do these before anything else, fully fresh: Sit-and-reach (cm), Ankle dorsiflexion knee-to-wall L and R (cm)",
+            "Log both in the Week 24 panel. Week 1 is still the number you are beating",
+            "BJJ + Mobility Flow (15-20 min) -- technique and drilling only, no rolling",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s"
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Recovery",
+          "plan": [
+            "Full rest -- no running yet",
+            "Four days post-race is exactly when downhill damage tends to surface. Staying off the legs today is what lets Thursday's shakeout actually be easy",
+            "Sauna 15-20 min + cold plunge if the legs still feel heavy"
+          ],
+          "recovery": "Wim Hof 15 min + Sauna 15-20 min + Cold Plunge 2-3 min + Red Light 15 min",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Easy 2 mi -- the first run back. Zone 1-2, walk any twinge. This is a legs-check, not a workout",
+            "BJJ + Mobility Flow (15-20 min) -- technique and drilling only, no rolling",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s"
+          ],
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 2
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "plan": [
+            "RETEST 2 of 3 -- STRENGTH. Do these FIRST, fully fresh: Push-ups max in 1 min, Goblet squat max reps in 1 min (note DB weight), Farmer carry max distance in 60s (note load), Plank hold max time",
+            "Use the same loads you used in Week 1 and Week 12 or the comparison means nothing",
+            "No other strength work today. The tests are the session"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Longevity",
+          "plan": [
+            "Teach + Low-Med Rolling -- one week post-race is still early to roll hard. Keep it technical",
+            "Sauna 20 min",
+            "Cold plunge 2-3 min",
+            "Red light 10 min"
+          ],
+          "recovery": "Wim Hof 15 min + Sauna 20-30 min + Cold Plunge 2-4 min + Red Light 15 min + Venom wraps 15 min ea",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Foundation",
+          "plan": [
+            "RETEST 3 of 3 -- THE MILE. Warm up 1 mi easy, then 1 mile run for time, then 1 mi easy to cool down",
+            "Run it on the same course as Week 1 and Week 12 or the number drifts",
+            "Pull the last two numbers off Apple Health and log them: Resting heart rate (morning average) and Average sleep across the past 7 nights",
+            "Fill in the rest of the Week 24 panel: Trail Half finish time (Saturday Dec 5, Peacock Gap), Longest run this block, Biggest vert week, Carbs/hr tolerated without GI distress",
+            "This closes out Block 2. Block 3 -- Trail Athlete -- starts tomorrow, building toward the 2027 marathon"
+          ],
+          "recovery": "Wim Hof 20 min (extended) + Normatec boots 20-30 min (legs) + Steam 15-20 min",
+          "done": false,
+          "notes": "",
+          "mileage": 3
+        }
+      },
+      "weekly_mileage": 5,
+      "weekly_vert_ft": 100,
+      "carbs_per_hr_target": 30,
+      "mileage_note": "Week 24 (Dec 7): 5 mi. Recovery + retest week, Block 2 close-out after Saturday's Peacock Gap half. No long run -- legs come first, testing second. Block 3 (Trail Athlete) starts Monday Dec 14.",
+      "panel": {
+        "date": "",
+        "bodyweight_lb": null,
+        "notes": "",
+        "results": [
+          {
+            "label": "Push-ups, max in 1 min",
+            "unit": "reps",
+            "value": ""
+          },
+          {
+            "label": "Goblet squat, max reps in 1 min (note DB weight used)",
+            "unit": "reps / lb",
+            "value": ""
+          },
+          {
+            "label": "Farmer carry, max distance in 60 sec (note load used)",
+            "unit": "distance / lb",
+            "value": ""
+          },
+          {
+            "label": "Plank hold, max time",
+            "unit": "min:sec",
+            "value": ""
+          },
+          {
+            "label": "1-mile run, time",
+            "unit": "min:sec",
+            "value": ""
+          },
+          {
+            "label": "Sit-and-reach",
+            "unit": "cm",
+            "value": ""
+          },
+          {
+            "label": "Ankle dorsiflexion, knee-to-wall (L / R)",
+            "unit": "cm / cm",
+            "value": ""
+          },
+          {
+            "label": "Resting heart rate, morning avg",
+            "unit": "bpm",
+            "value": ""
+          },
+          {
+            "label": "Average sleep, past 7 nights",
+            "unit": "hrs",
+            "value": ""
+          },
+          {
+            "label": "Trail Half finish time",
+            "unit": "h:mm:ss",
+            "value": ""
+          },
+          {
+            "label": "Longest run this block",
+            "unit": "mi",
+            "value": ""
+          },
+          {
+            "label": "Biggest vert week",
+            "unit": "ft",
+            "value": ""
+          },
+          {
+            "label": "Carbs/hr tolerated without GI distress",
+            "unit": "g/hr",
+            "value": ""
+          }
+        ]
+      }
+    },
+    {
+      "week": 25,
+      "block": 3,
+      "type": "training",
+      "phase": "Re-entry",
+      "week_start": "2026-12-14",
+      "days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Easy 3 mi -- first run of Block 3. Easy and short; Sunday was a recovery day.",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: technique and drilling only today -- no hard rolling. Run first if you can; the tired legs from yesterday are the point of the Monday run."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 3
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Strength",
+          "plan": [
+            "RUN: Easy 4 mi -- Zone 2 -- slower than 14:58/mi, HR under ~138 (lab zones). Truly easy around strength",
+            "Strength A -- Lower / Posterior Chain (MAINTENANCE volume)",
+            "Trap Bar Deadlift 3x5 @ ~80% of Block 1 top set",
+            "Bulgarian Split Squat 3x8/leg",
+            "Single-Leg RDL 2x10/leg",
+            "Eccentric Calf Raise 3x12 (4s lower) -- downhill armor",
+            "Pallof Press 3x12/side"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 4
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Quality 5 mi -- 6 x 60s strides on flat, otherwise easy",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: run first -- Wednesday's run is the week's quality session and it stays the priority. Technique and drilling on the mat tonight, roll light."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 5
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Foundation",
+          "plan": [
+            "BJJ + Foundation Core",
+            "Core circuit x3: Plank 60s, Bird Dog 15/side, Side Plank 40s/side, Hollow Hold 20s"
+          ],
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "plan": [
+            "Strength B -- Upper / Pull (MAINTENANCE volume)",
+            "Pull-up 3x6",
+            "DB Bench Press 3x8",
+            "Single-Arm DB Row 3x10/side",
+            "DB Overhead Press 3x8",
+            "Farmer Carry 3x50m / Dead Bug 3x12/side",
+            "Zone 2 cardio finisher, 20 min (bike/row -- keep it off the legs)"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min + Power Plate 10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Longevity",
+          "plan": [
+            "Teach + Low-Med Rolling",
+            "Longevity: Sauna 20 min",
+            "Cold plunge 2-3 min",
+            "Red light 10 min"
+          ],
+          "recovery": "Wim Hof 15 min + Sauna 20-30 min + Cold Plunge 2-4 min + Red Light 15 min + Venom wraps 15 min ea",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Foundation",
+          "plan": [
+            "RUN: Long 10 mi, trail, easy conversational pace (or 2h45, whichever comes first)",
+            "First long run of Block 3. If anything is still sore from Peacock Gap, cut to 8 mi -- there is no prize for forcing it.",
+            "FUEL: 50 g/hr. Start from what worked at Peacock Gap."
+          ],
+          "recovery": "Wim Hof 20 min (extended) + Normatec boots 20-30 min (legs) + Steam 15-20 min",
+          "done": false,
+          "notes": "",
+          "mileage": 10
+        }
+      },
+      "weekly_mileage": 22,
+      "weekly_vert_ft": 2000,
+      "carbs_per_hr_target": 50,
+      "mileage_note": "Week 25 (Dec 14): 22 mi, ~2,000 ft. Block 3 opens below the Block 2 peak on purpose (29 mi). Two weeks after the half: rebuild rhythm, not fitness."
+    },
+    {
+      "week": 26,
+      "block": 3,
+      "type": "training",
+      "phase": "Build + Back-to-Back",
+      "week_start": "2026-12-21",
+      "days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Easy 3.5 mi -- ON TIRED LEGS from yesterday's long run. Deliberately slow; this is the back-to-back stimulus",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: technique and drilling only today -- no hard rolling. Run first if you can; the tired legs from yesterday are the point of the Monday run."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 3.5
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Strength",
+          "plan": [
+            "RUN: Easy 4.5 mi -- Zone 2 -- slower than 14:58/mi, HR under ~138 (lab zones). Truly easy around strength",
+            "Strength A -- Lower / Posterior Chain (MAINTENANCE volume)",
+            "Trap Bar Deadlift 3x5 @ ~80% of Block 1 top set",
+            "Bulgarian Split Squat 3x8/leg",
+            "Single-Leg RDL 2x10/leg",
+            "Eccentric Calf Raise 3x12 (4s lower) -- downhill armor",
+            "Pallof Press 3x12/side"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 4.5
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Quality 5.5 mi -- Hills 6 x 2 min @ hard-but-repeatable (Z4), jog down",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: run first -- Wednesday's run is the week's quality session and it stays the priority. Technique and drilling on the mat tonight, roll light."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 5.5
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Foundation",
+          "plan": [
+            "BJJ + Foundation Core",
+            "Core circuit x3: Plank 60s, Bird Dog 15/side, Side Plank 40s/side, Hollow Hold 20s"
+          ],
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "plan": [
+            "CHRISTMAS -- if the gym is closed, move Strength B to Thursday after BJJ or skip it this week",
+            "Strength B -- Upper / Pull (MAINTENANCE volume)",
+            "Pull-up 3x6",
+            "DB Bench Press 3x8",
+            "Single-Arm DB Row 3x10/side",
+            "DB Overhead Press 3x8",
+            "Farmer Carry 3x50m / Dead Bug 3x12/side",
+            "Zone 2 cardio finisher, 20 min (bike/row -- keep it off the legs)"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min + Power Plate 10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Longevity",
+          "plan": [
+            "Teach + Low-Med Rolling",
+            "Longevity: Sauna 20 min",
+            "Cold plunge 2-3 min",
+            "Red light 10 min"
+          ],
+          "recovery": "Wim Hof 15 min + Sauna 20-30 min + Cold Plunge 2-4 min + Red Light 15 min + Venom wraps 15 min ea",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Foundation",
+          "plan": [
+            "RUN: Long 11 mi, trail, easy conversational pace (or 3h, whichever comes first)",
+            "Christmas week. Any familiar trail is fine; consistency beats location.",
+            "FUEL: 55 g/hr. Marathon fuelling starts here -- note what your stomach says after hour 2."
+          ],
+          "recovery": "Wim Hof 20 min (extended) + Normatec boots 20-30 min (legs) + Steam 15-20 min",
+          "done": false,
+          "notes": "",
+          "mileage": 11
+        }
+      },
+      "weekly_mileage": 24.5,
+      "weekly_vert_ft": 2400,
+      "carbs_per_hr_target": 55,
+      "mileage_note": "Week 26 (Dec 21): 24.5 mi, ~2,400 ft. Christmas week. Fri Dec 25: if the gym is closed, do Strength B Thursday or skip it -- the runs matter more this block."
+    },
+    {
+      "week": 27,
+      "block": 3,
+      "type": "training",
+      "phase": "Build + Back-to-Back",
+      "week_start": "2026-12-28",
+      "days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Easy 4 mi -- ON TIRED LEGS from yesterday's long run. Deliberately slow; this is the back-to-back stimulus",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: technique and drilling only today -- no hard rolling. Run first if you can; the tired legs from yesterday are the point of the Monday run."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 4
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Strength",
+          "plan": [
+            "RUN: Easy 5 mi -- Zone 2 -- slower than 14:58/mi, HR under ~138 (lab zones). Truly easy around strength",
+            "Strength A -- Lower / Posterior Chain (MAINTENANCE volume)",
+            "Trap Bar Deadlift 3x5 @ ~80% of Block 1 top set",
+            "Bulgarian Split Squat 3x8/leg",
+            "Single-Leg RDL 2x10/leg",
+            "Eccentric Calf Raise 3x12 (4s lower) -- downhill armor",
+            "Pallof Press 3x12/side"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 5
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Quality 6 mi -- Tempo 20 min on rolling trail in Z3 (10:19-12:07/mi)",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: run first -- Wednesday's run is the week's quality session and it stays the priority. Technique and drilling on the mat tonight, roll light."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 6
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Foundation",
+          "plan": [
+            "BJJ + Foundation Core",
+            "Core circuit x3: Plank 60s, Bird Dog 15/side, Side Plank 40s/side, Hollow Hold 20s"
+          ],
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "plan": [
+            "NEW YEAR'S DAY -- if the gym is closed, move Strength B to Thursday after BJJ or skip it this week",
+            "Strength B -- Upper / Pull (MAINTENANCE volume)",
+            "Pull-up 3x6",
+            "DB Bench Press 3x8",
+            "Single-Arm DB Row 3x10/side",
+            "DB Overhead Press 3x8",
+            "Farmer Carry 3x50m / Dead Bug 3x12/side",
+            "Zone 2 cardio finisher, 20 min (bike/row -- keep it off the legs)"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min + Power Plate 10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Longevity",
+          "plan": [
+            "Teach + Low-Med Rolling",
+            "Longevity: Sauna 20 min",
+            "Cold plunge 2-3 min",
+            "Red light 10 min"
+          ],
+          "recovery": "Wim Hof 15 min + Sauna 20-30 min + Cold Plunge 2-4 min + Red Light 15 min + Venom wraps 15 min ea",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Foundation",
+          "plan": [
+            "RUN: Long 12 mi, trail, easy conversational pace (or 3h15, whichever comes first)",
+            "Power-hike anything steep. Practise the hike-run switch now; it is how marathons and ultras are run on trail.",
+            "FUEL: 55 g/hr."
+          ],
+          "recovery": "Wim Hof 20 min (extended) + Normatec boots 20-30 min (legs) + Steam 15-20 min",
+          "done": false,
+          "notes": "",
+          "mileage": 12
+        }
+      },
+      "weekly_mileage": 27,
+      "weekly_vert_ft": 2800,
+      "carbs_per_hr_target": 55,
+      "mileage_note": "Week 27 (Dec 28): 27 mi, ~2,800 ft. New Year week. Fri Jan 1: same rule as Christmas -- move or skip Strength B, keep the Sunday long run."
+    },
+    {
+      "week": 28,
+      "block": 3,
+      "type": "training",
+      "phase": "Cutback",
+      "week_start": "2027-01-04",
+      "days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Easy 3 mi -- ON TIRED LEGS from yesterday's long run. Deliberately slow; this is the back-to-back stimulus",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: technique and drilling only today -- no hard rolling. Run first if you can; the tired legs from yesterday are the point of the Monday run."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 3
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Strength",
+          "plan": [
+            "RUN: Easy 4 mi -- Zone 2 -- slower than 14:58/mi, HR under ~138 (lab zones). Truly easy around strength",
+            "Strength A -- Lower / Posterior Chain (MAINTENANCE volume)",
+            "Trap Bar Deadlift 3x5 @ ~80% of Block 1 top set",
+            "Bulgarian Split Squat 3x8/leg",
+            "Single-Leg RDL 2x10/leg",
+            "Eccentric Calf Raise 3x12 (4s lower) -- downhill armor",
+            "Pallof Press 3x12/side"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 4
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Quality 5 mi -- 6 x 60s strides on flat, otherwise easy",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: run first -- Wednesday's run is the week's quality session and it stays the priority. Technique and drilling on the mat tonight, roll light."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 5
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Foundation",
+          "plan": [
+            "BJJ + Foundation Core",
+            "Core circuit x3: Plank 60s, Bird Dog 15/side, Side Plank 40s/side, Hollow Hold 20s"
+          ],
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "plan": [
+            "Strength B -- Upper / Pull (MAINTENANCE volume)",
+            "Pull-up 3x6",
+            "DB Bench Press 3x8",
+            "Single-Arm DB Row 3x10/side",
+            "DB Overhead Press 3x8",
+            "Farmer Carry 3x50m / Dead Bug 3x12/side",
+            "Zone 2 cardio finisher, 20 min (bike/row -- keep it off the legs)"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min + Power Plate 10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Longevity",
+          "plan": [
+            "Teach + Low-Med Rolling",
+            "Longevity: Sauna 20 min",
+            "Cold plunge 2-3 min",
+            "Red light 10 min"
+          ],
+          "recovery": "Wim Hof 15 min + Sauna 20-30 min + Cold Plunge 2-4 min + Red Light 15 min + Venom wraps 15 min ea",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Foundation",
+          "plan": [
+            "RUN: Long 8 mi, trail, easy conversational pace",
+            "Easy cutback long run. Legs should feel better by the end than the start.",
+            "FUEL: 45 g/hr. Absorption practice, not a test."
+          ],
+          "recovery": "Wim Hof 20 min (extended) + Normatec boots 20-30 min (legs) + Steam 15-20 min",
+          "done": false,
+          "notes": "",
+          "mileage": 8
+        }
+      },
+      "weekly_mileage": 20,
+      "weekly_vert_ft": 1600,
+      "carbs_per_hr_target": 45,
+      "mileage_note": "Week 28 (Jan 4): 20 mi, ~1,600 ft. Cutback ~25%. This is where the first three weeks turn into fitness."
+    },
+    {
+      "week": 29,
+      "block": 3,
+      "type": "training",
+      "phase": "Build + Back-to-Back",
+      "week_start": "2027-01-11",
+      "days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Easy 4 mi -- ON TIRED LEGS from yesterday's long run. Deliberately slow; this is the back-to-back stimulus",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: technique and drilling only today -- no hard rolling. Run first if you can; the tired legs from yesterday are the point of the Monday run."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 4
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Strength",
+          "plan": [
+            "RUN: Easy 5 mi -- Zone 2 -- slower than 14:58/mi, HR under ~138 (lab zones). Truly easy around strength",
+            "Strength A -- Lower / Posterior Chain (MAINTENANCE volume)",
+            "Trap Bar Deadlift 3x5 @ ~80% of Block 1 top set",
+            "Bulgarian Split Squat 3x8/leg",
+            "Single-Leg RDL 2x10/leg",
+            "Eccentric Calf Raise 3x12 (4s lower) -- downhill armor",
+            "Pallof Press 3x12/side"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 5
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Quality 6 mi -- Hills 5 x 3 min at Z4 threshold effort (target ~9:03/mi pace on flat), jog down",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: run first -- Wednesday's run is the week's quality session and it stays the priority. Technique and drilling on the mat tonight, roll light."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 6
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Foundation",
+          "plan": [
+            "BJJ + Foundation Core",
+            "Core circuit x3: Plank 60s, Bird Dog 15/side, Side Plank 40s/side, Hollow Hold 20s"
+          ],
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "plan": [
+            "Strength B -- Upper / Pull (MAINTENANCE volume)",
+            "Pull-up 3x6",
+            "DB Bench Press 3x8",
+            "Single-Arm DB Row 3x10/side",
+            "DB Overhead Press 3x8",
+            "Farmer Carry 3x50m / Dead Bug 3x12/side",
+            "Zone 2 cardio finisher, 20 min (bike/row -- keep it off the legs)"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min + Power Plate 10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Longevity",
+          "plan": [
+            "Teach + Low-Med Rolling",
+            "Longevity: Sauna 20 min",
+            "Cold plunge 2-3 min",
+            "Red light 10 min"
+          ],
+          "recovery": "Wim Hof 15 min + Sauna 20-30 min + Cold Plunge 2-4 min + Red Light 15 min + Venom wraps 15 min ea",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Foundation",
+          "plan": [
+            "RUN: Long 14 mi, trail, easy conversational pace (or 3h45, whichever comes first)",
+            "LONGEST RUN OF THE PROJECT -- one mile past the Block 2 peak.",
+            "FUEL: 60 g/hr from the first 30 min. Carry it all; don't rely on stops."
+          ],
+          "recovery": "Wim Hof 20 min (extended) + Normatec boots 20-30 min (legs) + Steam 15-20 min",
+          "done": false,
+          "notes": "",
+          "mileage": 14
+        }
+      },
+      "weekly_mileage": 29,
+      "weekly_vert_ft": 3000,
+      "carbs_per_hr_target": 60,
+      "mileage_note": "Week 29 (Jan 11): 29 mi, ~3,000 ft. First week past the Block 2 peak: 29 mi matches it, and the long run goes to 14."
+    },
+    {
+      "week": 30,
+      "block": 3,
+      "type": "training",
+      "phase": "Build + Back-to-Back",
+      "week_start": "2027-01-18",
+      "days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Easy 4.5 mi -- ON TIRED LEGS from yesterday's long run. Deliberately slow; this is the back-to-back stimulus",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: technique and drilling only today -- no hard rolling. Run first if you can; the tired legs from yesterday are the point of the Monday run."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 4.5
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Strength",
+          "plan": [
+            "RUN: Easy 5 mi -- Zone 2 -- slower than 14:58/mi, HR under ~138 (lab zones). Truly easy around strength",
+            "Strength A -- Lower / Posterior Chain (MAINTENANCE volume)",
+            "Trap Bar Deadlift 3x5 @ ~80% of Block 1 top set",
+            "Bulgarian Split Squat 3x8/leg",
+            "Single-Leg RDL 2x10/leg",
+            "Eccentric Calf Raise 3x12 (4s lower) -- downhill armor",
+            "Pallof Press 3x12/side"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 5
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Quality 6.5 mi -- Tempo 2 x 15 min in Z3, 3 min easy between",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: run first -- Wednesday's run is the week's quality session and it stays the priority. Technique and drilling on the mat tonight, roll light."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 6.5
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Foundation",
+          "plan": [
+            "BJJ + Foundation Core",
+            "Core circuit x3: Plank 60s, Bird Dog 15/side, Side Plank 40s/side, Hollow Hold 20s"
+          ],
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "plan": [
+            "Strength B -- Upper / Pull (MAINTENANCE volume)",
+            "Pull-up 3x6",
+            "DB Bench Press 3x8",
+            "Single-Arm DB Row 3x10/side",
+            "DB Overhead Press 3x8",
+            "Farmer Carry 3x50m / Dead Bug 3x12/side",
+            "Zone 2 cardio finisher, 20 min (bike/row -- keep it off the legs)"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min + Power Plate 10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Longevity",
+          "plan": [
+            "Teach + Low-Med Rolling",
+            "Longevity: Sauna 20 min",
+            "Cold plunge 2-3 min",
+            "Red light 10 min"
+          ],
+          "recovery": "Wim Hof 15 min + Sauna 20-30 min + Cold Plunge 2-4 min + Red Light 15 min + Venom wraps 15 min ea",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Foundation",
+          "plan": [
+            "RUN: Long 15 mi, trail, easy conversational pace (or 4h, whichever comes first)",
+            "Wear the vest you plan to race in. Find the chafe points now, not on race day.",
+            "FUEL: 60 g/hr."
+          ],
+          "recovery": "Wim Hof 20 min (extended) + Normatec boots 20-30 min (legs) + Steam 15-20 min",
+          "done": false,
+          "notes": "",
+          "mileage": 15
+        }
+      },
+      "weekly_mileage": 31,
+      "weekly_vert_ft": 3400,
+      "carbs_per_hr_target": 60,
+      "mileage_note": "Week 30 (Jan 18): 31 mi, ~3,400 ft. 31 mi: within 10% of the 29 mi peak."
+    },
+    {
+      "week": 31,
+      "block": 3,
+      "type": "training",
+      "phase": "Build + Back-to-Back",
+      "week_start": "2027-01-25",
+      "days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Easy 4.5 mi -- ON TIRED LEGS from yesterday's long run. Deliberately slow; this is the back-to-back stimulus",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: technique and drilling only today -- no hard rolling. Run first if you can; the tired legs from yesterday are the point of the Monday run."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 4.5
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Strength",
+          "plan": [
+            "RUN: Easy 5.5 mi -- Zone 2 -- slower than 14:58/mi, HR under ~138 (lab zones). Truly easy around strength",
+            "Strength A -- Lower / Posterior Chain (MAINTENANCE volume)",
+            "Trap Bar Deadlift 3x5 @ ~80% of Block 1 top set",
+            "Bulgarian Split Squat 3x8/leg",
+            "Single-Leg RDL 2x10/leg",
+            "Eccentric Calf Raise 3x12 (4s lower) -- downhill armor",
+            "Pallof Press 3x12/side"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 5.5
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Quality 6 mi -- Hills 6 x 3 min at Z4, jog down",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: run first -- Wednesday's run is the week's quality session and it stays the priority. Technique and drilling on the mat tonight, roll light."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 6
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Foundation",
+          "plan": [
+            "BJJ + Foundation Core",
+            "Core circuit x3: Plank 60s, Bird Dog 15/side, Side Plank 40s/side, Hollow Hold 20s"
+          ],
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "plan": [
+            "Strength B -- Upper / Pull (MAINTENANCE volume)",
+            "Pull-up 3x6",
+            "DB Bench Press 3x8",
+            "Single-Arm DB Row 3x10/side",
+            "DB Overhead Press 3x8",
+            "Farmer Carry 3x50m / Dead Bug 3x12/side",
+            "Zone 2 cardio finisher, 20 min (bike/row -- keep it off the legs)"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min + Power Plate 10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Longevity",
+          "plan": [
+            "Teach + Low-Med Rolling",
+            "Longevity: Sauna 20 min",
+            "Cold plunge 2-3 min",
+            "Red light 10 min"
+          ],
+          "recovery": "Wim Hof 15 min + Sauna 20-30 min + Cold Plunge 2-4 min + Red Light 15 min + Venom wraps 15 min ea",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Foundation",
+          "plan": [
+            "RUN: Long 16 mi, trail, easy conversational pace (or 4h15, whichever comes first)",
+            "Hours 3-4 are new territory. Note energy, mood and stomach at each hour -- this is the data the marathon plan is built on.",
+            "FUEL: 65 g/hr."
+          ],
+          "recovery": "Wim Hof 20 min (extended) + Normatec boots 20-30 min (legs) + Steam 15-20 min",
+          "done": false,
+          "notes": "",
+          "mileage": 16
+        }
+      },
+      "weekly_mileage": 32,
+      "weekly_vert_ft": 3600,
+      "carbs_per_hr_target": 65,
+      "mileage_note": "Week 31 (Jan 25): 32 mi, ~3,600 ft. 32 mi. Roll lighter Thursday and Saturday -- the long run jumps again next build."
+    },
+    {
+      "week": 32,
+      "block": 3,
+      "type": "training",
+      "phase": "Cutback",
+      "week_start": "2027-02-01",
+      "days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Easy 3.5 mi -- ON TIRED LEGS from yesterday's long run. Deliberately slow; this is the back-to-back stimulus",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: technique and drilling only today -- no hard rolling. Run first if you can; the tired legs from yesterday are the point of the Monday run."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 3.5
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Strength",
+          "plan": [
+            "RUN: Easy 4.5 mi -- Zone 2 -- slower than 14:58/mi, HR under ~138 (lab zones). Truly easy around strength",
+            "Strength A -- Lower / Posterior Chain (MAINTENANCE volume)",
+            "Trap Bar Deadlift 3x5 @ ~80% of Block 1 top set",
+            "Bulgarian Split Squat 3x8/leg",
+            "Single-Leg RDL 2x10/leg",
+            "Eccentric Calf Raise 3x12 (4s lower) -- downhill armor",
+            "Pallof Press 3x12/side"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 4.5
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Quality 5 mi -- 6 x 60s strides on flat, otherwise easy",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: run first -- Wednesday's run is the week's quality session and it stays the priority. Technique and drilling on the mat tonight, roll light."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 5
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Foundation",
+          "plan": [
+            "BJJ + Foundation Core",
+            "Core circuit x3: Plank 60s, Bird Dog 15/side, Side Plank 40s/side, Hollow Hold 20s"
+          ],
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "plan": [
+            "Strength B -- Upper / Pull (MAINTENANCE volume)",
+            "Pull-up 3x6",
+            "DB Bench Press 3x8",
+            "Single-Arm DB Row 3x10/side",
+            "DB Overhead Press 3x8",
+            "Farmer Carry 3x50m / Dead Bug 3x12/side",
+            "Zone 2 cardio finisher, 20 min (bike/row -- keep it off the legs)"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min + Power Plate 10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Longevity",
+          "plan": [
+            "Teach + Low-Med Rolling",
+            "Longevity: Sauna 20 min",
+            "Cold plunge 2-3 min",
+            "Red light 10 min"
+          ],
+          "recovery": "Wim Hof 15 min + Sauna 20-30 min + Cold Plunge 2-4 min + Red Light 15 min + Venom wraps 15 min ea",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Foundation",
+          "plan": [
+            "RUN: Long 10 mi, trail, easy conversational pace",
+            "Cutback. Easy and short; recovery is the training this week.",
+            "FUEL: 50 g/hr."
+          ],
+          "recovery": "Wim Hof 20 min (extended) + Normatec boots 20-30 min (legs) + Steam 15-20 min",
+          "done": false,
+          "notes": "",
+          "mileage": 10
+        }
+      },
+      "weekly_mileage": 23,
+      "weekly_vert_ft": 2000,
+      "carbs_per_hr_target": 50,
+      "mileage_note": "Week 32 (Feb 1): 23 mi, ~2,000 ft. Cutback ~28% before the final three big weeks."
+    },
+    {
+      "week": 33,
+      "block": 3,
+      "type": "training",
+      "phase": "Build + Back-to-Back",
+      "week_start": "2027-02-08",
+      "days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Easy 5 mi -- ON TIRED LEGS from yesterday's long run. Deliberately slow; this is the back-to-back stimulus",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: technique and drilling only today -- no hard rolling. Run first if you can; the tired legs from yesterday are the point of the Monday run."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 5
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Strength",
+          "plan": [
+            "RUN: Easy 5.5 mi -- Zone 2 -- slower than 14:58/mi, HR under ~138 (lab zones). Truly easy around strength",
+            "Strength A -- Lower / Posterior Chain (MAINTENANCE volume)",
+            "Trap Bar Deadlift 3x5 @ ~80% of Block 1 top set",
+            "Bulgarian Split Squat 3x8/leg",
+            "Single-Leg RDL 2x10/leg",
+            "Eccentric Calf Raise 3x12 (4s lower) -- downhill armor",
+            "Pallof Press 3x12/side"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 5.5
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Quality 5.5 mi -- Marathon effort 3 x 12 min on rolling trail (low Z3), 3 min easy between",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: run first -- Wednesday's run is the week's quality session and it stays the priority. Technique and drilling on the mat tonight, roll light."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 5.5
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Foundation",
+          "plan": [
+            "BJJ + Foundation Core",
+            "Core circuit x3: Plank 60s, Bird Dog 15/side, Side Plank 40s/side, Hollow Hold 20s"
+          ],
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "plan": [
+            "Strength B -- Upper / Pull (MAINTENANCE volume)",
+            "Pull-up 3x6",
+            "DB Bench Press 3x8",
+            "Single-Arm DB Row 3x10/side",
+            "DB Overhead Press 3x8",
+            "Farmer Carry 3x50m / Dead Bug 3x12/side",
+            "Zone 2 cardio finisher, 20 min (bike/row -- keep it off the legs)"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min + Power Plate 10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Longevity",
+          "plan": [
+            "Teach + Low-Med Rolling",
+            "Longevity: Sauna 20 min",
+            "Cold plunge 2-3 min",
+            "Red light 10 min"
+          ],
+          "recovery": "Wim Hof 15 min + Sauna 20-30 min + Cold Plunge 2-4 min + Red Light 15 min + Venom wraps 15 min ea",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Foundation",
+          "plan": [
+            "RUN: Long 17 mi, trail, easy conversational pace (or 4h30, whichever comes first)",
+            "Race vest with 1 L. Monday's 5 mi on tired legs is the back-to-back test that matters most this block.",
+            "FUEL: 65 g/hr."
+          ],
+          "recovery": "Wim Hof 20 min (extended) + Normatec boots 20-30 min (legs) + Steam 15-20 min",
+          "done": false,
+          "notes": "",
+          "mileage": 17
+        }
+      },
+      "weekly_mileage": 33,
+      "weekly_vert_ft": 3800,
+      "carbs_per_hr_target": 65,
+      "mileage_note": "Week 33 (Feb 8): 33 mi, ~3,800 ft. 33 mi -- the marathon gate's weekly volume (30-33 mi/wk)."
+    },
+    {
+      "week": 34,
+      "block": 3,
+      "type": "training",
+      "phase": "Build + Back-to-Back",
+      "week_start": "2027-02-15",
+      "days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Easy 4.5 mi -- ON TIRED LEGS from yesterday's long run. Deliberately slow; this is the back-to-back stimulus",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: technique and drilling only today -- no hard rolling. Run first if you can; the tired legs from yesterday are the point of the Monday run."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 4.5
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Strength",
+          "plan": [
+            "RUN: Easy 5.5 mi -- Zone 2 -- slower than 14:58/mi, HR under ~138 (lab zones). Truly easy around strength",
+            "Strength A -- Lower / Posterior Chain (MAINTENANCE volume)",
+            "Trap Bar Deadlift 3x5 @ ~80% of Block 1 top set",
+            "Bulgarian Split Squat 3x8/leg",
+            "Single-Leg RDL 2x10/leg",
+            "Eccentric Calf Raise 3x12 (4s lower) -- downhill armor",
+            "Pallof Press 3x12/side"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 5.5
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Quality 5 mi -- Tempo 30 min continuous in Z3",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: run first -- Wednesday's run is the week's quality session and it stays the priority. Technique and drilling on the mat tonight, roll light."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 5
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Foundation",
+          "plan": [
+            "BJJ + Foundation Core",
+            "Core circuit x3: Plank 60s, Bird Dog 15/side, Side Plank 40s/side, Hollow Hold 20s"
+          ],
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "plan": [
+            "Strength B -- Upper / Pull (MAINTENANCE volume)",
+            "Pull-up 3x6",
+            "DB Bench Press 3x8",
+            "Single-Arm DB Row 3x10/side",
+            "DB Overhead Press 3x8",
+            "Farmer Carry 3x50m / Dead Bug 3x12/side",
+            "Zone 2 cardio finisher, 20 min (bike/row -- keep it off the legs)"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min + Power Plate 10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Longevity",
+          "plan": [
+            "Teach + Low-Med Rolling",
+            "Longevity: Sauna 20 min",
+            "Cold plunge 2-3 min",
+            "Red light 10 min"
+          ],
+          "recovery": "Wim Hof 15 min + Sauna 20-30 min + Cold Plunge 2-4 min + Red Light 15 min + Venom wraps 15 min ea",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Foundation",
+          "plan": [
+            "RUN: Long 18 mi, trail, with 2,000+ ft of climbing (or 4h45, whichever comes first)",
+            "The vert gate for the marathon: one long run with 2,000+ ft. Hike the climbs on purpose, run the downs relaxed.",
+            "FUEL: 70 g/hr -- the top of the marathon range. Back off to 60 if the stomach complains, and log it."
+          ],
+          "recovery": "Wim Hof 20 min (extended) + Normatec boots 20-30 min (legs) + Steam 15-20 min",
+          "done": false,
+          "notes": "",
+          "mileage": 18
+        }
+      },
+      "weekly_mileage": 33,
+      "weekly_vert_ft": 4000,
+      "carbs_per_hr_target": 70,
+      "mileage_note": "Week 34 (Feb 15): 33 mi, ~4,000 ft. 33 mi, ~4,000 ft: the biggest vert week of the block."
+    },
+    {
+      "week": 35,
+      "block": 3,
+      "type": "training",
+      "phase": "Peak",
+      "week_start": "2027-02-22",
+      "days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Easy 4 mi -- ON TIRED LEGS from yesterday's long run. Deliberately slow; this is the back-to-back stimulus",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: technique and drilling only today -- no hard rolling. Run first if you can; the tired legs from yesterday are the point of the Monday run."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 4
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Strength",
+          "plan": [
+            "RUN: Easy 5.5 mi -- Zone 2 -- slower than 14:58/mi, HR under ~138 (lab zones). Truly easy around strength",
+            "Strength A -- Lower / Posterior Chain (MAINTENANCE volume)",
+            "Trap Bar Deadlift 3x5 @ ~80% of Block 1 top set",
+            "Bulgarian Split Squat 3x8/leg",
+            "Single-Leg RDL 2x10/leg",
+            "Eccentric Calf Raise 3x12 (4s lower) -- downhill armor",
+            "Pallof Press 3x12/side"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 5.5
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Quality 4.5 mi -- Easy 4.5 mi + 6 x 60s strides -- keep the midweek light around the peak long run",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: run first -- Wednesday's run is the week's quality session and it stays the priority. Technique and drilling on the mat tonight, roll light."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 4.5
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Foundation",
+          "plan": [
+            "BJJ + Foundation Core",
+            "Core circuit x3: Plank 60s, Bird Dog 15/side, Side Plank 40s/side, Hollow Hold 20s"
+          ],
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "plan": [
+            "Strength B -- Upper / Pull (MAINTENANCE volume)",
+            "Pull-up 3x6",
+            "DB Bench Press 3x8",
+            "Single-Arm DB Row 3x10/side",
+            "DB Overhead Press 3x8",
+            "Farmer Carry 3x50m / Dead Bug 3x12/side",
+            "Zone 2 cardio finisher, 20 min (bike/row -- keep it off the legs)"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min + Power Plate 10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Longevity",
+          "plan": [
+            "Teach + Low-Med Rolling",
+            "Longevity: Sauna 20 min",
+            "Cold plunge 2-3 min",
+            "Red light 10 min"
+          ],
+          "recovery": "Wim Hof 15 min + Sauna 20-30 min + Cold Plunge 2-4 min + Red Light 15 min + Venom wraps 15 min ea",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Foundation",
+          "plan": [
+            "RUN: Long 20 mi, trail, easy conversational pace (or 5h15, whichever comes first)",
+            "PEAK LONG RUN -- full dress rehearsal: race shoes, race vest (1 L), race breakfast, race fuel, chafe strategy.",
+            "FUEL: 50-70 g/hr for the whole run. Whatever works here is your marathon plan. Nothing new after this."
+          ],
+          "recovery": "Wim Hof 20 min (extended) + Normatec boots 20-30 min (legs) + Steam 15-20 min",
+          "done": false,
+          "notes": "",
+          "mileage": 20
+        }
+      },
+      "weekly_mileage": 34,
+      "weekly_vert_ft": 3800,
+      "carbs_per_hr_target": 70,
+      "mileage_note": "Week 35 (Feb 22): 34 mi, ~3,800 ft. PEAK: 34 mi with a 20 mi dress rehearsal. Four weeks out, which leaves a full three-week taper."
+    },
+    {
+      "week": 36,
+      "block": 3,
+      "type": "training",
+      "phase": "Taper",
+      "week_start": "2027-03-01",
+      "days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Easy 4 mi -- ON TIRED LEGS from yesterday's long run. Deliberately slow; this is the back-to-back stimulus",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: technique and drilling only today -- no hard rolling. Run first if you can; the tired legs from yesterday are the point of the Monday run."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 4
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Strength",
+          "plan": [
+            "RUN: Easy 5 mi -- Zone 2 -- slower than 14:58/mi, HR under ~138 (lab zones). Truly easy around strength",
+            "Strength A -- Lower / Posterior Chain (MAINTENANCE volume)",
+            "Trap Bar Deadlift 3x5 @ ~80% of Block 1 top set",
+            "Bulgarian Split Squat 3x8/leg",
+            "Single-Leg RDL 2x10/leg",
+            "Eccentric Calf Raise 3x12 (4s lower) -- downhill armor",
+            "Pallof Press 3x12/side"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 5
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Quality 5 mi -- Marathon effort 2 x 15 min on terrain like the course",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: run first -- Wednesday's run is the week's quality session and it stays the priority. Technique and drilling on the mat tonight, roll light."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 5
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Foundation",
+          "plan": [
+            "BJJ + Foundation Core",
+            "Core circuit x3: Plank 60s, Bird Dog 15/side, Side Plank 40s/side, Hollow Hold 20s"
+          ],
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "plan": [
+            "Strength B -- Upper / Pull (MAINTENANCE volume)",
+            "Pull-up 3x6",
+            "DB Bench Press 3x8",
+            "Single-Arm DB Row 3x10/side",
+            "DB Overhead Press 3x8",
+            "Farmer Carry 3x50m / Dead Bug 3x12/side",
+            "Zone 2 cardio finisher, 20 min (bike/row -- keep it off the legs)"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min + Power Plate 10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Longevity",
+          "plan": [
+            "Teach + Low-Med Rolling",
+            "Longevity: Sauna 20 min",
+            "Cold plunge 2-3 min",
+            "Red light 10 min"
+          ],
+          "recovery": "Wim Hof 15 min + Sauna 20-30 min + Cold Plunge 2-4 min + Red Light 15 min + Venom wraps 15 min ea",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Foundation",
+          "plan": [
+            "RUN: Long 12 mi, trail, easy conversational pace (taper)",
+            "First taper week. Volume drops; keep the effort honest on Wednesday.",
+            "FUEL: 60 g/hr at the planned race mix."
+          ],
+          "recovery": "Wim Hof 20 min (extended) + Normatec boots 20-30 min (legs) + Steam 15-20 min",
+          "done": false,
+          "notes": "",
+          "mileage": 12
+        }
+      },
+      "weekly_mileage": 26,
+      "weekly_vert_ft": 2400,
+      "carbs_per_hr_target": 60,
+      "mileage_note": "Week 36 (Mar 1): 26 mi, ~2,400 ft. Taper begins: 26 mi (about -25%)."
+    },
+    {
+      "week": 37,
+      "block": 3,
+      "type": "training",
+      "phase": "Taper",
+      "week_start": "2027-03-08",
+      "days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Easy 4 mi -- ON TIRED LEGS from yesterday's long run. Deliberately slow; this is the back-to-back stimulus",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: technique and drilling only today -- no hard rolling. Run first if you can; the tired legs from yesterday are the point of the Monday run."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 4
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Strength",
+          "plan": [
+            "RUN: Easy 5 mi -- Zone 2 -- slower than 14:58/mi, HR under ~138 (lab zones). Truly easy around strength",
+            "Strength A -- Lower (TAPER: movement quality only, no load PRs)",
+            "Trap Bar Deadlift 2x5 @ light-moderate",
+            "Bulgarian Split Squat 2x8/leg (bodyweight or light)",
+            "Eccentric Calf Raise 2x12 (4s lower)",
+            "Pallof Press 2x12/side"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 5
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Quality 5 mi -- Race-pace 3 x 8 min on terrain like the course",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: run first -- Wednesday's run is the week's quality session and it stays the priority. Technique and drilling on the mat tonight, roll light."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 5
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Foundation",
+          "plan": [
+            "BJJ + Foundation Core",
+            "Core circuit x3: Plank 60s, Bird Dog 15/side, Side Plank 40s/side, Hollow Hold 20s"
+          ],
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "plan": [
+            "Strength B -- Upper (TAPER: light, keep the groove)",
+            "Pull-up 2x5",
+            "DB Bench Press 2x8 (light)",
+            "Single-Arm DB Row 2x10/side",
+            "Dead Bug 2x12/side",
+            "Zone 2 cardio finisher, 20 min (bike/row -- keep it off the legs)"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min + Power Plate 10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Longevity",
+          "plan": [
+            "Teach + Low-Med Rolling",
+            "Longevity: Sauna 20 min",
+            "Cold plunge 2-3 min",
+            "Red light 10 min"
+          ],
+          "recovery": "Wim Hof 15 min + Sauna 20-30 min + Cold Plunge 2-4 min + Red Light 15 min + Venom wraps 15 min ea",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Foundation",
+          "plan": [
+            "RUN: Long 8 mi, trail -- middle third at marathon effort",
+            "Legs should start feeling springy. Familiar ground only.",
+            "FUEL: 60 g/hr at race effort -- confirms the plan works at intensity, not just at easy pace."
+          ],
+          "recovery": "Wim Hof 20 min (extended) + Normatec boots 20-30 min (legs) + Steam 15-20 min",
+          "done": false,
+          "notes": "",
+          "mileage": 8
+        }
+      },
+      "weekly_mileage": 22,
+      "weekly_vert_ft": 1600,
+      "carbs_per_hr_target": 60,
+      "mileage_note": "Week 37 (Mar 8): 22 mi, ~1,600 ft. Taper continues: 22 mi. Nothing new this close in."
+    },
+    {
+      "week": 38,
+      "block": 3,
+      "type": "training",
+      "phase": "Race Week",
+      "week_start": "2027-03-15",
+      "days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Mobility",
+          "plan": [
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s"
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Strength",
+          "plan": [
+            "RUN: Easy 4 mi -- Zone 2, HR under 140. Truly easy around strength",
+            "Strength A -- Lower (TAPER: movement quality only, no load PRs)",
+            "Trap Bar Deadlift 2x5 @ light-moderate",
+            "Bulgarian Split Squat 2x8/leg (bodyweight or light)",
+            "Eccentric Calf Raise 2x12 (4s lower)",
+            "Pallof Press 2x12/side"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 4
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Mobility",
+          "plan": [
+            "RUN: Quality 3 mi -- 4 x 90s at race effort, then done. Stay well within yourself.",
+            "BJJ + Mobility Flow (15-20 min)",
+            "Hip 90/90 hold 90s/side",
+            "T-spine open book 10/side",
+            "Couch stretch 60s/side",
+            "Deep squat hold 90s",
+            "BJJ: race is Saturday. Technique and drilling only, no rolling -- and skip the mat entirely if the legs feel anything but fresh. Nothing you gain Wednesday helps Saturday."
+          ],
+          "recovery": "Wim Hof 15 min + Stick Mobility (in flow) + RAD balls 5-10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 3
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Foundation",
+          "plan": [
+            "BJJ + Foundation Core",
+            "Core circuit x3: Plank 60s, Bird Dog 15/side, Side Plank 40s/side, Hollow Hold 20s"
+          ],
+          "recovery": "Wim Hof 15 min + Normatec boots 20-30 min (legs)",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "plan": [
+            "Strength B -- Upper (TAPER: light, keep the groove)",
+            "Pull-up 2x5",
+            "DB Bench Press 2x8 (light)",
+            "Single-Arm DB Row 2x10/side",
+            "Dead Bug 2x12/side",
+            "Zone 2 cardio finisher, 20 min (bike/row -- keep it off the legs)"
+          ],
+          "recovery": "Wim Hof 15 min + Red Light 15 min + EMS stim 20 min + Power Plate 10 min",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Foundation",
+          "plan": [
+            "RACE DAY -- Trail Marathon (26.2 mi) -- rung 2 of the race ladder. Race TBD: register by Dec 22 (SPASM Lake Chabot is the lead)",
+            "Breakfast 2.5-3 hr pre, exactly as rehearsed in week 35",
+            "Fuel 50-70 g carb/hr from the first 30 min -- do not wait for hunger. This race is about hours 4 and 5",
+            "Hike every climb from the start. The first half should feel too easy",
+            "Goal: finish without walking from exhaustion. Time is irrelevant"
+          ],
+          "recovery": "Post-race: walk 10 min, refuel within 30-60 min, Normatec + easy evening",
+          "done": false,
+          "notes": "",
+          "mileage": 26.2
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Longevity",
+          "plan": [
+            "Recovery walk or easy hike 30-45 min",
+            "Sauna + cold plunge",
+            "Log the race: fuel taken, GI comfort, what broke, what to change for the 50K"
+          ],
+          "recovery": "Wim Hof 20 min (extended) + Normatec boots 20-30 min (legs) + Steam 15-20 min",
+          "done": false,
+          "notes": "",
+          "mileage": 0
+        }
+      },
+      "weekly_mileage": 33.2,
+      "weekly_vert_ft": 0,
+      "carbs_per_hr_target": 60,
+      "mileage_note": "Week 38 (Mar 15): 33.2 mi with the race. Trail marathon Saturday Mar 20 -- rung 2 of the race ladder."
+    },
+    {
+      "week": 39,
+      "block": 3,
+      "type": "deload_retest",
+      "label": "Week 39 -- Recovery + Retest (Block 3 close-out)",
+      "week_start": "2027-03-22",
+      "deload_days": {
+        "Mon": {
+          "day_full": "Monday",
+          "pillar": "Recovery",
+          "done": false,
+          "notes": ""
+        },
+        "Tue": {
+          "day_full": "Tuesday",
+          "pillar": "Mobility",
+          "done": false,
+          "notes": ""
+        },
+        "Wed": {
+          "day_full": "Wednesday",
+          "pillar": "Recovery",
+          "done": false,
+          "notes": ""
+        },
+        "Thu": {
+          "day_full": "Thursday",
+          "pillar": "Mobility",
+          "done": false,
+          "notes": ""
+        },
+        "Fri": {
+          "day_full": "Friday",
+          "pillar": "Strength",
+          "done": false,
+          "notes": ""
+        },
+        "Sat": {
+          "day_full": "Saturday",
+          "pillar": "Longevity",
+          "done": false,
+          "notes": ""
+        },
+        "Sun": {
+          "day_full": "Sunday",
+          "pillar": "Foundation",
+          "done": false,
+          "notes": ""
+        }
+      },
+      "panel": {
+        "date": "",
+        "bodyweight_lb": null,
+        "notes": "",
+        "results": [
+          {
+            "label": "Push-ups, max in 1 min",
+            "unit": "reps",
+            "value": ""
+          },
+          {
+            "label": "Goblet squat, max reps in 1 min (note DB weight used)",
+            "unit": "reps / lb",
+            "value": ""
+          },
+          {
+            "label": "Farmer carry, max distance in 60 sec (note load used)",
+            "unit": "distance / lb",
+            "value": ""
+          },
+          {
+            "label": "Plank hold, max time",
+            "unit": "min:sec",
+            "value": ""
+          },
+          {
+            "label": "1-mile run, time",
+            "unit": "min:sec",
+            "value": ""
+          },
+          {
+            "label": "Sit-and-reach",
+            "unit": "cm",
+            "value": ""
+          },
+          {
+            "label": "Ankle dorsiflexion, knee-to-wall (L / R)",
+            "unit": "cm / cm",
+            "value": ""
+          },
+          {
+            "label": "Resting heart rate, morning avg",
+            "unit": "bpm",
+            "value": ""
+          },
+          {
+            "label": "Average sleep, past 7 nights",
+            "unit": "hrs",
+            "value": ""
+          },
+          {
+            "label": "Trail Marathon finish time",
+            "unit": "h:mm:ss",
+            "value": ""
+          },
+          {
+            "label": "Longest run this block",
+            "unit": "mi",
+            "value": ""
+          },
+          {
+            "label": "Biggest vert week",
+            "unit": "ft",
+            "value": ""
+          },
+          {
+            "label": "Carbs/hr tolerated without GI distress",
+            "unit": "g/hr",
+            "value": ""
+          },
+          {
+            "label": "Lab VO2 max retest (book for early April, once legs recover)",
+            "unit": "mL/kg/min",
+            "value": ""
+          }
+        ]
+      }
+    }
+  ]
+}

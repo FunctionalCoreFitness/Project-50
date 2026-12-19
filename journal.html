@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Project 50 — Journal</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Project 50">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#16243a">
+<link rel="apple-touch-icon" sizes="180x180" href="./icons/icon-180.png">
+<link rel="icon" href="./icons/icon-512.png">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;500;600;700&family=Barlow:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#141a22;--paper:#fafaf7;--card:#ffffff;--line:#e3e1d8;--hair:#eeece4;
+    --muted:#7a828c;--navy:#16243a;--steel:#4a7ec7;--green:#3f8f5b;--amber:#c89031;
+    --red:#c0503f;--track:#edebe3;--mono:'JetBrains Mono',ui-monospace,monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Barlow',system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:640px;margin:0 auto;padding:0 16px 60px}
+  header{background:var(--navy);color:#eef1f6;padding:22px 0 20px;border-bottom:3px solid var(--steel);margin-bottom:18px;padding-top:max(22px,env(safe-area-inset-top))}
+  header .wrap{padding-bottom:0}
+  .eyebrow{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.26em;font-size:.7rem;font-weight:600;color:var(--steel)}
+  h1{font-family:'Bebas Neue',sans-serif;font-size:2.5rem;line-height:.95;margin:.1em 0}
+  .lead{font-family:'Barlow Condensed',sans-serif;color:#c4ccd9;font-size:1rem}
+  .back{display:inline-block;margin-top:8px;color:var(--steel);text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-size:.9rem;letter-spacing:.04em}
+  section{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:18px;margin-bottom:16px}
+  h2{font-family:'Bebas Neue',sans-serif;font-size:1.45rem;margin-bottom:4px}
+  .hint{font-size:.85rem;color:var(--muted);line-height:1.4}
+  label{display:block;font-family:'Barlow Condensed',sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:.78rem;color:var(--muted);margin:14px 0 6px}
+  input,textarea{width:100%;font-family:'Barlow',sans-serif;font-size:1.05rem;padding:12px;border:1px solid var(--line);border-radius:3px;background:#fff;color:var(--ink)}
+  input{font-family:var(--mono);font-size:.95rem}
+  textarea{min-height:150px;resize:vertical;line-height:1.45}
+  input:focus,textarea:focus{outline:none;border-color:var(--steel)}
+  button{font-family:'Barlow Condensed',sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:.95rem;padding:12px 18px;border:none;border-radius:3px;cursor:pointer;background:var(--steel);color:#fff}
+  button.ghost{background:transparent;color:var(--steel);border:1px solid var(--steel)}
+  button.link{background:none;color:var(--steel);padding:0;text-transform:none;letter-spacing:0;font-family:'Barlow',sans-serif;font-weight:500;font-size:.85rem}
+  button:disabled{opacity:.5;cursor:not-allowed}
+
+  .mic-wrap{display:flex;flex-direction:column;align-items:center;gap:10px;padding:6px 0 4px}
+  .mic{width:112px;height:112px;border-radius:50%;background:var(--green);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(63,143,91,.28);transition:transform .12s}
+  .mic:active{transform:scale(.96)}
+  .mic svg{width:46px;height:46px;fill:#fff}
+  .mic.live{background:var(--red);box-shadow:0 0 0 0 rgba(192,80,63,.5);animation:pulse 1.4s infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(192,80,63,.45)}70%{box-shadow:0 0 0 22px rgba(192,80,63,0)}100%{box-shadow:0 0 0 0 rgba(192,80,63,0)}}
+  .mic-label{font-family:'Barlow Condensed',sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.08em;font-size:.9rem;color:var(--muted);text-align:center}
+
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{background:var(--track);color:var(--ink);padding:8px 14px;border-radius:20px;font-size:.9rem;text-transform:none;letter-spacing:.02em}
+  .chip.on{background:var(--navy);color:#fff}
+  .miles-row{display:flex;gap:10px;align-items:center}
+  .miles-row input{max-width:140px}
+  .done-box{margin-top:16px;border:1px solid var(--line);border-left:4px solid var(--green);border-radius:3px;padding:12px 14px}
+  .done-box .check{margin-top:0;font-weight:600}
+  .done-plan{font-size:.85rem;color:var(--muted);margin-top:4px;padding-left:26px;line-height:1.35}
+  .done-box.already{border-left-color:var(--muted)}
+  .save{width:100%;margin-top:16px;padding:15px;font-size:1.1rem;background:var(--navy)}
+  .status{display:none;margin-top:10px;padding:9px 12px;border-radius:3px;font-size:.9rem}
+  .status.show{display:block}
+  .status.ok{background:rgba(63,143,91,.1);color:var(--green)}
+  .status.err{background:rgba(192,80,63,.1);color:var(--red)}
+
+  .conn{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:.9rem}
+  .conn .ok{color:var(--green);font-weight:600}
+  .check{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:.88rem;color:var(--ink)}
+  .check input{width:auto}
+  .token-warn{background:rgba(192,80,63,.06);border-left:3px solid var(--red);padding:9px 12px;font-size:.8rem;color:#7a2e23;margin-top:10px;line-height:1.4}
+
+  .entry{border-top:1px solid var(--hair);padding:12px 0}
+  .entry:first-of-type{border-top:none}
+  .entry-h{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;margin-bottom:4px}
+  .entry-date{font-family:'Bebas Neue',sans-serif;font-size:1.1rem;letter-spacing:.01em}
+  .tag{font-family:'Barlow Condensed',sans-serif;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--steel)}
+  .mi{font-family:var(--mono);font-size:.8rem;color:var(--muted)}
+  .entry p{font-size:.98rem;white-space:pre-wrap}
+  .empty{color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="eyebrow">Project 50</div>
+  <h1>Journal</h1>
+  <div class="lead">Talk for thirty seconds. Hit save. Done.</div>
+  <a class="back" href="index.html">← Dashboard</a>
+</div></header>
+
+<div class="wrap">
+
+  <section>
+    <div class="mic-wrap">
+      <button class="mic" id="micBtn" aria-label="Start talking">
+        <svg viewBox="0 0 24 24"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-3.08A7 7 0 0 0 19 11h-2z"/></svg>
+      </button>
+      <div class="mic-label" id="micLabel">Tap and talk</div>
+    </div>
+
+    <label for="txt">Your update</label>
+    <textarea id="txt" placeholder="Fourteen on Skyline. Legs heavy on the climbs, ate too late…"></textarea>
+
+    <label>What was it?</label>
+    <div class="chips" id="chips"></div>
+
+    <div id="milesBox">
+      <label for="miles">Miles (optional)</label>
+      <div class="miles-row"><input id="miles" type="number" inputmode="decimal" step="0.1" min="0" placeholder="0.0"></div>
+    </div>
+
+    <div class="done-box" id="doneBox" style="display:none">
+      <label class="check"><input type="checkbox" id="markDone" checked> <span id="doneLabel">Mark today's workout done</span></label>
+      <div class="done-plan" id="donePlan"></div>
+    </div>
+
+    <button class="save" id="saveBtn">Save update</button>
+    <div class="status" id="saveStatus"></div>
+  </section>
+
+  <section id="tokBox">
+    <div id="connView" class="conn" style="display:none">
+      <span><span class="ok">✓ Connected</span> on this device</span>
+      <button class="link" id="forgetBtn">Forget token</button>
+    </div>
+    <div id="tokView">
+      <h2>Connect once</h2>
+      <div class="hint">Paste the same GitHub token you use on the workout log. Tick the box and this phone remembers it, so next time it's just talk and save.</div>
+      <label for="tok">GitHub token</label>
+      <input id="tok" type="password" autocomplete="off" placeholder="github_pat_…">
+      <label class="check"><input type="checkbox" id="remember" checked> Remember on this device</label>
+      <div class="token-warn">Only on your own phone. The token is scoped to Project-50 (Contents: read and write), so that's all it can touch.</div>
+    </div>
+  </section>
+
+  <a href="letters.html" style="display:block;text-align:center;margin:0 0 16px;padding:14px;border:1px dashed #c89031;border-radius:4px;color:#8a6118;text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-weight:600;letter-spacing:.06em;text-transform:uppercase">✉ Write a letter to Fifty →</a>
+
+  <section>
+    <h2>Recent</h2>
+    <div id="list"><div class="empty">Loading…</div></div>
+  </section>
+
+</div>
+
+<script>
+const OWNER="FunctionalCoreFitness", REPO="Project-50", PATH="journal.json", BRANCH="main";
+const TYPES=["Run","Strength","BJJ","Recovery","Life"];
+const TOK_KEY="p50_journal_token", DRAFT_KEY="p50_journal_draft";
+const $=id=>document.getElementById(id);
+let type="Run", memToken="";
+
+// ---- safe storage (private mode / WebView can throw) ----
+const store={
+  get(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } },
+  set(k,v){ try{ localStorage.setItem(k,v); }catch(e){} },
+  del(k){ try{ localStorage.removeItem(k); }catch(e){} }
+};
+
+function localDate(d=new Date()){ const p=n=>String(n).padStart(2,'0'); return `${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}`; }
+function localTime(d=new Date()){ const p=n=>String(n).padStart(2,'0'); return `${p(d.getHours())}:${p(d.getMinutes())}`; }
+function esc(s){ return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+function setStatus(msg,cls){ const el=$('saveStatus'); el.className='status show '+(cls||''); el.textContent=msg; }
+
+// ---- type chips ----
+function renderChips(){
+  $('chips').innerHTML=TYPES.map(t=>`<button class="chip${t===type?' on':''}" data-t="${t}">${t}</button>`).join('');
+  $('milesBox').style.display = type==='Run' ? '' : 'none';
+}
+$('chips').onclick=e=>{ const b=e.target.closest('.chip'); if(!b) return; type=b.dataset.t; renderChips();
+  // a "Life" note isn't a workout, so don't tick the session off by default
+  if(!$('markDone').disabled) $('markDone').checked = type!=='Life'; };
+
+// ---- token ----
+function token(){ return store.get(TOK_KEY) || memToken || $('tok').value.trim(); }
+function renderToken(){
+  const saved=!!store.get(TOK_KEY);
+  $('connView').style.display = saved ? 'flex' : 'none';
+  $('tokView').style.display = saved ? 'none' : '';
+}
+$('forgetBtn').onclick=()=>{ store.del(TOK_KEY); memToken=''; $('tok').value=''; renderToken(); };
+
+// ---- draft autosave, so a failed save never loses what you said ----
+$('txt').value = store.get(DRAFT_KEY) || '';
+$('txt').addEventListener('input',()=>store.set(DRAFT_KEY,$('txt').value));
+
+// ---- voice ----
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+let rec=null, listening=false, baseText='';
+function stopListening(){ listening=false; $('micBtn').classList.remove('live'); $('micLabel').textContent='Tap and talk'; try{ rec && rec.stop(); }catch(e){} }
+$('micBtn').onclick=()=>{
+  if(!SR){
+    // No built-in speech here (e.g. inside the app): the keyboard's mic does the same job.
+    $('txt').focus();
+    $('micLabel').textContent='Tap the 🎤 on your keyboard and talk';
+    return;
+  }
+  if(listening){ stopListening(); return; }
+  rec=new SR(); rec.lang='en-US'; rec.continuous=true; rec.interimResults=true;
+  baseText=$('txt').value ? $('txt').value.replace(/\s*$/,' ') : '';
+  rec.onresult=e=>{
+    let finalT='', interim='';
+    for(let i=0;i<e.results.length;i++){ const r=e.results[i]; (r.isFinal?finalT+=r[0].transcript:interim+=r[0].transcript); }
+    $('txt').value=(baseText+finalT+interim).replace(/\s+/g,' ').trimStart();
+    store.set(DRAFT_KEY,$('txt').value);
+  };
+  rec.onerror=e=>{ stopListening(); if(e.error==='not-allowed'||e.error==='service-not-allowed'){ $('txt').focus(); $('micLabel').textContent='Mic blocked here. Use the 🎤 on your keyboard'; } };
+  rec.onend=()=>{ if(listening) stopListening(); };
+  try{ rec.start(); listening=true; $('micBtn').classList.add('live'); $('micLabel').textContent='Listening… tap to stop'; }
+  catch(e){ $('txt').focus(); $('micLabel').textContent='Use the 🎤 on your keyboard'; }
+};
+
+// ---- today's planned workout (training-log.json) ----
+const LOG_PATH="training-log.json";
+const DOW=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+let PROJECT_START=null;
+const weekDays=w=>w.days||w.deload_days||null;
+function weekStartDate(w){ const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(w.week_start||''); return m?new Date(+m[1],+m[2]-1,+m[3]):null; }
+function findWeek(log, now){
+  if(!log||!Array.isArray(log.weeks)) return null;
+  const planned=log.weeks.filter(weekDays);
+  const t0=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+  let wk=planned.find(w=>{ const s=weekStartDate(w); if(!s) return false; const e=new Date(s.getFullYear(),s.getMonth(),s.getDate()+7); return t0>=s&&t0<e; });
+  if(wk) return wk;
+  if(PROJECT_START){
+    const sd=new Date(PROJECT_START+'T00:00:00');
+    const num=Math.floor(Math.floor((t0-sd)/864e5)/7)+1;
+    wk=planned.find(w=>!w.week_start && w.week===num);
+  }
+  return wk||null;
+}
+function todayDay(log, now){
+  const wk=findWeek(log, now); if(!wk) return null;
+  const day=weekDays(wk)[DOW[now.getDay()]]; if(!day) return null;
+  return {wk, key:DOW[now.getDay()], day};
+}
+function renderDoneBox(log){
+  const t=todayDay(log,new Date());
+  if(!t){ $('doneBox').style.display='none'; return; }
+  const first=(t.day.plan&&t.day.plan[0])||t.day.pillar||'Today\'s session';
+  $('doneBox').style.display='';
+  $('donePlan').textContent=`Week ${t.wk.week} · ${t.day.day_full||''}: ${first.replace(/\s*--\s*/g,' — ')}`;
+  if(t.day.done){ $('doneBox').classList.add('already'); $('doneLabel').textContent='Today\'s workout is already done ✓'; $('markDone').checked=false; $('markDone').disabled=true; }
+}
+Promise.all([
+  fetch(LOG_PATH+'?v='+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null),
+  fetch('data.json?v='+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null)
+]).then(([log,d])=>{ PROJECT_START=d&&d.athlete&&(d.athlete.program_start||d.athlete.project_start)||null; renderDoneBox(log); });
+
+// Marks today's planned day done in training-log.json; adds miles and the update as notes.
+async function markWorkoutDone(tok, entry){
+  for(let attempt=0;attempt<2;attempt++){
+    const r0=await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/contents/${LOG_PATH}?ref=${BRANCH}&t=${Date.now()}`,
+      {headers:{Authorization:`Bearer ${tok}`,Accept:'application/vnd.github+json'},cache:'no-store'});
+    if(!r0.ok) throw new Error('training log '+r0.status);
+    const j=await r0.json();
+    const log=JSON.parse(b64dec(j.content));
+    const t=todayDay(log,new Date());
+    if(!t) return 'no-plan';
+    t.day.done=true;
+    if(entry.miles>0) t.day.mileage=entry.miles;
+    const note=`${entry.time} ${entry.text}`;
+    t.day.notes = t.day.notes ? (t.day.notes+'\n'+note) : note;
+    const body={message:`Training log: ${t.key} week ${t.wk.week} done (from journal)`,content:b64enc(JSON.stringify(log,null,2)),sha:j.sha,branch:BRANCH};
+    const r=await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/contents/${LOG_PATH}`,
+      {method:'PUT',headers:{Authorization:`Bearer ${tok}`,Accept:'application/vnd.github+json'},body:JSON.stringify(body)});
+    if(r.ok){ renderDoneBox(log); return 'done'; }
+    if(r.status!==409&&r.status!==422) throw new Error('training log '+r.status);
+  }
+  throw new Error('training log changed while saving');
+}
+
+// ---- GitHub read/write ----
+const b64dec=s=>decodeURIComponent(escape(atob(s.replace(/\n/g,''))));
+const b64enc=s=>btoa(unescape(encodeURIComponent(s)));
+async function ghGet(tok){
+  const r=await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/contents/${PATH}?ref=${BRANCH}&t=${Date.now()}`,
+    {headers:{Authorization:`Bearer ${tok}`,Accept:'application/vnd.github+json'},cache:'no-store'});
+  if(r.status===404) return {data:{entries:[]},sha:null};
+  if(r.status===401||r.status===403) throw new Error('GitHub said no to that token. Check it has Contents read/write on Project-50.');
+  if(!r.ok) throw new Error('GitHub '+r.status);
+  const j=await r.json();
+  const data=JSON.parse(b64dec(j.content)); if(!Array.isArray(data.entries)) data.entries=[];
+  return {data,sha:j.sha};
+}
+async function ghPut(tok,data,sha,msg){
+  const body={message:msg,content:b64enc(JSON.stringify(data,null,2)+'\n'),branch:BRANCH};
+  if(sha) body.sha=sha;
+  const r=await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/contents/${PATH}`,{
+    method:'PUT',headers:{Authorization:`Bearer ${tok}`,Accept:'application/vnd.github+json'},body:JSON.stringify(body)});
+  return r;
+}
+
+$('saveBtn').onclick=async()=>{
+  if(listening) stopListening();
+  const text=$('txt').value.trim();
+  if(!text){ setStatus('Say something first.','err'); return; }
+  const tok=token();
+  if(!tok){ setStatus('Paste your token below first (one time).','err'); $('tok').focus(); return; }
+  const now=new Date();
+  const entry={id:String(now.getTime()),date:localDate(now),time:localTime(now),type,text};
+  const mi=parseFloat($('miles').value);
+  if(type==='Run' && mi>0) entry.miles=Math.round(mi*10)/10;
+
+  $('saveBtn').disabled=true; setStatus('Saving…');
+  try{
+    let r;
+    for(let attempt=0;attempt<2;attempt++){
+      const {data,sha}=await ghGet(tok);
+      data.entries.unshift(entry);
+      data.updated=now.toISOString();
+      r=await ghPut(tok,data,sha,`Journal: ${entry.type}${entry.miles?` ${entry.miles} mi`:''} · ${entry.date}`);
+      if(r.ok){ renderList(data.entries); break; }
+      if(r.status!==409 && r.status!==422) break; // 409/422 = file changed under us; reload and retry once
+    }
+    if(!r.ok){ const e=await r.json().catch(()=>({})); throw new Error(`GitHub ${r.status} ${e.message||''}`); }
+    if($('remember').checked && $('tok').value.trim()) store.set(TOK_KEY,$('tok').value.trim());
+    else if($('tok').value.trim()) memToken=$('tok').value.trim();
+    renderToken();
+    $('txt').value=''; $('miles').value=''; store.del(DRAFT_KEY);
+    let doneMsg='';
+    if($('doneBox').style.display!=='none' && $('markDone').checked && !$('markDone').disabled){
+      try{ const res=await markWorkoutDone(tok, entry); doneMsg = res==='done' ? ' Workout marked done ✓' : ''; }
+      catch(e){ doneMsg=' (Journal saved, but the workout didn\'t get marked done: '+e.message+'. Tick it on the workout page.)'; }
+    }
+    setStatus('Saved ✓'+doneMsg+' Shows on the dashboard in about a minute.', doneMsg.startsWith(' (')?'err':'ok');
+  }catch(e){
+    setStatus('Not saved: '+e.message+' Your words are still in the box.','err');
+  }finally{ $('saveBtn').disabled=false; }
+};
+
+// ---- recent list (public read from the site) ----
+function niceDate(iso){ const d=new Date(iso+'T12:00:00'); return d.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'}); }
+function renderList(entries){
+  if(!entries||!entries.length){ $('list').innerHTML='<div class="empty">Nothing yet. Your first update starts the story.</div>'; return; }
+  $('list').innerHTML=entries.slice(0,30).map(e=>`
+    <div class="entry">
+      <div class="entry-h"><span class="entry-date">${esc(niceDate(e.date))}</span><span class="tag">${esc(e.type||'')}</span>${e.miles?`<span class="mi">${e.miles} mi</span>`:''}</div>
+      <p>${esc(e.text)}</p>
+    </div>`).join('');
+}
+fetch('journal.json?v='+Date.now()).then(r=>r.ok?r.json():{entries:[]}).then(d=>renderList(d.entries||[])).catch(()=>renderList([]));
+
+renderChips(); renderToken();
+</script>
+</body>
+</html>
