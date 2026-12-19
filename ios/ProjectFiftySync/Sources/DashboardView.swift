@@ -37,6 +37,8 @@ private struct DashboardWebView: UIViewRepresentable {
         // survives app restarts the same way it does in Safari.
         config.websiteDataStore = .default()
         config.allowsInlineMediaPlayback = true
+        // Let recorded video play back in the page without tapping first.
+        config.mediaTypesRequiringUserActionForPlayback = []
 
         let webView = WKWebView(frame: .zero, configuration: config)
         webView.navigationDelegate = context.coordinator
@@ -128,6 +130,15 @@ private struct DashboardWebView: UIViewRepresentable {
                 return .cancel
             }
             return .allow
+        }
+
+        /// Camera and microphone for the dashboard's own pages (Letters to
+        /// Fifty records video, the journal can listen). Granted for this
+        /// site only; anything else is refused. iOS still asks once, the
+        /// first time, using the camera/microphone text in Info.plist.
+        @available(iOS 15.0, *)
+        func webView(_ webView: WKWebView, requestMediaCapturePermissionFor origin: WKSecurityOrigin, initiatedByFrame frame: WKFrameInfo, type: WKMediaCaptureType, decisionHandler: @escaping (WKPermissionDecision) -> Void) {
+            decisionHandler(origin.host == url.host ? .grant : .deny)
         }
 
         /// `target="_blank"` links and `window.open` arrive here instead of

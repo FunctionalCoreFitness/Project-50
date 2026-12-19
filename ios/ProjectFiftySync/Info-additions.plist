@@ -11,6 +11,12 @@
     <key>NSHealthShareUsageDescription</key>
     <string>Project 50 Sync reads your daily health and fitness data to keep your training dashboard up to date.</string>
 
+    <key>NSCameraUsageDescription</key>
+    <string>Project 50 uses the camera to record your Letters to Fifty.</string>
+
+    <key>NSMicrophoneUsageDescription</key>
+    <string>Project 50 uses the microphone for your Letters to Fifty and journal updates.</string>
+
     <key>UIBackgroundModes</key>
     <array>
         <string>processing</string>

@@ -118,6 +118,7 @@
         <div class="rec-dot" id="recDot">0:00</div>
       </div>
       <button class="recbtn hide" id="recBtn" aria-label="Record"></button>
+      <input type="file" id="nativeCam" accept="video/*" capture="user" class="hide">
       <div class="hint" id="recHint" style="text-align:center;margin-top:8px">Up to 3 minutes.</div>
       <div class="row hide" id="reviewRow"><button class="ghost" id="retake">Retake</button><button id="sealVideo">Seal it</button></div>
     </div>
@@ -265,12 +266,25 @@ function pickMime(){
   const opts=['video/mp4;codecs=avc1,mp4a.40.2','video/mp4','video/webm;codecs=vp9,opus','video/webm;codecs=vp8,opus','video/webm'];
   return (window.MediaRecorder&&opts.find(m=>MediaRecorder.isTypeSupported(m)))||'';
 }
+// Fallback: the phone's own camera app. Used when this page can't record by itself
+// (e.g. inside the Project 50 app before its camera update). Files are bigger, so keep it short.
+const MAX_NATIVE_MB=90; let recSeconds=null;
+function useNativeCamera(){ $('nativeCam').value=''; $('nativeCam').click(); }
+$('nativeCam').onchange=()=>{
+  const f=$('nativeCam').files&&$('nativeCam').files[0]; if(!f) return;
+  if(f.size>MAX_NATIVE_MB*1048576){ status('sealStatus',`That video is ${(f.size/1048576).toFixed(0)} MB. Keep it under about a minute and a half (${MAX_NATIVE_MB} MB) and try again.`,'err'); return; }
+  recBlob=f; recMime=f.type||'video/quicktime'; recSeconds=null;
+  const v=$('review'); v.src=URL.createObjectURL(f); v.onloadedmetadata=()=>{ if(isFinite(v.duration)) recSeconds=Math.round(v.duration); };
+  show('camIdle',false); show('live',false); show('review'); show('recBtn',false); show('reviewRow');
+  $('recHint').textContent=`${(f.size/1048576).toFixed(1)} MB. Watch it back, then seal it.`;
+  $('sealStatus').className='status';
+};
 $('camOn').onclick=async()=>{
-  if(!navigator.mediaDevices||!window.MediaRecorder){ status('sealStatus',"This browser can't record video. Open this page in Safari, or write a letter instead.",'err'); return; }
+  if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia||!window.MediaRecorder){ useNativeCamera(); return; }
   try{
     stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:'user',width:{ideal:960},height:{ideal:720}},audio:true});
     $('live').srcObject=stream; show('camIdle',false); show('recBtn');
-  }catch(e){ status('sealStatus',"Couldn't open the camera ("+e.name+"). Check camera permission for this site, or open it in Safari.",'err'); }
+  }catch(e){ useNativeCamera(); }
 };
 const fmtT=s=>`${Math.floor(s/60)}:${String(Math.floor(s%60)).padStart(2,'0')}`;
 $('recBtn').onclick=()=>{
@@ -283,13 +297,16 @@ $('recBtn').onclick=()=>{
     recMime=(rec.mimeType||recMime||'video/mp4').split(';')[0];
     recBlob=new Blob(chunks,{type:recMime});
     $('review').src=URL.createObjectURL(recBlob);
+    recSeconds=Math.round((Date.now()-t0)/1000);
     show('live',false); show('review'); show('recBtn',false); show('reviewRow');
     $('recHint').textContent=`${fmtT((Date.now()-t0)/1000)} · ${(recBlob.size/1048576).toFixed(1)} MB. Watch it back, then seal it.`;
   };
   rec.start(1000); t0=Date.now(); $('recBtn').classList.add('on'); $('recDot').classList.add('on');
   tick=setInterval(()=>{ const s=(Date.now()-t0)/1000; $('recDot').textContent=fmtT(s); if(s>=MAX_SECONDS) rec.stop(); },250);
 };
-$('retake').onclick=()=>{ recBlob=null; show('review',false); show('live'); show('recBtn'); show('reviewRow',false); $('recHint').textContent='Up to 3 minutes.'; $('sealStatus').className='status'; };
+$('retake').onclick=()=>{ recBlob=null; recSeconds=null; show('review',false);
+  if(!stream){ show('reviewRow',false); show('camIdle'); show('live'); $('recHint').textContent='Up to 3 minutes.'; return; }
+  show('live'); show('recBtn'); show('reviewRow',false); $('recHint').textContent='Up to 3 minutes.'; $('sealStatus').className='status'; };
 
 async function sealLetter(bytes, meta){
   const id=new Date().toISOString().replace(/[-:T]/g,'').slice(0,14)+'-'+Math.random().toString(36).slice(2,6);
@@ -306,7 +323,7 @@ async function sealLetter(bytes, meta){
 $('sealVideo').onclick=async()=>{
   if(!recBlob) return; $('sealVideo').disabled=true; $('retake').disabled=true;
   try{
-    await sealLetter(new Uint8Array(await recBlob.arrayBuffer()),{kind:'video',mime:recMime,seconds:Math.round((Date.now()-t0)/1000)});
+    await sealLetter(new Uint8Array(await recBlob.arrayBuffer()),{kind:'video',mime:recMime,seconds:recSeconds});
     status('sealStatus','Sealed ✓ See you in 2028.','ok'); $('retake').onclick(); $('sealStatus').className='status show ok';
   }catch(e){ status('sealStatus','Not sealed: '+e.message+' Your video is still here, try again.','err'); }
   finally{ $('sealVideo').disabled=false; $('retake').disabled=false; }
