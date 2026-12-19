@@ -136,6 +136,23 @@
   .labs-lock-rem{display:flex;align-items:center;gap:6px;font-size:.8rem;color:var(--muted);margin-top:8px}
   .labs-lock-err{font-size:.82rem;color:var(--red);margin-top:6px;min-height:1em}
   .labs-relock{background:none;border:none;color:var(--steel);font-size:.82rem;cursor:pointer;padding:0;margin-left:4px}
+  /* Fifty's weekly recap */
+  .rc-card{display:flex;gap:16px;background:var(--navy);color:#eef1f6;border-radius:8px;padding:18px}
+  .rc-grade{flex:0 0 86px;width:86px;height:86px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#24354f;border:3px solid var(--steel)}
+  .rc-gk{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.14em;font-size:.62rem;color:#9fb0c6}
+  .rc-gv{font-family:'Bebas Neue',sans-serif;font-size:2.4rem;line-height:1}
+  .rc-g-Ap,.rc-g-A{border-color:#7ee0a0;color:#7ee0a0}.rc-g-B{border-color:#f0c674;color:#f0c674}.rc-g-C,.rc-g-D,.rc-g-F{border-color:#e08a8a;color:#e08a8a}
+  .rc-heavy{border-color:#7fb2e6}
+  .rc-body{flex:1;min-width:0}
+  .rc-body p{font-size:.95rem;line-height:1.5;color:#dce2ec;margin:0 0 8px}
+  .rc-body p.rc-lead{font-size:1.08rem;color:#fff;font-weight:500}
+  .rc-sign{font-family:'Barlow Condensed',sans-serif;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem;color:var(--steel);font-weight:600}
+  .rc-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}
+  .rc-stat{border:1px solid var(--line);border-radius:4px;padding:8px 10px;background:#fff}
+  .rc-k{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.06em;font-size:.7rem;font-weight:600;color:var(--muted)}
+  .rc-v{font-family:'Bebas Neue',sans-serif;font-size:1.4rem;line-height:1.1}
+  .rc-copy{margin-top:10px;font-family:'Barlow Condensed',sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:.85rem;background:transparent;color:var(--navy);border:1px solid var(--navy);border-radius:3px;padding:8px 14px;cursor:pointer}
+  @media(max-width:560px){.rc-card{flex-direction:column;align-items:center;text-align:left}.rc-body{width:100%}.rc-stats{grid-template-columns:repeat(2,1fr)}}
   /* Fifty: the character */
   .fy-wrap{display:flex;gap:18px;align-items:center}
   .fy-char{flex:0 0 190px;background:linear-gradient(#f3f1ea,#ebe8de);border:1px solid var(--line);border-radius:6px;padding:8px 6px 0;cursor:pointer;-webkit-tap-highlight-color:transparent}
@@ -1215,6 +1232,7 @@ function render(d){
     (d.calendar?`<a href="#calendar">Calendar</a>`:'') +
     (d.content_bank?`<a href="#contentbank">Content Bank</a>`:'') +
     `<a href="#fifty">Fifty</a>` +
+    `<a href="#recap">Recap</a>` +
     `<a href="#journey">Journey</a>` +
     (d.race_ladder?`<a href="#raceladder">Race Ladder</a>`:'') +
     (d.race_history?`<a href="#racehistory">Race History</a>`:'') +
@@ -2278,9 +2296,10 @@ function render(d){
   const todayHtml = buildTodayCard(d, window.__LOG__, project50, scoreClass);
   let journeyHtml=''; try{ journeyHtml = buildJourney(d, window.__LOG__, dLeft); }catch(e){ console.warn('journey', e); }
   let fiftyHtml=''; try{ fiftyHtml = buildFifty(d, window.__LOG__, dLeft); }catch(e){ console.warn('fifty', e); }
+  let recapHtml=''; try{ recapHtml = buildRecap(d, window.__LOG__); }catch(e){ console.warn('recap', e); }
 
   document.getElementById('main').innerHTML =
-    todayHtml + fiftyHtml + journeyHtml + focusHtml + scoreBlockHtml + gaugeHtml + html + pubHtml + calHtml + cbHtml + phHtml + rlHtml + rhHtml + miHtml + fuHtml + trHtml + coHtml + rcHtml + nuHtml + locHtml + winsHtml;
+    todayHtml + fiftyHtml + recapHtml + journeyHtml + focusHtml + scoreBlockHtml + gaugeHtml + html + pubHtml + calHtml + cbHtml + phHtml + rlHtml + rhHtml + miHtml + fuHtml + trHtml + coHtml + rcHtml + nuHtml + locHtml + winsHtml;
 
   // ---- Checkable to-do / B-roll items (per-device, localStorage) ----
   const mainEl=document.getElementById('main');
@@ -2503,6 +2522,118 @@ async function p50UnlockLabs(){
 }
 function p50LockLabs(){ LabsLock.store.clear(); location.reload(); }
 try{ if(sessionStorage.getItem('p50_scroll')==='labs'){ sessionStorage.removeItem('p50_scroll'); setTimeout(()=>{ const e=document.getElementById('labs'); e&&e.scrollIntoView(); },600); } }catch(e){}
+
+// ===================== FIFTY'S WEEKLY RECAP =====================
+// Every Sunday Fifty wraps the week in his own voice: sessions, miles, the long
+// run, the map, the journal. Monday still shows that wrap; Tuesday to Saturday
+// it's a running "so far". Days before the journey's fresh start don't count.
+function recapWeek(d, log){
+  if(!log||!Array.isArray(log.weeks)) return null;
+  const order=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+  const now=new Date(); const t0=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+  const dow=(t0.getDay()+6)%7;                       // Mon=0 … Sun=6
+  const full = dow===6 || dow===0;                   // Sunday wrap, still shown Monday
+  const monday=new Date(t0); monday.setDate(t0.getDate()-dow-(dow===0?7:0));
+  const ps=d.athlete&&(d.athlete.program_start||d.athlete.project_start);
+  const startOf=w=>{ const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(w.week_start||''); if(m) return new Date(+m[1],+m[2]-1,+m[3]);
+    if(ps&&w.week){ const p=new Date(ps+'T00:00:00'); return new Date(p.getFullYear(),p.getMonth(),p.getDate()+(w.week-1)*7); } return null; };
+  const wk=log.weeks.find(w=>{ const s=startOf(w); return s&&s.getTime()===monday.getTime(); });
+  if(!wk) return null;
+  const next=log.weeks.find(w=>{ const s=startOf(w); return s&&s.getTime()===monday.getTime()+7*864e5; });
+  const fsm=/^(\d{4})-(\d{2})-(\d{2})$/.exec(typeof JOURNEY_FRESH_START==='string'?JOURNEY_FRESH_START:'');
+  const fresh=fsm?new Date(+fsm[1],+fsm[2]-1,+fsm[3]):null;
+  const days=wk.days||wk.deload_days||{};
+  let planned=0, done=0, miPlan=0, miDone=0, counted=0, longDay=null, skipped=[];
+  order.forEach((k,i)=>{
+    const day=days[k]; if(!day) return;
+    const dt=new Date(monday.getFullYear(),monday.getMonth(),monday.getDate()+i);
+    if(fresh&&dt<fresh) return;                       // before the clean slate
+    if(dt>t0) return;                                 // hasn't happened yet
+    counted++; planned++; const mi=+day.mileage||0;
+    if(mi>0) miPlan+=mi;
+    if(day.done){ done++; miDone+=mi; } else if(dt<t0) skipped.push(day.day_full||k);
+    if(k==='Sun'&&mi>0) longDay={done:!!day.done, mi, plan:(day.plan||[])[0]||''};
+  });
+  const sunday=new Date(monday); sunday.setDate(monday.getDate()+6);
+  const jr=((window.__JOURNAL__&&window.__JOURNAL__.entries)||[]).filter(e=>{ const dt=new Date(e.date+'T12:00:00'); return dt>=monday&&dt<=new Date(sunday.getTime()+864e5); });
+  const nextDays=next?(next.days||next.deload_days||{}):{};
+  const nextLong=nextDays.Sun&&+nextDays.Sun.mileage>0?+nextDays.Sun.mileage:null;
+  return {wk, monday, sunday, full, planned, done, miPlan:Math.round(miPlan*10)/10, miDone:Math.round(miDone*10)/10, counted, longDay, skipped, journal:jr,
+          nextMiles:next&&next.weekly_mileage, nextLong, nextPhase:next&&next.phase};
+}
+function buildRecap(d, log){
+  const r=recapWeek(d, log); if(!r) return '';
+  const fmtD=dt=>dt.toLocaleDateString('en-US',{month:'short',day:'numeric'});
+  const f1=x=>(Math.round(x*10)/10).toLocaleString();
+  const pct = r.planned ? r.done/r.planned : null;
+  const grade = pct===null ? '—' : pct>=.95?'A+':pct>=.85?'A':pct>=.7?'B':pct>=.5?'C':pct>0?'D':'F';
+  // a hard week in real life changes the tone: no heckling
+  const heavy = r.journal.some(e=>/\b(death|died|passed away|passing|funeral|grief|griev|somber|loss|lost (my|our|her|him)|hospital|rip)\b/i.test(e.text||''));
+  const L=[];
+  if(r.counted===0){
+    L.push(`Clean slate this week. The fresh start kicked in on ${fmtD(new Date(JOURNEY_FRESH_START+'T12:00:00'))}, so I'm grading you from there. First real report card drops Sunday.`);
+  } else if(heavy){
+    L.push(`Rough week, Omar. You showed up anyway, and that counts more than any number on this page. ${r.done} of ${r.planned} session${r.planned===1?'':'s'} done${r.full?'':' so far'}. I'm proud of you.`);
+  } else if(grade==='A+'||grade==='A'){
+    L.push(`${r.done} for ${r.planned}. ${grade}. That's a man training for a hundred miles. I'd high-five you but I'm a drawing.`);
+  } else if(grade==='B'){
+    L.push(`${r.done} of ${r.planned} sessions. Solid B. Respectable. Moab doesn't hand out participation medals, though, so let's find that A.`);
+  } else if(grade==='C'){
+    L.push(`${r.done} of ${r.planned}. A C, Omar. You coach people for a living. What would you tell a client with this week?`);
+  } else {
+    L.push(`${r.done} of ${r.planned} sessions${r.full?'':' so far'}. I've been on the couch so long it's got my shape. Let's go.`);
+  }
+  if(r.miPlan>0){
+    const gap=r.miPlan-r.miDone;
+    L.push(r.miDone>=r.miPlan ? `${f1(r.miDone)} miles logged, every one the plan asked for.` :
+      heavy ? `${f1(r.miDone)} of ${f1(r.miPlan)} planned miles. The miles will be there when you're ready.` :
+      `${f1(r.miDone)} of ${f1(r.miPlan)} planned miles. ${f1(gap)} miles left on the table${r.full?'':', and there\'s still time'}.`);
+  }
+  if(r.longDay){
+    L.push(r.longDay.done ? `Long run: ${f1(r.longDay.mi)} miles, done. That's the one that builds the hundred.` :
+      r.full ? (heavy ? `The ${f1(r.longDay.mi)}-mile long run can wait for a better week.` : `The ${f1(r.longDay.mi)}-mile long run didn't get logged. That's the one session I'd never skip.`) : '');
+  } else if(!r.full){
+    const sun=(r.wk.days||{}).Sun; if(sun&&+sun.mileage>0) L.push(`Sunday's the big one: ${f1(+sun.mileage)} miles. Fuel early, start slow.`);
+  }
+  if(r.journal.length && !heavy) L.push(`${r.journal.length} journal update${r.journal.length>1?'s':''} this week. Keep talking to me, I like the story.`);
+  else if(!r.journal.length && r.counted>0) L.push(`Zero journal updates. I'm writing your documentary here, give me something to work with.`);
+  // the map
+  if(typeof jrMiles==='function'){
+    const {done}=jrMiles(d,log); const cum=jrCum(); let nxt=null;
+    for(let i=0;i<JOURNEY_ROUTE.length;i++){ if(JOURNEY_ROUTE[i][3]&&cum[i]>done){ nxt={n:JOURNEY_ROUTE[i][0],mi:Math.round(cum[i]-done)}; break; } }
+    if(nxt) L.push(`On the map: ${nxt.mi} miles out from ${nxt.n}.`);
+  }
+  if(r.full && r.nextMiles) L.push(`Next week: ${r.nextMiles} miles${r.nextLong?`, long run ${r.nextLong}`:''}${r.nextPhase?` (${r.nextPhase})`:''}. ${heavy?'Take what you need from it.':'See you out there.'}`);
+  const lines=L.filter(Boolean);
+  const copyText=`Fifty's ${r.full?'weekly recap':'week so far'}, week ${r.wk.week} (${fmtD(r.monday)} to ${fmtD(r.sunday)})${heavy?'':`\nGrade: ${grade}`}\n\n`+lines.join('\n');
+  window.__RECAP_TEXT__=copyText;
+  const chip=(k,v)=>`<div class="rc-stat"><div class="rc-k">${k}</div><div class="rc-v">${v}</div></div>`;
+  return `
+    <section id="recap">
+      <div class="sec-head"><div class="sec-title">${r.full?"Fifty's Weekly Recap":'This Week So Far'}</div>
+        <div class="sec-meta">Week ${r.wk.week} · ${fmtD(r.monday)}–${fmtD(r.sunday)}${r.full?'':'<br>Full recap Sunday'}</div></div>
+      <div class="rc-card">
+        <div class="rc-grade ${heavy?'rc-heavy':'rc-g-'+grade.replace('+','p')}"><div class="rc-gk">${heavy?'This week':'Grade'}</div><div class="rc-gv">${heavy?'💙':grade}</div></div>
+        <div class="rc-body">
+          ${lines.map((t,i)=>`<p${i===0?' class="rc-lead"':''}>${t}</p>`).join('')}
+          <div class="rc-sign">— Fifty</div>
+        </div>
+      </div>
+      <div class="rc-stats">
+        ${chip('Sessions',`${r.done}/${r.planned}`)}
+        ${chip('Miles',r.miPlan?`${f1(r.miDone)}/${f1(r.miPlan)}`:'—')}
+        ${chip('Journal',r.journal.length)}
+        ${chip('Next week',r.nextMiles?r.nextMiles+' mi':'—')}
+      </div>
+      <button type="button" class="rc-copy" onclick="p50CopyRecap(this)">Copy recap</button>
+    </section>`;
+}
+function p50CopyRecap(btn){
+  const t=window.__RECAP_TEXT__||''; const done=()=>{ btn.textContent='Copied ✓'; setTimeout(()=>btn.textContent='Copy recap',1800); };
+  if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(done).catch(()=>fallback());
+  else fallback();
+  function fallback(){ const a=document.createElement('textarea'); a.value=t; document.body.appendChild(a); a.select(); try{document.execCommand('copy');done();}catch(e){} a.remove(); }
+}
 
 // ===================== JOURNEY MAP =====================
 // Every training mile you log as done moves Fifty along the road from
