@@ -168,7 +168,13 @@
   .fy-chip{font-size:.78rem;background:#fff;border:1px solid var(--line);border-radius:14px;padding:3px 10px;color:var(--ink)}
   .fy-chip b{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.05em;font-size:.72rem;color:var(--muted);margin-right:3px}
   .fy-chip i{font-style:normal;color:var(--green)}
-  .fy-note{font-size:.8rem;color:var(--muted);margin-top:12px}
+  .fy-note{font-size:.8rem;color:var(--muted);margin-top:12px;line-height:1.45}
+  .fy-note b{color:var(--ink);font-weight:600}
+  .fy-today{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.08em;font-size:.7rem;font-weight:600;color:var(--muted);margin:0 0 6px}
+  .fy-chip small{color:var(--muted);font-size:.7rem}
+  .fy-char{background:radial-gradient(ellipse at 50% 30%,#2a3d5e,#101a2c 75%)!important;border-color:#24344f!important}
+  .rc-av{display:inline-block;width:30px;height:30px;border-radius:50%;overflow:hidden;vertical-align:middle;margin-right:6px;background:#24354f;border:1.5px solid var(--steel)}
+  .rc-av svg{width:100%;height:100%;display:block}
   @media(max-width:560px){
     .fy-wrap{flex-direction:column;align-items:stretch}
     .fy-char{flex:none;width:170px;align-self:center}
@@ -789,6 +795,7 @@
 </header>
 
 <script src="labs-lock.js"></script>
+<script src="fifty.js"></script>
 <nav><div class="wrap"><div class="navrow" id="navrow"></div></div></nav>
 
 <main class="wrap" id="main"><p style="padding:40px 0;color:var(--muted)">Loading dashboard…</p></main>
@@ -2616,7 +2623,7 @@ function buildRecap(d, log){
         <div class="rc-grade ${heavy?'rc-heavy':'rc-g-'+grade.replace('+','p')}"><div class="rc-gk">${heavy?'This week':'Grade'}</div><div class="rc-gv">${heavy?'💙':grade}</div></div>
         <div class="rc-body">
           ${lines.map((t,i)=>`<p${i===0?' class="rc-lead"':''}>${t}</p>`).join('')}
-          <div class="rc-sign">— Fifty</div>
+          <div class="rc-sign">${(()=>{ try{ const st=FiftyState.derive(d,log,window.__LIVE__,window.__HIST__,window.__JOURNAL__); return `<span class="rc-av">${FiftyRig.svg({...st.params, view:'bust'})}</span>`; }catch(e){ return ''; } })()}— Fifty</div>
         </div>
       </div>
       <div class="rc-stats">
@@ -2729,8 +2736,10 @@ function buildJourney(d, log, daysTo50){
     ${plan>0&&!arrived?`<g><line x1="${px.toFixed(1)}" y1="${(py-14).toFixed(1)}" x2="${px.toFixed(1)}" y2="${(py+14).toFixed(1)}" stroke="#c89031" stroke-width="3" stroke-linecap="round"/>
       <text x="${px.toFixed(1)}" y="${(py+28).toFixed(1)}" text-anchor="middle" font-family="Barlow Condensed, sans-serif" font-size="12" font-weight="700" fill="#a8741f">PLAN</text></g>`:''}
     <g transform="translate(${fx.toFixed(1)},${fy.toFixed(1)})">
-      <circle r="15" fill="#16243a" stroke="#fff" stroke-width="2.5"/>
-      <text y="5" text-anchor="middle" font-family="Bebas Neue, sans-serif" font-size="15" fill="#fff">50</text>
+      <clipPath id="jrFace"><circle r="15"/></clipPath>
+      <circle r="15" fill="#16243a"/>
+      ${(()=>{ try{ const st=FiftyState.derive(d,log,window.__LIVE__,window.__HIST__,window.__JOURNAL__); return `<g clip-path="url(#jrFace)">${FiftyRig.svg({...st.params, view:'bust', place:{x:-15,y:-15,size:30}})}</g>`; }catch(e){ return '<text y="5" text-anchor="middle" font-family="Bebas Neue, sans-serif" font-size="15" fill="#fff">50</text>'; } })()}
+      <circle r="15" fill="none" stroke="#fff" stroke-width="2.5"/>
     </g>
   </svg>`;
 
@@ -2790,147 +2799,13 @@ function fiftyActivity(d, log){
 const fiftyDaysSince=dt=>{ if(!dt) return null; const n=new Date(); const t0=new Date(n.getFullYear(),n.getMonth(),n.getDate()); return Math.round((t0-new Date(dt.getFullYear(),dt.getMonth(),dt.getDate()))/864e5); };
 const fClamp=(x,a,b)=>Math.max(a,Math.min(b,x));
 
-function fiftySvg(shape, mood){
-  // Realistic build: sloped trapezius into rounded shoulders, tapered torso,
-  // muscled arms and legs (a BJJ guy who runs trails), fitted shirt with folds.
-  // Motion is breathing only.
-  const cx=100, uid='f'+Math.random().toString(36).slice(2,7);
-  const belly=Math.max(0,(shape.bw-24));                 // 0 (lean) … ~32 (heavy)
-  const sw=36+Math.max(0,shape.sw-30)*0.6;               // shoulder half-width, follows lean mass
-  const cw=sw-4;                                         // chest at the armpits
-  const bw=26+belly*0.42, hw=27+belly*0.22;              // waist and hips follow weight and body fat
-  const sitting=mood==='couch', oy=sitting?34:0, T=y=>y+oy;
-  const skinG=`url(#${uid}sk)`, skinD='#8a5a3b', shoe='#2b3644';
-  const breathe=`<animateTransform attributeName="transform" type="translate" values="0 0;0 -${mood==='huff'?1.5:0.8};0 0" dur="${mood==='huff'?'1.3s':'3.8s'}" repeatCount="indefinite"/>`;
-  const shrug = mood==='huff' ? -2 : 0;                  // shoulders ride up when he's gassed
-
-  // ---- arm (upper arm, elbow, forearm, hand), drawn from the shoulder joint ----
-  const arm=(side)=>{
-    const x=cx+side*(sw-5), y=T(93+shrug);
-    let a1=side*-5, a2=side*7;
-    if(mood==='celebrate'){ a1=side*-160; a2=side*-10; }
-    if(sitting){ a1=side*-8; a2=side*58; }
-    if(mood==='huff'){ a1=side*-7; a2=side*12; }
-    const s=side; // mirror detail so muscles sit on the outside
-    return `<g transform="translate(${x},${y}) rotate(${a1})">
-      <path d="M${-9*s} -4 C${-11*s} 8 ${-9.5*s} 22 ${-6.5*s} 40 L${6*s} 40 C${8*s} 24 ${9.5*s} 10 ${8.5*s} -4 Z" fill="${skinG}"/>
-      <path d="M${-3*s} 12 C${-1*s} 20 ${-1*s} 28 ${-3*s} 34" stroke="${skinD}" stroke-width="1" fill="none" opacity=".35"/>
-      <path d="M${-10*s} -6 C${-12*s} 4 ${-11*s} 12 ${-8.5*s} 18 Q0 21 ${8.5*s} 16 C${10*s} 8 ${10*s} 0 ${8.5*s} -6 Q0 -10 ${-10*s} -6Z" fill="${skinG}"/>
-      <path d="M${-8.5*s} 17 Q${-2*s} 21 ${6*s} 17" stroke="${skinD}" stroke-width="1" fill="none" opacity=".4"/>
-      <g transform="translate(0,39) rotate(${a2})">
-        <path d="M${-6.6*s} 0 C${-8*s} 10 ${-6.5*s} 24 ${-4.2*s} 34 L${4*s} 34 C${5.2*s} 22 ${6.4*s} 10 ${5.8*s} 0 Z" fill="${skinG}"/>
-        <path d="M-4.6 33 C-6 37 -6.2 43 -3.8 47 Q0 50 3.6 47 C5.6 43 5.2 37 4.2 33 Z" fill="${skinG}"/>
-        <path d="M${4.4*s} 35 q${2.6*s} 4 ${1*s} 8" stroke="${skinD}" stroke-width="1" fill="none" opacity=".5"/>
-      </g></g>`;
-  };
-
-  // ---- legs: thigh, knee, calf, ankle, trainers ----
-  const leg=(side)=>{
-    const s=side, x=cx+side*11.5;
-    return `<g transform="translate(${x},160) rotate(${-side*1.5})">
-      <path d="M${-12.5*s} 0 C${-13.5*s} 20 ${-11*s} 40 ${-7.5*s} 58 C${-9.5*s} 68 ${-10*s} 80 ${-7*s} 96 C${-6*s} 104 ${-5*s} 108 ${-4.6*s} 112 L${4.4*s} 112 C${4.2*s} 104 ${5.4*s} 92 ${6.5*s} 80 C${7.5*s} 70 ${7*s} 64 ${6.8*s} 58 C${9.5*s} 42 ${11*s} 20 ${10.5*s} 0 Z" fill="${skinG}"/>
-      <path d="M${-4*s} 56 Q0 60 ${4*s} 56" stroke="${skinD}" stroke-width="1" fill="none" opacity=".45"/>
-      <path d="M${-8*s} 70 C${-9*s} 78 ${-8*s} 86 ${-6*s} 92" stroke="${skinD}" stroke-width="1" fill="none" opacity=".3"/>
-      <path d="M${-7*s} 110 C${-8*s} 116 ${-8*s} 120 ${-7*s} 122 L${14*s} 122 C${15*s} 118 ${11*s} 114 ${6*s} 111 Z" fill="${shoe}"/>
-      <path d="M${-7.5*s} 122.5 H${14.5*s}" stroke="#e9ecef" stroke-width="2.2" stroke-linecap="round"/>
-    </g>`;
-  };
-  const legs = sitting ? `
-      <path d="M${cx-25} ${T(166)} h22 v14 h-22z M${cx+3} ${T(166)} h22 v14 h-22z" fill="${skinG}"/>
-      <path d="M${cx-22} 214 C${cx-24} 230 ${cx-22} 246 ${cx-19} 258 h11 C${cx-7} 246 ${cx-6} 230 ${cx-8} 214Z M${cx+8} 214 C${cx+6} 230 ${cx+7} 246 ${cx+8} 258 h11 C${cx+22} 246 ${cx+24} 230 ${cx+22} 214Z" fill="${skinG}"/>
-      <path d="M${cx-23} 256 h17 q4 2 4 6 v2 h-22z M${cx+6} 256 h17 q4 2 4 6 v2 h-22z" fill="${shoe}"/>`
-    : leg(-1)+leg(1);
-  const shorts = sitting
-    ? `<path d="M${cx-hw-2} ${T(160)} L${cx+hw+2} ${T(160)} C${cx+hw+5} ${T(170)} ${cx+hw+5} ${T(176)} ${cx+hw+4} ${T(180)} L${cx-hw-4} ${T(180)} C${cx-hw-5} ${T(176)} ${cx-hw-5} ${T(170)} ${cx-hw-2} ${T(160)}Z" fill="url(#${uid}st)"/>`
-    : `<path d="M${cx-hw-1} 156 C${cx-hw-3} 166 ${cx-hw-5} 178 ${cx-hw-6} 188 Q${cx-hw/2-2} 191 ${cx-2} 188 L${cx} 176 L${cx+2} 188 Q${cx+hw/2+2} 191 ${cx+hw+6} 188 C${cx+hw+5} 178 ${cx+hw+3} 166 ${cx+hw+1} 156 Z" fill="url(#${uid}st)" transform="translate(0,${0}) scale(1,1)"/>
-       <path d="M${cx-hw-5} 184 l9 4 M${cx+hw+5} 184 l-9 4" stroke="#22395c" stroke-width="1" opacity=".7"/>`;
-
-  // ---- torso: neck, traps, rounded delts, chest, waist, hem ----
-  const y0=T(76+shrug);
-  const torso=`
-    <path d="M${cx-11} ${y0-2} C${cx-16} ${y0+4} ${cx-sw+6} ${y0+6} ${cx-sw} ${y0+12}
-             C${cx-sw-5} ${y0+15} ${cx-sw-6} ${y0+26} ${cx-cw} ${y0+33}
-             C${cx-cw-1} ${y0+44} ${cx-bw-1} ${y0+52} ${cx-bw} ${y0+64}
-             C${cx-bw+1} ${y0+76} ${cx-hw-1} ${y0+82} ${cx-hw-2} ${y0+90}
-             Q${cx} ${y0+95} ${cx+hw+2} ${y0+90}
-             C${cx+hw+1} ${y0+82} ${cx+bw-1} ${y0+76} ${cx+bw} ${y0+64}
-             C${cx+bw+1} ${y0+52} ${cx+cw+1} ${y0+44} ${cx+cw} ${y0+33}
-             C${cx+sw+6} ${y0+26} ${cx+sw+5} ${y0+15} ${cx+sw} ${y0+12}
-             C${cx+sw-6} ${y0+6} ${cx+16} ${y0+4} ${cx+11} ${y0-2} Z" fill="${skinG}"/>
-    <path d="M${cx-sw+3} ${y0+14} Q${cx-sw/2} ${y0+20} ${cx-6} ${y0+16} M${cx+sw-3} ${y0+14} Q${cx+sw/2} ${y0+20} ${cx+6} ${y0+16}" stroke="${skinD}" stroke-width="1" fill="none" opacity=".35"/>
-    <path d="M${cx-15} ${y0+1}
-             C${cx-17} ${y0+14} ${cx-cw+4} ${y0+30} ${cx-cw+0.5} ${y0+37}
-             C${cx-cw-0.5} ${y0+46} ${cx-bw-1} ${y0+53} ${cx-bw} ${y0+64}
-             C${cx-bw+1} ${y0+76} ${cx-hw-1} ${y0+82} ${cx-hw-2} ${y0+90}
-             Q${cx} ${y0+95} ${cx+hw+2} ${y0+90}
-             C${cx+hw+1} ${y0+82} ${cx+bw-1} ${y0+76} ${cx+bw} ${y0+64}
-             C${cx+bw+1} ${y0+53} ${cx+cw+0.5} ${y0+46} ${cx+cw-0.5} ${y0+37}
-             C${cx+cw-4} ${y0+30} ${cx+17} ${y0+14} ${cx+15} ${y0+1}
-             L${cx+10} ${y0+1} Q${cx} ${y0+12} ${cx-10} ${y0+1} Z" fill="url(#${uid}sh)"/>
-    <ellipse cx="${cx-bw*0.15}" cy="${y0+62}" rx="${bw*0.8}" ry="${14+belly*0.4}" fill="url(#${uid}bl)" opacity="${0.5+belly*0.012}"/>
-    <path d="M${cx-cw+4} ${y0+30} Q${cx-6} ${y0+40} ${cx-3} ${y0+36} M${cx+cw-4} ${y0+30} Q${cx+6} ${y0+40} ${cx+3} ${y0+36}" stroke="#0e1828" stroke-width="1" fill="none" opacity=".45"/>
-    <path d="M${cx-bw+5} ${y0+66} Q${cx} ${y0+72+belly*0.15} ${cx+bw-5} ${y0+66}" stroke="#0e1828" stroke-width="1" fill="none" opacity=".4"/>
-    <path d="M${cx-bw+8} ${y0+78} q6 3 10 1 M${cx+bw-8} ${y0+78} q-6 3 -10 1" stroke="#0e1828" stroke-width=".9" fill="none" opacity=".35"/>
-    <path d="M${cx-10} ${y0+1} Q${cx} ${y0+12} ${cx+10} ${y0+1}" stroke="#0f1a2b" stroke-width="1.6" fill="none"/>
-    <text x="${cx+cw*0.5}" y="${y0+30}" text-anchor="middle" font-family="Bebas Neue, sans-serif" font-size="8" fill="#c9d3e2" opacity=".8">P50</text>`;
-
-  // ---- head ----
-  const hy=T(shrug*0.5);
-  const H=y=>y+hy;
-  const eyes = mood==='sleepy'
-    ? `<path d="M90 ${H(43)} q3.5 2 7 0 M103 ${H(43)} q3.5 2 7 0" stroke="#2a1d16" stroke-width="1.6" fill="none" stroke-linecap="round"/>`
-    : `<ellipse cx="93.5" cy="${H(42.5)}" rx="3.4" ry="1.9" fill="#f1ebe3"/><ellipse cx="106.5" cy="${H(42.5)}" rx="3.4" ry="1.9" fill="#f1ebe3"/>
-       <circle cx="93.8" cy="${H(42.6)}" r="1.45" fill="#2a1d16"/><circle cx="106.2" cy="${H(42.6)}" r="1.45" fill="#2a1d16"/>
-       <path d="M90 ${H(41.3)} q3.5 -1.6 7 0 M103 ${H(41.3)} q3.5 -1.6 7 0" stroke="#6b4630" stroke-width=".8" fill="none" opacity=".7"/>`;
-  const brows = `<path d="M89 ${H(mood==='huff'?39:38)} q4.5 -1.6 8.5 ${mood==='couch'?0.8:0} M102.5 ${H(38)} q4.5 -1.6 8.5 ${mood==='huff'?1:0}" stroke="#3b3a3a" stroke-width="2" fill="none" stroke-linecap="round"/>`;
-  const mouth = mood==='huff' ? `<ellipse cx="100" cy="${H(56)}" rx="3" ry="2.5" fill="#4a2318"/>`
-    : mood==='celebrate' ? `<path d="M94.5 ${H(54.5)} q5.5 5 11 0 z" fill="#4a2318"/><path d="M95.5 ${H(54.7)} h9" stroke="#f1ece6" stroke-width="1.2"/>`
-    : mood==='couch' ? `<path d="M95.5 ${H(56)} h9" stroke="#5a3022" stroke-width="1.6" stroke-linecap="round"/>`
-    : `<path d="M95 ${H(55.4)} q5 2 10 0" stroke="#5a3022" stroke-width="1.6" fill="none" stroke-linecap="round"/>`;
-  const head=`
-    <path d="M91.5 ${H(60)} C91 ${H(68)} 90 ${H(74)} 88 ${H(78)} L112 ${H(78)} C110 ${H(74)} 109 ${H(68)} 108.5 ${H(60)} Z" fill="#9b6a47"/>
-    <path d="M92 ${H(66)} Q100 ${H(71)} 108 ${H(66)}" stroke="${skinD}" stroke-width="1" fill="none" opacity=".4"/>
-    <ellipse cx="82.6" cy="${H(46)}" rx="3.1" ry="5.6" fill="${skinG}"/><ellipse cx="117.4" cy="${H(46)}" rx="3.1" ry="5.6" fill="${skinG}"/>
-    <path d="M83 ${H(40)} Q83 ${H(22)} 100 ${H(21)} Q117 ${H(22)} 117 ${H(40)} Q117.5 ${H(56)} 111 ${H(63)} Q105 ${H(68)} 100 ${H(68)} Q95 ${H(68)} 89 ${H(63)} Q82.5 ${H(56)} 83 ${H(40)}Z" fill="${skinG}"/>
-    <path d="M84.5 ${H(49)} Q86 ${H(62)} 92 ${H(66)} Q100 ${H(71)} 108 ${H(66)} Q114 ${H(62)} 115.5 ${H(49)} Q113 ${H(57)} 108 ${H(59.5)} Q100 ${H(61)} 92 ${H(59.5)} Q87 ${H(57)} 84.5 ${H(49)}Z" fill="url(#${uid}bd)"/>
-    <path d="M94 ${H(52.5)} q6 -2.4 12 0 q-6 1.4 -12 0z" fill="#6f6e6c" opacity=".7"/>
-    <path d="M100 ${H(42)} q-1.8 6.5 -3 8.6 q3 1.8 6 0" stroke="${skinD}" stroke-width="1.1" fill="none" opacity=".8"/>
-    ${eyes}${brows}${mouth}
-    <path d="M82 ${H(38.5)} Q82 ${H(19)} 100 ${H(18)} Q118 ${H(19)} 118 ${H(38.5)} Q100 ${H(34)} 82 ${H(38.5)}Z" fill="#1b2a42"/>
-    <path d="M100 ${H(18)} v16" stroke="#0f1a2b" stroke-width=".8" opacity=".6"/>
-    <path d="M86 ${H(37.6)} Q100 ${H(33)} 116 ${H(37)} Q119 ${H(40.5)} 121 ${H(41)} Q101 ${H(39)} 84 ${H(41.5)}Z" fill="#14213a"/>
-    <text x="100" y="${H(31)}" text-anchor="middle" font-family="Bebas Neue, sans-serif" font-size="8.5" fill="#c9d3e2">50</text>`;
-  const sweat = mood==='huff' ? `<path d="M84 ${H(30)} q-2.4 4.4 0 5.6 q2.4 -1.2 0 -5.6z M116.5 ${H(48)} q-2.2 4 0 5 q2.2 -1 0 -5z" fill="#8cbbe8" opacity=".85"/>` : '';
-  const zzz = mood==='sleepy' ? `<text x="124" y="${H(22)}" font-family="Bebas Neue, sans-serif" font-size="13" fill="#4a7ec7" opacity=".8">z<animate attributeName="opacity" values=".2;.9;.2" dur="3s" repeatCount="indefinite"/></text>` : '';
-  const couchBack = sitting ? `<rect x="20" y="126" width="160" height="88" rx="12" fill="#9c8a6e"/><rect x="12" y="168" width="28" height="74" rx="9" fill="#8a7860"/><rect x="160" y="168" width="28" height="74" rx="9" fill="#8a7860"/>` : '';
-  const couchSeat = sitting ? `<rect x="36" y="200" width="128" height="16" rx="6" fill="#b3a083"/><rect x="36" y="214" width="128" height="30" rx="4" fill="#8f7d62"/>` : '';
-  return `<svg viewBox="0 0 200 300" class="fifty-svg" role="img" aria-label="Fifty, ${mood}">
-    <defs>
-      <linearGradient id="${uid}sk" x1="0" x2="1"><stop offset="0" stop-color="#c48e64"/><stop offset=".55" stop-color="#ad774f"/><stop offset="1" stop-color="#8f5e3d"/></linearGradient>
-      <linearGradient id="${uid}sh" x1="0" x2="1"><stop offset="0" stop-color="#2d4467"/><stop offset=".45" stop-color="#1f3253"/><stop offset="1" stop-color="#121f35"/></linearGradient>
-      <radialGradient id="${uid}bl"><stop offset="0" stop-color="#5677aa" stop-opacity=".45"/><stop offset="1" stop-color="#5677aa" stop-opacity="0"/></radialGradient>
-      <linearGradient id="${uid}st" x1="0" x2="1"><stop offset="0" stop-color="#3f5f8c"/><stop offset="1" stop-color="#2a4469"/></linearGradient>
-      <linearGradient id="${uid}bd" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#5f5d5a" stop-opacity=".55"/><stop offset="1" stop-color="#8c8a86" stop-opacity=".85"/></linearGradient>
-    </defs>
-    <ellipse cx="100" cy="${sitting?248:284}" rx="${44+belly*0.3}" ry="5" fill="#000" opacity=".1"/>
-    ${couchBack}
-    ${legs}${sitting?couchSeat:''}${shorts}
-    <g>${breathe}
-      ${sitting?'':arm(1)}${sitting?'':arm(-1)}
-      ${torso}
-      ${head}${sweat}${zzz}
-    </g>
-    ${sitting?arm(1)+arm(-1):''}
-  </svg>`;
-}
-
 function buildFifty(d, log, daysTo50){
   const wt=fiftyMetric(d,'Weight'), bf=fiftyMetric(d,'DEXA Body Fat'), lean=fiftyMetric(d,'Lean Mass'),
         vo2=fiftyMetric(d,'VO2 Max'), sleep=fiftyMetric(d,'Sleep Duration');
   // body: heavier -> wider belly and hips; more lean mass -> broader shoulders
   const w=wt&&wt.value||210, f=bf&&bf.value||22, l=lean&&lean.value||155;
-  const belly=fClamp((f-14)*1.5,0,22) + fClamp((w-195)*0.25,0,10);
-  const shape={ sw: 30+fClamp((l-145)*0.5,0,10), bw: 24+belly, hw: 25+belly*0.45 };
+  // the character: body, outfit and expression all come from the dashboard's data
+  const st = window.FiftyState ? FiftyState.derive(d, log, window.__LIVE__, window.__HIST__, window.__JOURNAL__) : null;
 
   let {last, lastMi}=fiftyActivity(d, log);
   const realSince=fiftyDaysSince(last);
@@ -2956,7 +2831,20 @@ function buildFifty(d, log, daysTo50){
   const f1=x=>(Math.round(x*10)/10).toLocaleString();
 
   const lines=[];
-  // the opener matches his mood
+  // what he says first matches how he looks today
+  if(st){
+    const e=st.params.expression, w2=st.why.expression, td=st.today&&st.today.day;
+    const opener={
+      celebrate: /^milestone/.test(w2) ? `${w2.replace('milestone: ','')}! That one goes in the documentary. Proud of you, Omar.` : `${td?td.mileage:''} miles in the bank today. THAT's what I'm talking about. Moab just got a little nervous.`,
+      satisfied: `Today's session: done. That's another brick in the hundred. Feels good, doesn't it?`,
+      tired: `${w2.charAt(0).toUpperCase()+w2.slice(1)}. I'm running on fumes, Coach. Keep it easy today and get to bed early. That's training too.`,
+      encouraging: `Yesterday slipped past us. No guilt, just today. Let's get this one in the book.`,
+      determined: /big session/.test(w2) ? `Big one on the plan today. I'm locked in. Fuel up and let's go to work.` : `${w2.charAt(0).toUpperCase()+w2.slice(1)}. Legs are talking, and we keep going anyway.`,
+      confident: `${w2.charAt(0).toUpperCase()+w2.slice(1)}. I feel good, old man. Let's use it.`,
+      relaxed: `Steady day. Show up, do the work, go home. That's how fifty gets built.`
+    }[e];
+    if(opener) lines.push(opener);
+  }
   ({
     celebrate:()=>lines.push(`${f1(lastMi)} miles! THAT's what I'm talking about. Moab just got a little nervous.`),
     sleepy:()=>lines.push(`${f1(sleepH)} hours of sleep? I'm running on fumes here, Coach. Lights out early tonight. That's training too.`),
@@ -2979,25 +2867,40 @@ function buildFifty(d, log, daysTo50){
   if(jDays===null || jDays>2) lines.push(`You haven't talked to me in a while. Hit Quick update after the next one. I want the story.`);
   window.__FIFTY_LINES__=lines; window.__FIFTY_I__=0;
 
-  const moodLabel={run:'Rolling',huff:'Grinding',couch:'On the couch',sleepy:'Running on empty',celebrate:'Fired up'}[mood];
+  const moodLabel = st ? ({confident:'Feeling strong',relaxed:'Relaxed and focused',tired:'Running on empty',determined:'Locked in',satisfied:'Session done',encouraging:'Back at it',celebrate:'Fired up'}[st.params.expression]
+      + ' · ' + ({run:'run kit',trail:'trail kit',strength:'strength kit',bjj:'gi',recovery:'recovery hoodie',race:'race kit'}[st.params.outfit]))
+    : ({run:'Rolling',huff:'Grinding',couch:'On the couch',sleepy:'Running on empty',celebrate:'Fired up'}[mood]);
+  const figure = st ? FiftyRig.svg(st.params) : '';
+  const rc = st ? st.recovery : null, src = st ? st.src : null;
+  const fmtDate = s2 => s2 ? new Date(s2+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric'}) : '';
+  const buildNote = src ? [
+      src.weight ? `${src.weight.n>1?`${f1(src.weight.value)} lb (7-day smoothed weight)`:`${f1(src.weight.value)} lb weight`}` : null,
+      src.bodyFat ? `${f1(src.bodyFat.value)}% body fat (DEXA ${fmtDate(src.bodyFat.date)})` : null,
+      src.lean ? `${f1(src.lean.value)} lb lean mass (DEXA ${fmtDate(src.lean.date)})` : null
+    ].filter(Boolean).join(' · ') : '';
   const chip=(k,v,goal)=>`<span class="fy-chip"><b>${k}</b> ${v}${goal?` <i>→ ${goal}</i>`:''}</span>`;
   return `
     <section id="fifty">
       <div class="sec-head"><div class="sec-title">Fifty</div><div class="sec-meta">${moodLabel}</div></div>
       <div class="fy-wrap">
-        <button class="fy-char" onclick="fiftyNext()" aria-label="Tap Fifty to hear more">${fiftySvg(shape,mood)}</button>
+        <button class="fy-char" onclick="fiftyNext()" aria-label="Tap Fifty to hear more">${figure}</button>
         <div class="fy-side">
           <div class="fy-bubble" id="fyBubble" onclick="fiftyNext()">${lines[0]}</div>
           <div class="fy-hint">Tap Fifty for more · <span id="fyCount">1/${lines.length}</span></div>
+          <div class="fy-today">Today's measurements</div>
           <div class="fy-chips">
-            ${wt?chip('Weight',f1(w)+' lb',wt.goal+' lb'):''}
+            ${src&&src.weight?chip('Weight',f1(src.weight.latest)+' lb'+(src.weight.latestDate?` <small>${fmtDate(src.weight.latestDate)}</small>`:''),wt&&wt.goal?wt.goal+' lb':''):(wt?chip('Weight',f1(w)+' lb',wt.goal+' lb'):'')}
             ${bf?chip('Body fat',f1(f)+'%',bf.goal+'%'):''}
             ${chip('Last session',realSince===null?'none logged':realSince===0?'today':realSince===1?'yesterday':realSince+' days ago')}
             ${chip('Plan',diff===0?'on track':(diff>0?'+':'−')+f1(Math.abs(diff))+' mi')}
+            ${rc&&rc.hrv!==null?chip('HRV',Math.round(rc.hrv)+' ms'+(rc.hrvA?` <small>avg ${Math.round(rc.hrvA)}</small>`:'')):''}
+            ${rc&&rc.rhr!==null?chip('Resting HR',Math.round(rc.rhr)+' bpm'):''}
+            ${rc&&rc.sleep!==null?chip('Sleep',f1(rc.sleep)+' h'):''}
+            ${st&&st.today?chip('Today',(st.today.day.pillar||'')+(+st.today.day.mileage>0?` · ${st.today.day.mileage} mi`:'')+(st.today.day.done?' ✓':'')):''}
           </div>
         </div>
       </div>
-      <div class="fy-note">His body follows your weight, body fat and lean mass. His mood follows your logged sessions, the plan and your sleep.</div>
+      <div class="fy-note">${st?`<b>Why he looks like this:</b> ${st.why.expression} · dressed for ${st.why.outfit}.<br>`:''}${buildNote?`<b>His build:</b> ${buildNote}.${src.weight&&src.weight.n>1?' Weight is smoothed so one weigh-in never changes his body overnight.':''} Height and frame never change.`:'His body follows your weight, body fat and lean mass.'}</div>
     </section>`;
 }
 function fiftyNext(){
