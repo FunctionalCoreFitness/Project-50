@@ -172,9 +172,47 @@
   .fy-note b{color:var(--ink);font-weight:600}
   .fy-today{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.08em;font-size:.7rem;font-weight:600;color:var(--muted);margin:0 0 6px}
   .fy-chip small{color:var(--muted);font-size:.7rem}
-  .fy-char{background:radial-gradient(ellipse at 50% 30%,#2a3d5e,#101a2c 75%)!important;border-color:#24344f!important}
-  .rc-av{display:inline-block;width:30px;height:30px;border-radius:50%;overflow:hidden;vertical-align:middle;margin-right:6px;background:#24354f;border:1.5px solid var(--steel)}
-  .rc-av svg{width:100%;height:100%;display:block}
+  /* Fifty with real artwork: dark, cinematic, gold for milestones */
+  .fy-section{background:radial-gradient(ellipse at 22% 18%,#223554 0%,#121c2e 55%,#0c1320 100%);color:#e8edf5;border-radius:10px;padding:22px 22px 18px;border:1px solid #22324c}
+  .fy-section.fy-gold{border-color:#c9a24a;box-shadow:0 0 0 1px rgba(201,162,74,.35),0 10px 30px rgba(201,162,74,.12)}
+  .fy-section .sec-title{color:#fff}.fy-section .sec-meta{color:#9fb0c6}
+  .fy-section .fy-wrap{gap:22px;align-items:flex-start}
+  .fy-hero{flex:0 0 300px;position:relative;padding:0;border:1px solid #2a3b57;border-radius:8px;overflow:hidden;background:#0d1524;cursor:pointer;-webkit-tap-highlight-color:transparent;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+  .fy-hero:active{transform:scale(.99)}
+  .fy-hero-img{display:block;width:100%;height:auto;aspect-ratio:280/460;object-fit:cover}
+  .fy-hero:after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 30%,transparent 55%,rgba(5,10,20,.45));pointer-events:none}
+  .fy-pill{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);z-index:1;white-space:nowrap;font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.78rem;padding:5px 12px;border-radius:14px;background:rgba(12,19,32,.85);border:1px solid #3a4c6b;color:#e8edf5}
+  .fy-pill.gold{background:#c9a24a;color:#14110a;border-color:#e4c27a}
+  .fy-section .fy-bubble{background:#f4f1ea;color:#141a22}
+  .fy-section .fy-bubble:before{border-right-color:#f4f1ea}
+  .fy-section .fy-hint,.fy-section .fy-today{color:#9fb0c6}
+  .fy-cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:2px 0 14px}
+  .fy-card{margin:0;background:#0d1524;border:1px solid #2a3b57;border-radius:8px;overflow:hidden}
+  .fy-card-img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 25%}
+  .fy-card figcaption{padding:8px 10px;font-size:.86rem;line-height:1.3;color:#e8edf5}
+  .fy-card figcaption b{display:block;font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.08em;font-size:.68rem;color:#c9a24a;font-weight:700}
+  .fy-card figcaption small{display:block;color:#9fb0c6;font-size:.74rem;margin-top:2px}
+  .fy-section .fy-chip{background:#16233a;border-color:#2a3b57;color:#e8edf5}
+  .fy-section .fy-chip b,.fy-section .fy-chip small{color:#9fb0c6}
+  .fy-section .fy-chip i{color:#7fd3a0}
+  .fy-section .fy-note{color:#9fb0c6}.fy-section .fy-note b{color:#e8edf5}
+  .fy-missing{margin-top:12px;font-size:.8rem;color:#9fb0c6;border-top:1px solid #22324c;padding-top:10px}
+  .fy-missing summary{cursor:pointer;color:#c9a24a;font-family:'Barlow Condensed',sans-serif;letter-spacing:.06em;text-transform:uppercase;font-weight:600}
+  .fy-missing p{margin:6px 0 0;line-height:1.45}.fy-missing b{color:#e8edf5}
+  .tl-row{display:flex;gap:12px;overflow-x:auto;padding:4px 2px 10px;scroll-snap-type:x mandatory}
+  .tl-card{flex:0 0 150px;margin:0;scroll-snap-align:start;background:#0d1524;border:1px solid #2a3b57;border-radius:8px;overflow:hidden;color:#e8edf5}
+  .tl-card.projected{border:1.5px dashed #c9a24a;opacity:.9}
+  .tl-card img{display:block;width:100%;height:auto;aspect-ratio:280/460;object-fit:cover}
+  .tl-card figcaption{padding:8px 10px;font-size:.78rem;line-height:1.35;display:flex;flex-direction:column;gap:1px}
+  .tl-card figcaption b{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.06em;font-size:.8rem}
+  .tl-date{color:#9fb0c6}.tl-tag{color:#c9a24a;font-weight:600}.tl-stage{color:#c9a24a;font-size:.72rem}
+  .rc-av{display:inline-block;width:32px;height:32px;border-radius:50%;overflow:hidden;vertical-align:middle;margin-right:6px;background:#24354f;border:1.5px solid #c9a24a}
+  .rc-av img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
+  @media(max-width:760px){
+    .fy-section .fy-wrap{flex-direction:column;align-items:stretch}
+    .fy-hero{flex:none;width:min(100%,340px);align-self:center}
+    .fy-section{padding:18px 14px}
+  }
   @media(max-width:560px){
     .fy-wrap{flex-direction:column;align-items:stretch}
     .fy-char{flex:none;width:170px;align-self:center}
@@ -1169,9 +1207,10 @@ Promise.all([
   fetch('training-log.json?v='+Date.now()).then(r=> r.ok ? r.json() : null).catch(()=>null),
   fetchHealthKitLatest(),
   fetchHealthKitHistory(30),
-  fetch('journal.json?v='+Date.now()).then(r=> r.ok ? r.json() : null).catch(()=>null)
+  fetch('journal.json?v='+Date.now()).then(r=> r.ok ? r.json() : null).catch(()=>null),
+  fetch('fifty/manifest.json?v='+Date.now()).then(r=> r.ok ? r.json() : null).catch(()=>null)
 ])
-  .then(async ([d, log, live, hist, journal])=>{ try{ if(window.LabsLock){ await LabsLock.fill(d); journal = await LabsLock.openJournal(journal); } }catch(e){} applyHealthKitOverlay(d, live); fillLongestRun(d, log); window.__LOG__=log; window.__JOURNAL__=journal; window.__LIVE__=live; window.__HIST__=hist; render(d); })
+  .then(async ([d, log, live, hist, journal, fiftyArt])=>{ if(window.FiftyArt) FiftyArt.load(fiftyArt); try{ if(window.LabsLock){ await LabsLock.fill(d); journal = await LabsLock.openJournal(journal); } }catch(e){} applyHealthKitOverlay(d, live); fillLongestRun(d, log); window.__LOG__=log; window.__JOURNAL__=journal; window.__LIVE__=live; window.__HIST__=hist; render(d); })
   .catch(err=>{
     document.getElementById('main').innerHTML =
       `<p style="padding:40px 0;color:var(--red)">Couldn't load data.json (${err.message}). Make sure it's in the same folder and you're serving over http, not opening the file directly.</p>`;
@@ -1239,6 +1278,7 @@ function render(d){
     (d.calendar?`<a href="#calendar">Calendar</a>`:'') +
     (d.content_bank?`<a href="#contentbank">Content Bank</a>`:'') +
     `<a href="#fifty">Fifty</a>` +
+    `<a href="#fifty-timeline">Transformation</a>` +
     `<a href="#recap">Recap</a>` +
     `<a href="#journey">Journey</a>` +
     (d.race_ladder?`<a href="#raceladder">Race Ladder</a>`:'') +
@@ -2302,7 +2342,7 @@ function render(d){
 
   const todayHtml = buildTodayCard(d, window.__LOG__, project50, scoreClass);
   let journeyHtml=''; try{ journeyHtml = buildJourney(d, window.__LOG__, dLeft); }catch(e){ console.warn('journey', e); }
-  let fiftyHtml=''; try{ fiftyHtml = buildFifty(d, window.__LOG__, dLeft); }catch(e){ console.warn('fifty', e); }
+  let fiftyHtml=''; try{ fiftyHtml = buildFifty(d, window.__LOG__, dLeft) + buildFiftyTimeline(d); }catch(e){ console.warn('fifty', e); }
   let recapHtml=''; try{ recapHtml = buildRecap(d, window.__LOG__); }catch(e){ console.warn('recap', e); }
 
   document.getElementById('main').innerHTML =
@@ -2623,7 +2663,7 @@ function buildRecap(d, log){
         <div class="rc-grade ${heavy?'rc-heavy':'rc-g-'+grade.replace('+','p')}"><div class="rc-gk">${heavy?'This week':'Grade'}</div><div class="rc-gv">${heavy?'💙':grade}</div></div>
         <div class="rc-body">
           ${lines.map((t,i)=>`<p${i===0?' class="rc-lead"':''}>${t}</p>`).join('')}
-          <div class="rc-sign">${(()=>{ try{ const st=FiftyState.derive(d,log,window.__LIVE__,window.__HIST__,window.__JOURNAL__); return `<span class="rc-av">${FiftyRig.svg({...st.params, view:'bust'})}</span>`; }catch(e){ return ''; } })()}— Fifty</div>
+          <div class="rc-sign">${(()=>{ try{ const st=FiftyState.derive(d,log,window.__LIVE__,window.__HIST__,window.__JOURNAL__); const a=FiftyState.art(st); return a&&a.face?`<span class="rc-av"><img src="${FiftyArt.url(a.face.asset)}" alt="" loading="lazy"></span>`:''; }catch(e){ return ''; } })()}— Fifty</div>
         </div>
       </div>
       <div class="rc-stats">
@@ -2738,7 +2778,7 @@ function buildJourney(d, log, daysTo50){
     <g transform="translate(${fx.toFixed(1)},${fy.toFixed(1)})">
       <clipPath id="jrFace"><circle r="15"/></clipPath>
       <circle r="15" fill="#16243a"/>
-      ${(()=>{ try{ const st=FiftyState.derive(d,log,window.__LIVE__,window.__HIST__,window.__JOURNAL__); return `<g clip-path="url(#jrFace)">${FiftyRig.svg({...st.params, view:'bust', place:{x:-15,y:-15,size:30}})}</g>`; }catch(e){ return '<text y="5" text-anchor="middle" font-family="Bebas Neue, sans-serif" font-size="15" fill="#fff">50</text>'; } })()}
+      ${(()=>{ try{ const st=FiftyState.derive(d,log,window.__LIVE__,window.__HIST__,window.__JOURNAL__); const a=FiftyState.art(st); if(!a||!a.face) throw 0; const f=a.face.asset, sc=30/Math.min(f.w,f.h); return `<g clip-path="url(#jrFace)"><image href="${FiftyArt.url(f)}" x="${-f.w*sc/2}" y="${-15-4}" width="${f.w*sc}" height="${f.h*sc}" preserveAspectRatio="xMidYMid slice"/></g>`; }catch(e){ return '<text y="5" text-anchor="middle" font-family="Bebas Neue, sans-serif" font-size="15" fill="#fff">50</text>'; } })()}
       <circle r="15" fill="none" stroke="#fff" stroke-width="2.5"/>
     </g>
   </svg>`;
@@ -2835,13 +2875,14 @@ function buildFifty(d, log, daysTo50){
   if(st){
     const e=st.params.expression, w2=st.why.expression, td=st.today&&st.today.day;
     const opener={
-      celebrate: /^milestone/.test(w2) ? `${w2.replace('milestone: ','')}! That one goes in the documentary. Proud of you, Omar.` : `${td?td.mileage:''} miles in the bank today. THAT's what I'm talking about. Moab just got a little nervous.`,
+      milestone: /^milestone/.test(w2) ? `${w2.replace('milestone: ','')}! That one goes in the documentary. Proud of you, Omar.` : `${td?td.mileage:''} miles in the bank today. THAT's what I'm talking about. Moab just got a little nervous.`,
       satisfied: `Today's session: done. That's another brick in the hundred. Feels good, doesn't it?`,
       tired: `${w2.charAt(0).toUpperCase()+w2.slice(1)}. I'm running on fumes, Coach. Keep it easy today and get to bed early. That's training too.`,
       encouraging: `Yesterday slipped past us. No guilt, just today. Let's get this one in the book.`,
       determined: /big session/.test(w2) ? `Big one on the plan today. I'm locked in. Fuel up and let's go to work.` : `${w2.charAt(0).toUpperCase()+w2.slice(1)}. Legs are talking, and we keep going anyway.`,
-      confident: `${w2.charAt(0).toUpperCase()+w2.slice(1)}. I feel good, old man. Let's use it.`,
-      relaxed: `Steady day. Show up, do the work, go home. That's how fifty gets built.`
+      recovered: `${w2.charAt(0).toUpperCase()+w2.slice(1)}. I feel good, old man. Let's use it, but don't spend it all in one session.`,
+      focused: `Steady day. Show up, do the work, go home. That's how fifty gets built.`,
+      calm: `Recovery day. Twenty-plus years of coaching taught me this: the work sticks on days like today. Move easy, eat well, sleep.`
     }[e];
     if(opener) lines.push(opener);
   }
@@ -2867,40 +2908,77 @@ function buildFifty(d, log, daysTo50){
   if(jDays===null || jDays>2) lines.push(`You haven't talked to me in a while. Hit Quick update after the next one. I want the story.`);
   window.__FIFTY_LINES__=lines; window.__FIFTY_I__=0;
 
-  const moodLabel = st ? ({confident:'Feeling strong',relaxed:'Relaxed and focused',tired:'Running on empty',determined:'Locked in',satisfied:'Session done',encouraging:'Back at it',celebrate:'Fired up'}[st.params.expression]
-      + ' · ' + ({run:'run kit',trail:'trail kit',strength:'strength kit',bjj:'gi',recovery:'recovery hoodie',race:'race kit'}[st.params.outfit]))
-    : ({run:'Rolling',huff:'Grinding',couch:'On the couch',sleepy:'Running on empty',celebrate:'Fired up'}[mood]);
-  const figure = st ? FiftyRig.svg(st.params) : '';
+  const ST = st ? st.params : null;
+  const moodLabel = ST ? ({recovered:'Well recovered',focused:'Relaxed and focused',calm:'Calm',tired:'Running on empty',determined:'Locked in',satisfied:'Session done',encouraging:'Back at it',milestone:'Milestone'}[ST.expression]) : '';
+  const kitLabel = ST ? ({run:'Road run',trail:'Trail run',strength:'Strength',bjj:'BJJ',recovery:'Recovery',race:'Race day',rest:'Rest day'}[ST.outfit]) : '';
+  const art = st && window.FiftyState ? FiftyState.art(st) : null;
   const rc = st ? st.recovery : null, src = st ? st.src : null;
-  const fmtDate = s2 => s2 ? new Date(s2+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric'}) : '';
+  const fmtDate = s2 => s2 ? new Date(s2+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}) : '';
+  const stg = st && st.stageInfo;
+  const isGoal = stg && stg.stage===FiftyArt.stages().slice(-1)[0].stage;
+  const gold = ST && (ST.expression==='milestone' || isGoal);
   const buildNote = src ? [
-      src.weight ? `${src.weight.n>1?`${f1(src.weight.value)} lb (7-day smoothed weight)`:`${f1(src.weight.value)} lb weight`}` : null,
-      src.bodyFat ? `${f1(src.bodyFat.value)}% body fat (DEXA ${fmtDate(src.bodyFat.date)})` : null,
-      src.lean ? `${f1(src.lean.value)} lb lean mass (DEXA ${fmtDate(src.lean.date)})` : null
+      src.bodyFat ? `${f1(src.bodyFat.value)}% body fat (DEXA, ${fmtDate(src.bodyFat.date)})` : null,
+      src.lean ? `${f1(src.lean.value)} lb lean mass (DEXA, ${fmtDate(src.lean.date)})` : null,
+      src.weight ? (src.weight.n>1 ? `${f1(src.weight.value)} lb smoothed weight` : `${f1(src.weight.value)} lb weight (${fmtDate(src.weight.latestDate)})`) : null
     ].filter(Boolean).join(' · ') : '';
   const chip=(k,v,goal)=>`<span class="fy-chip"><b>${k}</b> ${v}${goal?` <i>→ ${goal}</i>`:''}</span>`;
+  const img=(pick,cls,alt,eager)=> pick ? `<img class="${cls}" src="${FiftyArt.url(pick.asset)}" width="${pick.asset.w}" height="${pick.asset.h}" alt="${alt}" ${eager?'fetchpriority="high"':'loading="lazy"'} decoding="async">` : '';
+  const gaps = window.FiftyArt ? FiftyArt.gaps() : [];
+  const used = window.FiftyArt ? FiftyArt.missing() : [];
+  const gapGroups = {};
+  gaps.forEach(g=>{ const k=`Stage ${g.stage} · ${g.stageLabel}`; (gapGroups[k]=gapGroups[k]||[]).push(g.kind==='outfit'?`${g.what} outfit`:`${g.what} face`); });
   return `
-    <section id="fifty">
-      <div class="sec-head"><div class="sec-title">Fifty</div><div class="sec-meta">${moodLabel}</div></div>
+    <section id="fifty" class="fy-section${gold?' fy-gold':''}">
+      <div class="sec-head"><div class="sec-title">Fifty</div><div class="sec-meta">${moodLabel}${kitLabel?' · '+kitLabel:''}</div></div>
       <div class="fy-wrap">
-        <button class="fy-char" onclick="fiftyNext()" aria-label="Tap Fifty to hear more">${figure}</button>
+        <button class="fy-hero" onclick="fiftyNext()" aria-label="Tap Fifty to hear more">
+          ${img(art&&art.body,'fy-hero-img',`Fifty, body-composition stage ${stg?stg.stage:''}`,true)}
+          ${stg?`<span class="fy-pill${isGoal?' gold':''}">Stage ${stg.stage} · ${stg.label}</span>`:''}
+        </button>
         <div class="fy-side">
           <div class="fy-bubble" id="fyBubble" onclick="fiftyNext()">${lines[0]}</div>
           <div class="fy-hint">Tap Fifty for more · <span id="fyCount">1/${lines.length}</span></div>
-          <div class="fy-today">Today's measurements</div>
+          <div class="fy-cards">
+            <figure class="fy-card">${img(art&&art.outfit,'fy-card-img',`Fifty in ${kitLabel} kit`)}<figcaption><b>Today's kit</b>${kitLabel}${st&&st.today&&+st.today.day.mileage>0?` · ${st.today.day.mileage} mi`:''}${art&&art.outfit&&(!art.outfit.exact||art.outfit.asset.outfit!==ST.outfit)?`<small>stand-in: stage ${art.outfit.asset.stage} ${art.outfit.asset.outfit} art</small>`:''}</figcaption></figure>
+            <figure class="fy-card">${img(art&&art.face,'fy-card-img',`Fifty, ${moodLabel}`)}<figcaption><b>Right now</b>${moodLabel}<small>${st?st.why.expression:''}${art&&art.face&&(!art.face.exact||art.face.asset.expression!==ST.expression)?` · stand-in: stage ${art.face.asset.stage} ${art.face.asset.expression} art`:''}</small></figcaption></figure>
+          </div>
+          <div class="fy-today">Your measurements</div>
           <div class="fy-chips">
-            ${src&&src.weight?chip('Weight',f1(src.weight.latest)+' lb'+(src.weight.latestDate?` <small>${fmtDate(src.weight.latestDate)}</small>`:''),wt&&wt.goal?wt.goal+' lb':''):(wt?chip('Weight',f1(w)+' lb',wt.goal+' lb'):'')}
-            ${bf?chip('Body fat',f1(f)+'%',bf.goal+'%'):''}
+            ${src&&src.weight?chip('Weight',f1(src.weight.latest)+' lb'+(src.weight.latestDate?` <small>${fmtDate(src.weight.latestDate)}</small>`:''),wt&&wt.goal?wt.goal+' lb':''):''}
+            ${src&&src.bodyFat?chip('Body fat',f1(src.bodyFat.value)+`% <small>DEXA ${fmtDate(src.bodyFat.date)}</small>`,bf&&bf.goal?bf.goal+'%':''):''}
+            ${src&&src.lean?chip('Lean mass',f1(src.lean.value)+` lb <small>DEXA ${fmtDate(src.lean.date)}</small>`):''}
+            ${rc&&rc.hrv!==null?chip('HRV',Math.round(rc.hrv)+' ms'+(rc.hrvA?` <small>your avg ${Math.round(rc.hrvA)}</small>`:'')):''}
+            ${rc&&rc.rhr!==null?chip('Resting HR',Math.round(rc.rhr)+' bpm'+(rc.rhrA?` <small>your avg ${Math.round(rc.rhrA)}</small>`:'')):''}
+            ${rc&&rc.sleep!==null?chip('Sleep',f1(rc.sleep)+' h'):''}
             ${chip('Last session',realSince===null?'none logged':realSince===0?'today':realSince===1?'yesterday':realSince+' days ago')}
             ${chip('Plan',diff===0?'on track':(diff>0?'+':'−')+f1(Math.abs(diff))+' mi')}
-            ${rc&&rc.hrv!==null?chip('HRV',Math.round(rc.hrv)+' ms'+(rc.hrvA?` <small>avg ${Math.round(rc.hrvA)}</small>`:'')):''}
-            ${rc&&rc.rhr!==null?chip('Resting HR',Math.round(rc.rhr)+' bpm'):''}
-            ${rc&&rc.sleep!==null?chip('Sleep',f1(rc.sleep)+' h'):''}
-            ${st&&st.today?chip('Today',(st.today.day.pillar||'')+(+st.today.day.mileage>0?` · ${st.today.day.mileage} mi`:'')+(st.today.day.done?' ✓':'')):''}
           </div>
         </div>
       </div>
-      <div class="fy-note">${st?`<b>Why he looks like this:</b> ${st.why.expression} · dressed for ${st.why.outfit}.<br>`:''}${buildNote?`<b>His build:</b> ${buildNote}.${src.weight&&src.weight.n>1?' Weight is smoothed so one weigh-in never changes his body overnight.':''} Height and frame never change.`:'His body follows your weight, body fat and lean mass.'}</div>
+      <div class="fy-note">${st?`<b>Why he looks like this:</b> ${st.why.expression} · ${st.why.outfit}.<br>`:''}${buildNote?`<b>His build:</b> stage ${stg?stg.stage:'?'} artwork, the closest match to ${buildNote}. Body fat leads; weight only breaks ties, so a heavy day can't move him.`:'No body-composition measurements yet.'}</div>
+      ${gaps.length?`<details class="fy-missing"><summary>Artwork still needed · ${gaps.length} images${used.length?` (today uses ${used.length} stand-in${used.length>1?'s':''})`:''}</summary>
+        ${used.length?`<p><b>Standing in today:</b> ${used.map(u=>`${u.combo} (${u.note})`).join('; ')}.</p>`:''}
+        ${Object.entries(gapGroups).map(([k,v])=>`<p><b>${k}:</b> ${v.join(', ')}</p>`).join('')}
+      </details>`:''}
+    </section>`;
+}
+// The transformation timeline: recorded measurements only, plus the goal (projected).
+function buildFiftyTimeline(d){
+  if(!window.FiftyState||!window.FiftyArt||!FiftyArt.stages().length) return '';
+  const rows=FiftyState.timeline(d); if(!rows.length) return '';
+  const fmt=s2=>s2?new Date(s2+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}):'';
+  const card=r=>{ const pick=r.stage?FiftyArt.pick('body',{stage:r.stage, outfit:'standard'}):null;
+    return `<figure class="tl-card ${r.kind}">
+      ${pick?`<img src="${FiftyArt.url(pick.asset)}" width="${pick.asset.w}" height="${pick.asset.h}" alt="Fifty at stage ${r.stage}" loading="lazy" decoding="async">`:''}
+      <figcaption><b>${r.label||fmt(r.date)}</b>${r.kind==='projected'?'<span class="tl-tag">Projected</span>':`<span class="tl-date">${fmt(r.date)}</span>`}
+        <span>${r.weight!=null?r.weight+' lb':''}${r.bodyFat!=null?` · ${r.bodyFat}% BF`:''}${r.lean!=null?` · ${r.lean} lb lean`:''}</span>
+        <span class="tl-stage">Stage ${r.stage}</span></figcaption></figure>`; };
+  return `
+    <section id="fifty-timeline" class="fy-section">
+      <div class="sec-head"><div class="sec-title">Fifty's Transformation</div><div class="sec-meta">Every DEXA scan becomes a frame<br>Solid = measured · dashed = goal</div></div>
+      <div class="tl-row">${rows.map(card).join('')}</div>
+      <div class="fy-note">Each frame is the artwork stage closest to what that scan measured. Nothing here is estimated: a new frame appears the day a new scan goes in.</div>
     </section>`;
 }
 function fiftyNext(){

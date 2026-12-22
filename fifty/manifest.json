@@ -1,0 +1,241 @@
+{
+ "_about": "Fifty's artwork library. To add art: drop the image in the right folder and add one entry here. Nothing else changes.",
+ "stages": [
+  {
+   "stage": 1,
+   "label": "Current baseline",
+   "weight": 222.2,
+   "bodyFat": 26.6,
+   "note": "visual reference point, not a target"
+  },
+  {
+   "stage": 2,
+   "label": "Developing",
+   "weight": 218,
+   "bodyFat": 24.5,
+   "note": "visual reference point, not a target"
+  },
+  {
+   "stage": 3,
+   "label": "Progressing",
+   "weight": 214,
+   "bodyFat": 22.5,
+   "note": "visual reference point, not a target"
+  },
+  {
+   "stage": 4,
+   "label": "Performance",
+   "weight": 210,
+   "bodyFat": 20.5,
+   "note": "visual reference point, not a target"
+  },
+  {
+   "stage": 5,
+   "label": "Goal",
+   "weight": 207,
+   "bodyFat": 19,
+   "note": "visual reference point, not a target"
+  }
+ ],
+ "outfits": [
+  "run",
+  "trail",
+  "strength",
+  "bjj",
+  "recovery",
+  "race",
+  "rest"
+ ],
+ "expressions": [
+  "recovered",
+  "focused",
+  "calm",
+  "tired",
+  "determined",
+  "satisfied",
+  "encouraging",
+  "milestone"
+ ],
+ "assets": [
+  {
+   "file": "body/stage1-standard-neutral.jpg",
+   "kind": "body",
+   "stage": 1,
+   "outfit": "standard",
+   "expression": "neutral",
+   "posture": "standing",
+   "w": 280,
+   "h": 460
+  },
+  {
+   "file": "body/stage2-standard-neutral.jpg",
+   "kind": "body",
+   "stage": 2,
+   "outfit": "standard",
+   "expression": "neutral",
+   "posture": "standing",
+   "w": 280,
+   "h": 460
+  },
+  {
+   "file": "body/stage3-standard-neutral.jpg",
+   "kind": "body",
+   "stage": 3,
+   "outfit": "standard",
+   "expression": "neutral",
+   "posture": "standing",
+   "w": 280,
+   "h": 460
+  },
+  {
+   "file": "body/stage4-standard-neutral.jpg",
+   "kind": "body",
+   "stage": 4,
+   "outfit": "standard",
+   "expression": "neutral",
+   "posture": "standing",
+   "w": 280,
+   "h": 460
+  },
+  {
+   "file": "body/stage5-standard-neutral.jpg",
+   "kind": "body",
+   "stage": 5,
+   "outfit": "standard",
+   "expression": "neutral",
+   "posture": "standing",
+   "w": 280,
+   "h": 460
+  },
+  {
+   "file": "outfit/stage1-run.jpg",
+   "kind": "outfit",
+   "stage": 1,
+   "outfit": "run",
+   "expression": "neutral",
+   "posture": "running",
+   "w": 231,
+   "h": 191
+  },
+  {
+   "file": "outfit/stage1-trail.jpg",
+   "kind": "outfit",
+   "stage": 1,
+   "outfit": "trail",
+   "expression": "neutral",
+   "posture": "walking",
+   "w": 217,
+   "h": 191
+  },
+  {
+   "file": "outfit/stage1-strength.jpg",
+   "kind": "outfit",
+   "stage": 1,
+   "outfit": "strength",
+   "expression": "neutral",
+   "posture": "arms-crossed",
+   "w": 220,
+   "h": 191
+  },
+  {
+   "file": "outfit/stage1-bjj.jpg",
+   "kind": "outfit",
+   "stage": 1,
+   "outfit": "bjj",
+   "expression": "neutral",
+   "posture": "arms-crossed",
+   "w": 221,
+   "h": 191
+  },
+  {
+   "file": "outfit/stage1-recovery.jpg",
+   "kind": "outfit",
+   "stage": 1,
+   "outfit": "recovery",
+   "expression": "neutral",
+   "posture": "standing",
+   "w": 222,
+   "h": 191
+  },
+  {
+   "file": "outfit/stage1-race.jpg",
+   "kind": "outfit",
+   "stage": 1,
+   "outfit": "race",
+   "expression": "neutral",
+   "posture": "standing",
+   "w": 224,
+   "h": 191
+  },
+  {
+   "file": "face/stage1-recovered.jpg",
+   "kind": "face",
+   "stage": 1,
+   "outfit": "standard",
+   "expression": "recovered",
+   "posture": "headshot",
+   "w": 190,
+   "h": 130
+  },
+  {
+   "file": "face/stage1-focused.jpg",
+   "kind": "face",
+   "stage": 1,
+   "outfit": "standard",
+   "expression": "focused",
+   "posture": "headshot",
+   "w": 190,
+   "h": 130
+  },
+  {
+   "file": "face/stage1-tired.jpg",
+   "kind": "face",
+   "stage": 1,
+   "outfit": "standard",
+   "expression": "tired",
+   "posture": "headshot",
+   "w": 190,
+   "h": 130
+  },
+  {
+   "file": "face/stage1-determined.jpg",
+   "kind": "face",
+   "stage": 1,
+   "outfit": "standard",
+   "expression": "determined",
+   "posture": "headshot",
+   "w": 190,
+   "h": 130
+  },
+  {
+   "file": "face/stage1-satisfied.jpg",
+   "kind": "face",
+   "stage": 1,
+   "outfit": "standard",
+   "expression": "satisfied",
+   "posture": "headshot",
+   "w": 190,
+   "h": 130
+  },
+  {
+   "file": "face/stage1-encouraging.jpg",
+   "kind": "face",
+   "stage": 1,
+   "outfit": "standard",
+   "expression": "encouraging",
+   "posture": "headshot",
+   "w": 190,
+   "h": 130
+  },
+  {
+   "file": "face/stage1-milestone.jpg",
+   "kind": "face",
+   "stage": 1,
+   "outfit": "standard",
+   "expression": "milestone",
+   "posture": "headshot",
+   "w": 190,
+   "h": 130
+  }
+ ]
+}
