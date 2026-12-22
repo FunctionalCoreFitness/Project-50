@@ -188,7 +188,7 @@
   .fy-section .fy-hint,.fy-section .fy-today{color:#9fb0c6}
   .fy-cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:2px 0 14px}
   .fy-card{margin:0;background:#0d1524;border:1px solid #2a3b57;border-radius:8px;overflow:hidden}
-  .fy-card-img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 25%}
+  .fy-card-img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 4%}
   .fy-card figcaption{padding:8px 10px;font-size:.86rem;line-height:1.3;color:#e8edf5}
   .fy-card figcaption b{display:block;font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.08em;font-size:.68rem;color:#c9a24a;font-weight:700}
   .fy-card figcaption small{display:block;color:#9fb0c6;font-size:.74rem;margin-top:2px}
@@ -2924,6 +2924,14 @@ function buildFifty(d, log, daysTo50){
     ].filter(Boolean).join(' · ') : '';
   const chip=(k,v,goal)=>`<span class="fy-chip"><b>${k}</b> ${v}${goal?` <i>→ ${goal}</i>`:''}</span>`;
   const img=(pick,cls,alt,eager)=> pick ? `<img class="${cls}" src="${FiftyArt.url(pick.asset)}" width="${pick.asset.w}" height="${pick.asset.h}" alt="${alt}" ${eager?'fetchpriority="high"':'loading="lazy"'} decoding="async">` : '';
+  const heroKit = !!(art && art.outfit && art.outfit.exact && art.outfit.asset.outfit===ST.outfit && art.outfit.asset.framing==='full');
+  // on strength days the kit IS the body-stage image, so the side card previews tomorrow instead
+  const sameArt = heroKit && art.body && art.outfit.asset.file===art.body.asset.file;
+  let tm=null, tmArt=null, tmLabel='';
+  if(sameArt){ try{ const n=new Date(); n.setDate(n.getDate()+1); n.setHours(9,0,0,0);
+    tm=FiftyState.derive(d, log, null, null, window.__JOURNAL__, n);
+    const k=FiftyArt.pick('outfit',{stage:ST.stage, outfit:tm.params.outfit}); tmArt=k&&k.asset.file!==art.body.asset.file?k:FiftyArt.pick('body',{stage:ST.stage,outfit:'standard'});
+    tmLabel=({run:'Road run',trail:'Trail run',strength:'Strength',bjj:'BJJ',recovery:'Recovery',race:'Race day',rest:'Rest day'}[tm.params.outfit]); }catch(e){ tm=null; } }
   const gaps = window.FiftyArt ? FiftyArt.gaps() : [];
   const used = window.FiftyArt ? FiftyArt.missing() : [];
   const gapGroups = {};
@@ -2933,14 +2941,15 @@ function buildFifty(d, log, daysTo50){
       <div class="sec-head"><div class="sec-title">Fifty</div><div class="sec-meta">${moodLabel}${kitLabel?' · '+kitLabel:''}</div></div>
       <div class="fy-wrap">
         <button class="fy-hero" onclick="fiftyNext()" aria-label="Tap Fifty to hear more">
-          ${img(art&&art.body,'fy-hero-img',`Fifty, body-composition stage ${stg?stg.stage:''}`,true)}
+          ${heroKit ? img(art.outfit,'fy-hero-img',`Fifty in ${kitLabel} kit, body-composition stage ${stg?stg.stage:''}`,true) : img(art&&art.body,'fy-hero-img',`Fifty, body-composition stage ${stg?stg.stage:''}`,true)}
           ${stg?`<span class="fy-pill${isGoal?' gold':''}">Stage ${stg.stage} · ${stg.label}</span>`:''}
         </button>
         <div class="fy-side">
           <div class="fy-bubble" id="fyBubble" onclick="fiftyNext()">${lines[0]}</div>
           <div class="fy-hint">Tap Fifty for more · <span id="fyCount">1/${lines.length}</span></div>
           <div class="fy-cards">
-            <figure class="fy-card">${img(art&&art.outfit,'fy-card-img',`Fifty in ${kitLabel} kit`)}<figcaption><b>Today's kit</b>${kitLabel}${st&&st.today&&+st.today.day.mileage>0?` · ${st.today.day.mileage} mi`:''}${art&&art.outfit&&(!art.outfit.exact||art.outfit.asset.outfit!==ST.outfit)?`<small>stand-in: stage ${art.outfit.asset.stage} ${art.outfit.asset.outfit} art</small>`:''}</figcaption></figure>
+            ${heroKit && sameArt && tmArt ? `<figure class="fy-card">${img(tmArt,'fy-card-img',`Fifty in tomorrow's ${tmLabel} kit`)}<figcaption><b>Tomorrow's kit</b>${tmLabel}${tm.today&&+tm.today.day.mileage>0?` · ${tm.today.day.mileage} mi`:''}<small>Stage ${stg?stg.stage:''} · ${stg?stg.label:''}</small></figcaption></figure>`
+             : heroKit ? `<figure class="fy-card">${img(art.body,'fy-card-img',`Fifty, body-composition stage ${stg?stg.stage:''}`)}<figcaption><b>Body stage</b>${stg?`Stage ${stg.stage} · ${stg.label}`:''}<small>${kitLabel} kit${st&&st.today&&+st.today.day.mileage>0?` · ${st.today.day.mileage} mi`:''}</small></figcaption></figure>` : `<figure class="fy-card">${img(art&&art.outfit,'fy-card-img',`Fifty in ${kitLabel} kit`)}<figcaption><b>Today's kit</b>${kitLabel}${st&&st.today&&+st.today.day.mileage>0?` · ${st.today.day.mileage} mi`:''}${art&&art.outfit&&(!art.outfit.exact||art.outfit.asset.outfit!==ST.outfit)?`<small>stand-in: stage ${art.outfit.asset.stage} ${art.outfit.asset.outfit} art</small>`:''}</figcaption></figure>`}
             <figure class="fy-card">${img(art&&art.face,'fy-card-img',`Fifty, ${moodLabel}`)}<figcaption><b>Right now</b>${moodLabel}<small>${st?st.why.expression:''}${art&&art.face&&(!art.face.exact||art.face.asset.expression!==ST.expression)?` · stand-in: stage ${art.face.asset.stage} ${art.face.asset.expression} art`:''}</small></figcaption></figure>
           </div>
           <div class="fy-today">Your measurements</div>

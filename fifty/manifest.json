@@ -118,9 +118,11 @@
    "stage": 1,
    "outfit": "run",
    "expression": "neutral",
-   "posture": "running",
-   "w": 231,
-   "h": 191
+   "posture": "standing",
+   "w": 979,
+   "h": 1606,
+   "framing": "full",
+   "source": "full-resolution render"
   },
   {
    "file": "outfit/stage1-trail.jpg",
@@ -128,19 +130,23 @@
    "stage": 1,
    "outfit": "trail",
    "expression": "neutral",
-   "posture": "walking",
-   "w": 217,
-   "h": 191
+   "posture": "standing",
+   "w": 979,
+   "h": 1606,
+   "framing": "full",
+   "source": "full-resolution render"
   },
   {
-   "file": "outfit/stage1-strength.jpg",
+   "file": "outfit/stage1-rest.jpg",
    "kind": "outfit",
    "stage": 1,
-   "outfit": "strength",
+   "outfit": "rest",
    "expression": "neutral",
-   "posture": "arms-crossed",
-   "w": 220,
-   "h": 191
+   "posture": "standing",
+   "w": 979,
+   "h": 1606,
+   "framing": "full",
+   "source": "full-resolution render"
   },
   {
    "file": "outfit/stage1-bjj.jpg",
@@ -148,9 +154,11 @@
    "stage": 1,
    "outfit": "bjj",
    "expression": "neutral",
-   "posture": "arms-crossed",
-   "w": 221,
-   "h": 191
+   "posture": "standing",
+   "w": 979,
+   "h": 1606,
+   "framing": "full",
+   "source": "full-resolution render"
   },
   {
    "file": "outfit/stage1-recovery.jpg",
@@ -159,8 +167,10 @@
    "outfit": "recovery",
    "expression": "neutral",
    "posture": "standing",
-   "w": 222,
-   "h": 191
+   "w": 979,
+   "h": 1606,
+   "framing": "full",
+   "source": "full-resolution render"
   },
   {
    "file": "outfit/stage1-race.jpg",
@@ -169,8 +179,10 @@
    "outfit": "race",
    "expression": "neutral",
    "posture": "standing",
-   "w": 224,
-   "h": 191
+   "w": 979,
+   "h": 1606,
+   "framing": "full",
+   "source": "full-resolution render"
   },
   {
    "file": "face/stage1-recovered.jpg",
@@ -241,6 +253,66 @@
    "posture": "headshot",
    "w": 190,
    "h": 130
+  },
+  {
+   "file": "body/stage1-standard-neutral.jpg",
+   "kind": "outfit",
+   "stage": 1,
+   "outfit": "strength",
+   "expression": "neutral",
+   "posture": "standing",
+   "framing": "full",
+   "w": 979,
+   "h": 1606,
+   "note": "the body-stage image is the P50 tank + training shorts"
+  },
+  {
+   "file": "body/stage2-standard-neutral.jpg",
+   "kind": "outfit",
+   "stage": 2,
+   "outfit": "strength",
+   "expression": "neutral",
+   "posture": "standing",
+   "framing": "full",
+   "w": 979,
+   "h": 1606,
+   "note": "the body-stage image is the P50 tank + training shorts"
+  },
+  {
+   "file": "body/stage3-standard-neutral.jpg",
+   "kind": "outfit",
+   "stage": 3,
+   "outfit": "strength",
+   "expression": "neutral",
+   "posture": "standing",
+   "framing": "full",
+   "w": 979,
+   "h": 1606,
+   "note": "the body-stage image is the P50 tank + training shorts"
+  },
+  {
+   "file": "body/stage4-standard-neutral.jpg",
+   "kind": "outfit",
+   "stage": 4,
+   "outfit": "strength",
+   "expression": "neutral",
+   "posture": "standing",
+   "framing": "full",
+   "w": 979,
+   "h": 1606,
+   "note": "the body-stage image is the P50 tank + training shorts"
+  },
+  {
+   "file": "body/stage5-standard-neutral.jpg",
+   "kind": "outfit",
+   "stage": 5,
+   "outfit": "strength",
+   "expression": "neutral",
+   "posture": "standing",
+   "framing": "full",
+   "w": 979,
+   "h": 1606,
+   "note": "the body-stage image is the P50 tank + training shorts"
   }
  ]
 }
