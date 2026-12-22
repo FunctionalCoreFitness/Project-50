@@ -64,8 +64,9 @@
    "outfit": "standard",
    "expression": "neutral",
    "posture": "standing",
-   "w": 280,
-   "h": 460
+   "w": 979,
+   "h": 1606,
+   "source": "full-resolution render"
   },
   {
    "file": "body/stage2-standard-neutral.jpg",
@@ -74,8 +75,9 @@
    "outfit": "standard",
    "expression": "neutral",
    "posture": "standing",
-   "w": 280,
-   "h": 460
+   "w": 979,
+   "h": 1606,
+   "source": "full-resolution render"
   },
   {
    "file": "body/stage3-standard-neutral.jpg",
@@ -84,8 +86,9 @@
    "outfit": "standard",
    "expression": "neutral",
    "posture": "standing",
-   "w": 280,
-   "h": 460
+   "w": 979,
+   "h": 1606,
+   "source": "full-resolution render"
   },
   {
    "file": "body/stage4-standard-neutral.jpg",
@@ -94,8 +97,9 @@
    "outfit": "standard",
    "expression": "neutral",
    "posture": "standing",
-   "w": 280,
-   "h": 460
+   "w": 979,
+   "h": 1606,
+   "source": "full-resolution render"
   },
   {
    "file": "body/stage5-standard-neutral.jpg",
@@ -104,8 +108,9 @@
    "outfit": "standard",
    "expression": "neutral",
    "posture": "standing",
-   "w": 280,
-   "h": 460
+   "w": 979,
+   "h": 1606,
+   "source": "full-resolution render"
   },
   {
    "file": "outfit/stage1-run.jpg",
