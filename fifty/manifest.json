@@ -191,8 +191,10 @@
    "outfit": "standard",
    "expression": "recovered",
    "posture": "headshot",
-   "w": 190,
-   "h": 130
+   "w": 900,
+   "h": 900,
+   "framing": "headshot",
+   "source": "full-resolution render"
   },
   {
    "file": "face/stage1-focused.jpg",
@@ -201,8 +203,10 @@
    "outfit": "standard",
    "expression": "focused",
    "posture": "headshot",
-   "w": 190,
-   "h": 130
+   "w": 900,
+   "h": 900,
+   "framing": "headshot",
+   "source": "full-resolution render"
   },
   {
    "file": "face/stage1-tired.jpg",
@@ -211,8 +215,10 @@
    "outfit": "standard",
    "expression": "tired",
    "posture": "headshot",
-   "w": 190,
-   "h": 130
+   "w": 900,
+   "h": 900,
+   "framing": "headshot",
+   "source": "full-resolution render"
   },
   {
    "file": "face/stage1-determined.jpg",
@@ -221,8 +227,10 @@
    "outfit": "standard",
    "expression": "determined",
    "posture": "headshot",
-   "w": 190,
-   "h": 130
+   "w": 900,
+   "h": 900,
+   "framing": "headshot",
+   "source": "full-resolution render"
   },
   {
    "file": "face/stage1-satisfied.jpg",
@@ -231,8 +239,10 @@
    "outfit": "standard",
    "expression": "satisfied",
    "posture": "headshot",
-   "w": 190,
-   "h": 130
+   "w": 900,
+   "h": 900,
+   "framing": "headshot",
+   "source": "full-resolution render"
   },
   {
    "file": "face/stage1-encouraging.jpg",
@@ -241,8 +251,10 @@
    "outfit": "standard",
    "expression": "encouraging",
    "posture": "headshot",
-   "w": 190,
-   "h": 130
+   "w": 900,
+   "h": 900,
+   "framing": "headshot",
+   "source": "full-resolution render"
   },
   {
    "file": "face/stage1-milestone.jpg",
@@ -251,8 +263,10 @@
    "outfit": "standard",
    "expression": "milestone",
    "posture": "headshot",
-   "w": 190,
-   "h": 130
+   "w": 900,
+   "h": 900,
+   "framing": "headshot",
+   "source": "full-resolution render"
   },
   {
    "file": "body/stage1-standard-neutral.jpg",
@@ -313,6 +327,18 @@
    "w": 979,
    "h": 1606,
    "note": "the body-stage image is the P50 tank + training shorts"
+  },
+  {
+   "file": "face/stage1-calm.jpg",
+   "kind": "face",
+   "stage": 1,
+   "outfit": "standard",
+   "expression": "calm",
+   "posture": "headshot",
+   "framing": "headshot",
+   "w": 900,
+   "h": 900,
+   "source": "full-resolution render"
   }
  ]
 }
