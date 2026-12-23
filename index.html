@@ -2639,13 +2639,15 @@ try{ if(sessionStorage.getItem('p50_scroll')==='labs'){ sessionStorage.removeIte
 // ===================== FIFTY'S WEEKLY RECAP =====================
 // Every Sunday Fifty wraps the week in his own voice: sessions, miles, the long
 // run, the map, the journal. Monday still shows that wrap; Tuesday to Saturday
-// it's a running "so far". Days before the journey's fresh start don't count.
+// it's a running "so far". Grading stops at yesterday: today is never counted
+// while the week is running, so a morning look isn't marked down for a workout
+// that hasn't happened yet. Sunday's wrap waits until Sunday's session is logged
+// (or Monday). Days before the journey's fresh start don't count.
 function recapWeek(d, log){
   if(!log||!Array.isArray(log.weeks)) return null;
   const order=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
   const now=new Date(); const t0=new Date(now.getFullYear(),now.getMonth(),now.getDate());
   const dow=(t0.getDay()+6)%7;                       // Mon=0 … Sun=6
-  const full = dow===6 || dow===0;                   // Sunday wrap, still shown Monday
   const monday=new Date(t0); monday.setDate(t0.getDate()-dow-(dow===0?7:0));
   const ps=d.athlete&&(d.athlete.program_start||d.athlete.project_start);
   const startOf=w=>{ const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(w.week_start||''); if(m) return new Date(+m[1],+m[2]-1,+m[3]);
@@ -2656,12 +2658,14 @@ function recapWeek(d, log){
   const fsm=/^(\d{4})-(\d{2})-(\d{2})$/.exec(typeof JOURNEY_FRESH_START==='string'?JOURNEY_FRESH_START:'');
   const fresh=fsm?new Date(+fsm[1],+fsm[2]-1,+fsm[3]):null;
   const days=wk.days||wk.deload_days||{};
+  // Monday wraps last week; Sunday wraps this one once its session is in.
+  const full = dow===0 || (dow===6 && (!days.Sun || !!days.Sun.done));
   let planned=0, done=0, miPlan=0, miDone=0, counted=0, longDay=null, skipped=[];
   order.forEach((k,i)=>{
     const day=days[k]; if(!day) return;
     const dt=new Date(monday.getFullYear(),monday.getMonth(),monday.getDate()+i);
     if(fresh&&dt<fresh) return;                       // before the clean slate
-    if(dt>t0) return;                                 // hasn't happened yet
+    if(dt>t0 || (dt.getTime()===t0.getTime() && !full)) return;   // graded through yesterday
     counted++; planned++; const mi=+day.mileage||0;
     if(mi>0) miPlan+=mi;
     if(day.done){ done++; miDone+=mi; } else if(dt<t0) skipped.push(day.day_full||k);
@@ -2724,7 +2728,7 @@ function buildRecap(d, log){
   return `
     <section id="recap">
       <div class="sec-head"><div class="sec-title">${r.full?"Fifty's Weekly Recap":'This Week So Far'}</div>
-        <div class="sec-meta">Week ${r.wk.week} · ${fmtD(r.monday)}–${fmtD(r.sunday)}${r.full?'':'<br>Full recap Sunday'}</div></div>
+        <div class="sec-meta">Week ${r.wk.week} · ${fmtD(r.monday)}–${fmtD(r.sunday)}${r.full?'':`<br>Graded through yesterday · full recap ${new Date().getDay()===0?'once today is logged':'Sunday'}`}</div></div>
       <div class="rc-card">
         <div class="rc-grade ${heavy?'rc-heavy':'rc-g-'+grade.replace('+','p')}"><div class="rc-gk">${heavy?'This week':'Grade'}</div><div class="rc-gv">${heavy?'💙':grade}</div></div>
         <div class="rc-body">
