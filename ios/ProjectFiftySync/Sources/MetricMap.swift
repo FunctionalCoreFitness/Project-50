@@ -100,6 +100,12 @@ enum HealthMetrics {
         // and are cumulative across the day rather than point-in-time, so they
         // sum. Targets are driven by the blood panel — fibre and saturated fat
         // for ApoB, sugar for triglycerides, protein for training load.
+        QuantityMetricSpec(key: "dietaryEnergyConsumed", identifier: .dietaryEnergyConsumed,
+                            unit: .kilocalorie(), aggregation: .sum),
+        QuantityMetricSpec(key: "dietaryCarbohydrates", identifier: .dietaryCarbohydrates,
+                            unit: .gram(), aggregation: .sum),
+        QuantityMetricSpec(key: "dietaryFatTotal", identifier: .dietaryFatTotal,
+                            unit: .gram(), aggregation: .sum),
         QuantityMetricSpec(key: "dietaryFiber", identifier: .dietaryFiber,
                             unit: .gram(), aggregation: .sum),
         QuantityMetricSpec(key: "dietaryProtein", identifier: .dietaryProtein,

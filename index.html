@@ -126,6 +126,24 @@
   .tj-last{margin-top:10px;display:flex;flex-direction:column;gap:2px}
   .tj-meta{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.06em;font-size:.74rem;font-weight:600;color:#aeb9c9}
   .tj-text{font-size:.9rem;color:#dce2ec;line-height:1.4}
+  /* Daily fuel (nutrition from Apple Health) */
+  .fuel{border:1px solid var(--line);border-radius:6px;background:#fff;padding:14px 16px;margin:6px 0 16px}
+  .fuel-empty{font-size:.88rem;color:var(--muted)}.fuel-empty b{color:var(--ink);margin-right:6px}
+  .fuel-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+  .fuel-h b{font-family:'Bebas Neue',sans-serif;font-size:1.3rem;font-weight:400}
+  .fuel-h span{font-size:.78rem;color:var(--muted)}
+  .fuel-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+  @media(max-width:620px){.fuel-grid{grid-template-columns:repeat(2,1fr)}}
+  .fuel-tile{border:1px solid var(--hair);border-radius:4px;padding:8px 10px;background:#fbfaf6}
+  .fuel-miss{opacity:.6}
+  .fuel-k{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.06em;font-size:.72rem;font-weight:600;color:var(--muted)}
+  .fuel-v{font-family:'Bebas Neue',sans-serif;font-size:1.65rem;line-height:1.05}
+  .fuel-v small{font-family:'Barlow',sans-serif;font-size:.72rem;color:var(--muted);margin-left:3px}
+  .fuel-s{font-size:.74rem;color:var(--muted);line-height:1.3}
+  .fuel-bar{height:5px;background:var(--track);border-radius:3px;margin:4px 0 2px;overflow:hidden}
+  .fuel-bar i{display:block;height:100%;background:var(--green)}
+  .fuel-split{display:flex;height:8px;border-radius:4px;overflow:hidden;margin:12px 0 4px}
+  .sp-p{background:#3f8f5b}.sp-c{background:#c89031}.sp-f{background:#4a7ec7}
   /* Locked blood work */
   .labs-lock{border:1px dashed var(--line);border-radius:4px;padding:14px 16px;margin:10px 0 4px;background:#fbfaf6}
   .labs-lock-h{font-family:'Bebas Neue',sans-serif;font-size:1.25rem}
@@ -1153,6 +1171,9 @@ const HEALTHKIT_METRIC_MAP = {
   sleepDurationHours:              { categoryId: "recovery", name: "Sleep Duration" },
   deepSleepPercentage:             { categoryId: "recovery", name: "Deep Sleep" },
   mindfulMinutes:                  { categoryId: "recovery", name: "Mindful Minutes" },
+  dietaryEnergyConsumed:           { categoryId: "nutrition", name: "Calories" },
+  dietaryCarbohydrates:            { categoryId: "nutrition", name: "Carbs" },
+  dietaryFatTotal:                 { categoryId: "nutrition", name: "Total Fat" },
   dietaryFiber:                    { categoryId: "nutrition", name: "Fiber" },
   dietaryProtein:                  { categoryId: "nutrition", name: "Protein" },
   dietarySugar:                    { categoryId: "nutrition", name: "Sugar" },
@@ -2247,6 +2268,7 @@ function render(d){
     <section id="nutrition-targets">
       <div class="sec-head"><div class="sec-title">${nu.headline||'Nutrition'}</div>
         <div class="sec-meta">From your blood panel, not generic RDAs<br>Synced daily from Apple Health</div></div>
+      ${buildFuel(d)}
       <div class="nu-lede">${nu.basis||''}</div>
       ${nu.medical_note?`<div class="nu-med">${nu.medical_note}</div>`:''}
       ${heroes}
@@ -2559,6 +2581,49 @@ function calRaceHtml(race){
   </div>`).join('');
 }
 
+
+// ===================== DAILY FUEL =====================
+// The last day of food that synced from Apple Health, and your average over
+// the days you actually logged in the last week. Only logged days count, so a
+// day you didn't log never drags the average down to zero.
+function buildFuel(d){
+  const live=window.__LIVE__, hist=window.__HIST__;
+  const K=[['dietaryEnergyConsumed','Calories','kcal',0],['dietaryProtein','Protein','g',0],['dietaryCarbohydrates','Carbs','g',0],['dietaryFatTotal','Fat','g',0],['dietaryWater','Water','fl oz',0]];
+  const has=m=>m&&K.some(([k])=>typeof m[k]==='number'&&m[k]>0);
+  // newest synced day that has any food or water in it
+  let day=null;
+  if(hist&&Array.isArray(hist.days)){ const ds=hist.days.filter(x=>has(x.metrics)).sort((a,b)=>a.date<b.date?1:-1); if(ds[0]) day={date:ds[0].date, m:ds[0].metrics}; }
+  if(live&&live.metrics&&has(live.metrics)&&(!day||live.date>=day.date)) day={date:live.date, m:live.metrics};
+  const proteinGoal=(()=>{ const c=(d.categories||[]).find(x=>x.id==='nutrition'); const m=c&&c.metrics.find(x=>x.name==='Protein'); return m&&m.goal; })();
+  const fmtD=s=>new Date(s+'T12:00:00').toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'});
+  if(!day){
+    return `<div class="fuel fuel-empty"><b>Daily fuel</b> Nothing synced from Apple Health yet. Log food in your nutrition app and it shows here the morning after.</div>`;
+  }
+  // 7-day average across logged days only
+  const end=new Date(day.date+'T12:00:00'), start=new Date(end); start.setDate(end.getDate()-6);
+  const week=(hist&&hist.days||[]).filter(x=>{ const t=new Date(x.date+'T12:00:00'); return t>=start&&t<=end&&x.metrics&&x.metrics.dietaryEnergyConsumed>0; });
+  const avg=k=>{ const v=week.map(x=>x.metrics[k]).filter(v=>typeof v==='number'); return v.length?v.reduce((a,b)=>a+b,0)/v.length:null; };
+  const tile=([k,label,unit])=>{
+    const v=day.m[k]; const a=avg(k);
+    const show=typeof v==='number';
+    const goal = k==='dietaryProtein'&&proteinGoal ? proteinGoal : null;
+    const pct = goal&&show ? Math.min(100,Math.round(v/goal*100)) : null;
+    return `<div class="fuel-tile${show?'':' fuel-miss'}">
+      <div class="fuel-k">${label}</div>
+      <div class="fuel-v">${show?Math.round(v).toLocaleString():'—'}<small>${unit}</small></div>
+      ${goal?`<div class="fuel-bar"><i style="width:${pct||0}%"></i></div><div class="fuel-s">${show?`${pct}% of ${goal} g`:`goal ${goal} g`}</div>`:''}
+      <div class="fuel-s">${a!==null&&week.length>1?`7-day avg ${Math.round(a).toLocaleString()}`:''}</div>
+    </div>`;
+  };
+  const kcal=day.m.dietaryEnergyConsumed, p=day.m.dietaryProtein, c=day.m.dietaryCarbohydrates, f=day.m.dietaryFatTotal;
+  const split = (kcal>0&&p!=null&&c!=null&&f!=null) ? (()=>{ const tot=p*4+c*4+f*9; return `<div class="fuel-split"><span style="flex:${p*4}" class="sp-p"></span><span style="flex:${c*4}" class="sp-c"></span><span style="flex:${f*9}" class="sp-f"></span></div>
+      <div class="fuel-s">Protein ${Math.round(p*4/tot*100)}% · Carbs ${Math.round(c*4/tot*100)}% · Fat ${Math.round(f*9/tot*100)}% of calories</div>`; })() : '';
+  return `<div class="fuel">
+    <div class="fuel-h"><b>Daily fuel</b><span>${fmtD(day.date)} · synced from Apple Health${week.length>1?` · avg of ${week.length} logged days`:''}</span></div>
+    <div class="fuel-grid">${K.map(tile).join('')}</div>
+    ${split}
+  </div>`;
+}
 
 // ===================== LAB KEY =====================
 async function p50UnlockLabs(){

@@ -1254,6 +1254,36 @@
       "cadence": "Daily",
       "metrics": [
         {
+          "name": "Calories",
+          "unit": "kcal",
+          "value": null,
+          "pacer": null,
+          "goal": null,
+          "direction": "neutral",
+          "date": null,
+          "note": "From Apple Health. No target set."
+        },
+        {
+          "name": "Carbs",
+          "unit": "g",
+          "value": null,
+          "pacer": null,
+          "goal": null,
+          "direction": "neutral",
+          "date": null,
+          "note": "From Apple Health. No target set."
+        },
+        {
+          "name": "Total Fat",
+          "unit": "g",
+          "value": null,
+          "pacer": null,
+          "goal": null,
+          "direction": "neutral",
+          "date": null,
+          "note": "From Apple Health. No target set."
+        },
+        {
           "name": "Fiber",
           "unit": "g",
           "value": null,

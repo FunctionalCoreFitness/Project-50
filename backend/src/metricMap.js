@@ -37,6 +37,9 @@ const METRIC_MAP = {
   deepSleepPercentage:             { categoryId: "recovery", name: "Deep Sleep" },
   mindfulMinutes:                  { categoryId: "recovery", name: "Mindful Minutes" },
 
+  dietaryEnergyConsumed:           { categoryId: "nutrition", name: "Calories" },
+  dietaryCarbohydrates:            { categoryId: "nutrition", name: "Carbs" },
+  dietaryFatTotal:                 { categoryId: "nutrition", name: "Total Fat" },
   dietaryFiber:                    { categoryId: "nutrition", name: "Fiber" },
   dietaryProtein:                  { categoryId: "nutrition", name: "Protein" },
   dietarySugar:                    { categoryId: "nutrition", name: "Sugar" },
