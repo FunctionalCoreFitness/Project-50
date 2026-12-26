@@ -18,11 +18,11 @@
         {
           "name": "Weight",
           "unit": "lb",
-          "value": 222.2,
+          "value": 221.2,
           "pacer": 213,
           "goal": 207,
           "direction": "down",
-          "date": "2026-11-04",
+          "date": "2026-12-26",
           "history": [
             {
               "value": 212.3,
@@ -35,17 +35,21 @@
             {
               "value": 218.9,
               "date": "2026-08-05"
+            },
+            {
+              "value": 222.2,
+              "date": "2026-11-04"
             }
           ]
         },
         {
           "name": "DEXA Body Fat",
           "unit": "%",
-          "value": 26.6,
+          "value": 26.1,
           "pacer": 22,
           "goal": 19,
           "direction": "down",
-          "date": "2026-11-04",
+          "date": "2026-12-26",
           "history": [
             {
               "value": 25.4,
@@ -58,17 +62,21 @@
             {
               "value": 25.4,
               "date": "2026-08-05"
+            },
+            {
+              "value": 26.6,
+              "date": "2026-11-04"
             }
           ]
         },
         {
           "name": "Fat Mass",
           "unit": "lb",
-          "value": 59.2,
+          "value": 57.7,
           "pacer": 47,
           "goal": 40,
           "direction": "down",
-          "date": "2026-11-04",
+          "date": "2026-12-26",
           "history": [
             {
               "value": 54,
@@ -81,17 +89,21 @@
             {
               "value": 55.6,
               "date": "2026-08-05"
+            },
+            {
+              "value": 59.2,
+              "date": "2026-11-04"
             }
           ]
         },
         {
           "name": "Lean Mass",
           "unit": "lb",
-          "value": 154.9,
+          "value": 155.4,
           "pacer": 158,
           "goal": 162,
           "direction": "up",
-          "date": "2026-11-04",
+          "date": "2026-12-26",
           "history": [
             {
               "value": 150.1,
@@ -104,6 +116,10 @@
             {
               "value": 155.2,
               "date": "2026-08-05"
+            },
+            {
+              "value": 154.9,
+              "date": "2026-11-04"
             }
           ]
         },
